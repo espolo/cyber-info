@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T15:31:08Z",
+ "updated": "2026-11-29T16:01:08Z",
  "news": [
   {
    "id": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
@@ -13705,7 +13705,7 @@
    "last": "2026-11-29T11:18:51"
   },
   {
-   "name": "akira",
+   "name": "LockBit",
    "type": "ransomware",
    "country": "",
    "watch": true,
@@ -13725,9 +13725,29 @@
    "last": ""
   },
   {
+   "name": "Lazarus Group",
+   "type": "apt",
+   "country": "KP",
+   "watch": true,
+   "mentions": 0,
+   "claims": 0,
+   "claims_it": 0,
+   "last": ""
+  },
+  {
    "name": "APT28",
    "type": "apt",
    "country": "RU",
+   "watch": true,
+   "mentions": 0,
+   "claims": 0,
+   "claims_it": 0,
+   "last": ""
+  },
+  {
+   "name": "akira",
+   "type": "ransomware",
+   "country": "",
    "watch": true,
    "mentions": 0,
    "claims": 0,
@@ -13758,26 +13778,6 @@
    "name": "NoName057(16)",
    "type": "hacktivist",
    "country": "RU",
-   "watch": true,
-   "mentions": 0,
-   "claims": 0,
-   "claims_it": 0,
-   "last": ""
-  },
-  {
-   "name": "LockBit",
-   "type": "ransomware",
-   "country": "",
-   "watch": true,
-   "mentions": 0,
-   "claims": 0,
-   "claims_it": 0,
-   "last": ""
-  },
-  {
-   "name": "Lazarus Group",
-   "type": "apt",
-   "country": "KP",
    "watch": true,
    "mentions": 0,
    "claims": 0,
@@ -14402,6 +14402,32 @@
  },
  "known_actors": 1530,
  "iocs": [
+  {
+   "ioc": "59dxm2mu[.]bencaballero[.]org",
+   "type": "domain",
+   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
+   "malware": "ClearFake",
+   "confidence": 100,
+   "date": "2026-11-29T15:40:13",
+   "tags": [
+    "ClearFake",
+    "mac-0x68dc",
+    "macOS"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2060458/"
+  },
+  {
+   "ioc": "bencaballero[.]org",
+   "type": "domain",
+   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
+   "malware": "ClearFake",
+   "confidence": 100,
+   "date": "2026-11-29T15:37:18",
+   "tags": [
+    "ClearFake"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2060457/"
+  },
   {
    "ioc": "hxxps://we-cocon[.]de/",
    "type": "url",
@@ -16551,26 +16577,6 @@
    "date": "2026-11-29T14:27:30",
    "tags": [],
    "link": "https://threatfox.abuse.ch/ioc/2060265/"
-  },
-  {
-   "ioc": "56fd4cda0f3343f1a3a53372ced5fbc4e7b4cc99b64e7c4c30c559933b28eeeb",
-   "type": "sha256_hash",
-   "threat": "Indicator that identifies a malware sample (payload)",
-   "malware": "Koi Stealer",
-   "confidence": 95,
-   "date": "2026-11-29T14:27:30",
-   "tags": [],
-   "link": "https://threatfox.abuse.ch/ioc/2060266/"
-  },
-  {
-   "ioc": "6a592239a8e790a949e981f576147b67921fb0b3",
-   "type": "sha1_hash",
-   "threat": "Indicator that identifies a malware sample (payload)",
-   "malware": "Koi Stealer",
-   "confidence": 95,
-   "date": "2026-11-29T14:27:30",
-   "tags": [],
-   "link": "https://threatfox.abuse.ch/ioc/2060267/"
   }
  ],
  "urlhaus": [
@@ -16584,6 +16590,85 @@
    ],
    "date": "2026-11-29T07:32:06",
    "link": "https://urlhaus.abuse.ch/url/4080563/"
+  },
+  {
+   "ioc": "hxxp://222[.]141[.]45[.]110:39685/bin[.]sh",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "32-bit",
+    "elf",
+    "mips",
+    "Mozi"
+   ],
+   "date": "2026-11-29T15:58:14",
+   "link": "https://urlhaus.abuse.ch/url/4080856/"
+  },
+  {
+   "ioc": "hxxp://182[.]113[.]32[.]33:35810/bin[.]sh",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "Mozi"
+   ],
+   "date": "2026-11-29T15:47:08",
+   "link": "https://urlhaus.abuse.ch/url/4080855/"
+  },
+  {
+   "ioc": "hxxp://123[.]190[.]226[.]161:48459/bin[.]sh",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [],
+   "date": "2026-11-29T15:47:05",
+   "link": "https://urlhaus.abuse.ch/url/4080854/"
+  },
+  {
+   "ioc": "hxxp://120[.]28[.]212[.]172:46219/i",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "elf",
+    "mirai"
+   ],
+   "date": "2026-11-29T15:34:14",
+   "link": "https://urlhaus.abuse.ch/url/4080853/"
+  },
+  {
+   "ioc": "hxxp://59[.]96[.]139[.]158:36612/i",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "Mozi"
+   ],
+   "date": "2026-11-29T15:32:06",
+   "link": "https://urlhaus.abuse.ch/url/4080852/"
+  },
+  {
+   "ioc": "hxxp://42[.]238[.]242[.]2:48104/i",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "Mozi"
+   ],
+   "date": "2026-11-29T15:32:05",
+   "link": "https://urlhaus.abuse.ch/url/4080851/"
+  },
+  {
+   "ioc": "hxxp://115[.]55[.]56[.]171:59944/bin[.]sh",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "Mozi"
+   ],
+   "date": "2026-11-29T15:32:05",
+   "link": "https://urlhaus.abuse.ch/url/4080850/"
   },
   {
    "ioc": "hxxp://105[.]159[.]199[.]111:51769/i",
@@ -18263,83 +18348,6 @@
    ],
    "date": "2026-11-29T07:41:26",
    "link": "https://urlhaus.abuse.ch/url/4080707/"
-  },
-  {
-   "ioc": "hxxp://190[.]185[.]119[.]13:53572/bin[.]sh",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "hajime"
-   ],
-   "date": "2026-11-29T07:41:26",
-   "link": "https://urlhaus.abuse.ch/url/4080706/"
-  },
-  {
-   "ioc": "hxxp://154[.]126[.]186[.]59:8618/Mozi[.]m",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "hajime"
-   ],
-   "date": "2026-11-29T07:41:26",
-   "link": "https://urlhaus.abuse.ch/url/4080705/"
-  },
-  {
-   "ioc": "hxxp://146[.]255[.]245[.]170:61653/Mozi[.]m",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "hajime"
-   ],
-   "date": "2026-11-29T07:41:26",
-   "link": "https://urlhaus.abuse.ch/url/4080704/"
-  },
-  {
-   "ioc": "hxxp://197[.]232[.]133[.]112:63311/bin[.]sh",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "hajime"
-   ],
-   "date": "2026-11-29T07:41:26",
-   "link": "https://urlhaus.abuse.ch/url/4080703/"
-  },
-  {
-   "ioc": "hxxp://181[.]117[.]210[.]108:5315/bin[.]sh",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "hajime"
-   ],
-   "date": "2026-11-29T07:41:26",
-   "link": "https://urlhaus.abuse.ch/url/4080702/"
-  },
-  {
-   "ioc": "hxxp://185[.]12[.]78[.]161:36220/bin[.]sh",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "hajime"
-   ],
-   "date": "2026-11-29T07:41:26",
-   "link": "https://urlhaus.abuse.ch/url/4080701/"
-  },
-  {
-   "ioc": "hxxp://188[.]175[.]134[.]62:4496/bin[.]sh",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "hajime"
-   ],
-   "date": "2026-11-29T07:41:26",
-   "link": "https://urlhaus.abuse.ch/url/4080700/"
   }
  ],
  "malware_top": [
@@ -18353,15 +18361,11 @@
   },
   {
    "name": "ClearFake",
-   "count": 116
+   "count": 118
   },
   {
    "name": "Mirai",
-   "count": 74
-  },
-  {
-   "name": "WARDENStealer",
-   "count": 70
+   "count": 75
   },
   {
    "name": "Coinminer",
@@ -18369,7 +18373,7 @@
   },
   {
    "name": "Unknown Loader",
-   "count": 47
+   "count": 46
   },
   {
    "name": "SalatStealer",
@@ -18442,6 +18446,10 @@
   {
    "name": "Venus Stealer",
    "count": 9
+  },
+  {
+   "name": "WARDENStealer",
+   "count": 9
   }
  ],
  "agid_campaigns": [
@@ -18478,13 +18486,13 @@
    {
     "code": "US",
     "name": "United States",
-    "value": 56.04,
+    "value": 56.18,
     "rank": 1
    },
    {
     "code": "CA",
     "name": "Canada",
-    "value": 8.75,
+    "value": 8.57,
     "rank": 2
    },
    {
@@ -18496,43 +18504,43 @@
    {
     "code": "GB",
     "name": "United Kingdom",
-    "value": 3.48,
+    "value": 3.49,
     "rank": 4
    },
    {
     "code": "IL",
     "name": "Israel",
-    "value": 2.77,
+    "value": 2.74,
     "rank": 5
    },
    {
     "code": "FR",
     "name": "France",
-    "value": 2.36,
+    "value": 2.42,
     "rank": 6
    },
    {
     "code": "MY",
     "name": "Malaysia",
-    "value": 2.18,
+    "value": 2.19,
     "rank": 7
    },
    {
     "code": "AU",
     "name": "Australia",
-    "value": 1.88,
+    "value": 1.9,
     "rank": 8
    },
    {
     "code": "CN",
     "name": "China",
-    "value": 1.87,
+    "value": 1.89,
     "rank": 9
    },
    {
     "code": "HK",
     "name": "Hong Kong",
-    "value": 1.09,
+    "value": 1.07,
     "rank": 10
    },
    {
@@ -18558,13 +18566,13 @@
    {
     "code": "US",
     "name": "United States",
-    "value": 56.03,
+    "value": 56.08,
     "rank": 1
    },
    {
     "code": "CA",
     "name": "Canada",
-    "value": 7.91,
+    "value": 7.92,
     "rank": 2
    },
    {
@@ -18582,7 +18590,7 @@
    {
     "code": "IL",
     "name": "Israel",
-    "value": 2.62,
+    "value": 2.61,
     "rank": 5
    },
    {
@@ -18594,7 +18602,7 @@
    {
     "code": "CN",
     "name": "China",
-    "value": 2.17,
+    "value": 2.16,
     "rank": 7
    },
    {
@@ -18612,7 +18620,7 @@
    {
     "code": "AU",
     "name": "Australia",
-    "value": 1.4,
+    "value": 1.41,
     "rank": 10
    },
    {
