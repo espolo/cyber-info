@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T13:31:02Z",
+ "updated": "2026-11-29T14:01:08Z",
  "news": [
   {
    "id": "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/",
@@ -13715,26 +13715,6 @@
    "last": ""
   },
   {
-   "name": "APT28",
-   "type": "apt",
-   "country": "RU",
-   "watch": true,
-   "mentions": 0,
-   "claims": 0,
-   "claims_it": 0,
-   "last": ""
-  },
-  {
-   "name": "Lazarus Group",
-   "type": "apt",
-   "country": "KP",
-   "watch": true,
-   "mentions": 0,
-   "claims": 0,
-   "claims_it": 0,
-   "last": ""
-  },
-  {
    "name": "Killnet",
    "type": "hacktivist",
    "country": "RU",
@@ -13755,16 +13735,6 @@
    "last": ""
   },
   {
-   "name": "Sandworm",
-   "type": "apt",
-   "country": "RU",
-   "watch": true,
-   "mentions": 0,
-   "claims": 0,
-   "claims_it": 0,
-   "last": ""
-  },
-  {
    "name": "NoName057(16)",
    "type": "hacktivist",
    "country": "RU",
@@ -13778,6 +13748,36 @@
    "name": "Scattered Spider",
    "type": "criminal",
    "country": "",
+   "watch": true,
+   "mentions": 0,
+   "claims": 0,
+   "claims_it": 0,
+   "last": ""
+  },
+  {
+   "name": "APT28",
+   "type": "apt",
+   "country": "RU",
+   "watch": true,
+   "mentions": 0,
+   "claims": 0,
+   "claims_it": 0,
+   "last": ""
+  },
+  {
+   "name": "Sandworm",
+   "type": "apt",
+   "country": "RU",
+   "watch": true,
+   "mentions": 0,
+   "claims": 0,
+   "claims_it": 0,
+   "last": ""
+  },
+  {
+   "name": "Lazarus Group",
+   "type": "apt",
+   "country": "KP",
    "watch": true,
    "mentions": 0,
    "claims": 0,
@@ -14402,6 +14402,20 @@
  },
  "known_actors": 1530,
  "iocs": [
+  {
+   "ioc": "45[.]227[.]254[.]143:62150",
+   "type": "ip:port",
+   "threat": "Indicator that identifies a botnet command&control server (C&C)",
+   "malware": "Cobalt Strike",
+   "confidence": 75,
+   "date": "2026-11-29T13:45:58",
+   "tags": [
+    "CobaltStrike",
+    "drb-ra",
+    "modat"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2060147/"
+  },
   {
    "ioc": "88a8c6bc62e1b226f21afbfc7fcbd4bfead6586559e9246a5d1e353a909d9ec6",
    "type": "sha256_hash",
@@ -16880,18 +16894,6 @@
     "stealer"
    ],
    "link": "https://threatfox.abuse.ch/ioc/2059959/"
-  },
-  {
-   "ioc": "3cceb408626b27e5fb2dfcea0a048bed37c704b44acc5d3fc3d37bac03a2877e",
-   "type": "sha256_hash",
-   "threat": "Indicator that identifies a malware sample (payload)",
-   "malware": "Unknown Stealer",
-   "confidence": 100,
-   "date": "2026-11-29T11:58:32",
-   "tags": [
-    "stealer"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2059937/"
   }
  ],
  "urlhaus": [
@@ -16905,6 +16907,31 @@
    ],
    "date": "2026-11-29T07:32:06",
    "link": "https://urlhaus.abuse.ch/url/4080563/"
+  },
+  {
+   "ioc": "hxxp://182[.]127[.]29[.]127:47886/i",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "32-bit",
+    "elf",
+    "mips",
+    "Mozi"
+   ],
+   "date": "2026-11-29T13:50:11",
+   "link": "https://urlhaus.abuse.ch/url/4080808/"
+  },
+  {
+   "ioc": "hxxp://59[.]97[.]251[.]74:56683/i",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "Mozi"
+   ],
+   "date": "2026-11-29T13:47:08",
+   "link": "https://urlhaus.abuse.ch/url/4080807/"
   },
   {
    "ioc": "hxxp://123[.]188[.]81[.]99:47798/bin[.]sh",
@@ -18611,28 +18638,6 @@
    ],
    "date": "2026-11-29T07:41:20",
    "link": "https://urlhaus.abuse.ch/url/4080659/"
-  },
-  {
-   "ioc": "hxxp://212[.]18[.]223[.]229:40464/Mozi[.]m",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "hajime"
-   ],
-   "date": "2026-11-29T07:41:20",
-   "link": "https://urlhaus.abuse.ch/url/4080658/"
-  },
-  {
-   "ioc": "hxxp://190[.]12[.]99[.]194:28516/bin[.]sh",
-   "host_it": false,
-   "status": "offline",
-   "threat": "malware_download",
-   "tags": [
-    "hajime"
-   ],
-   "date": "2026-11-29T07:41:20",
-   "link": "https://urlhaus.abuse.ch/url/4080657/"
   }
  ],
  "malware_top": [
@@ -18646,7 +18651,7 @@
   },
   {
    "name": "ClearFake",
-   "count": 120
+   "count": 119
   },
   {
    "name": "WARDENStealer",
@@ -18654,7 +18659,7 @@
   },
   {
    "name": "Mirai",
-   "count": 69
+   "count": 64
   },
   {
    "name": "Unknown Loader",
@@ -18673,12 +18678,12 @@
    "count": 21
   },
   {
-   "name": "Cobalt Strike",
+   "name": "WannaCryptor",
    "count": 21
   },
   {
-   "name": "WannaCryptor",
-   "count": 21
+   "name": "Cobalt Strike",
+   "count": 20
   },
   {
    "name": "Vidar",
@@ -18722,7 +18727,7 @@
   },
   {
    "name": "Unknown RAT",
-   "count": 8
+   "count": 7
   },
   {
    "name": "Coinminer",
@@ -18771,19 +18776,19 @@
    {
     "code": "US",
     "name": "United States",
-    "value": 56.05,
+    "value": 56.03,
     "rank": 1
    },
    {
     "code": "CA",
     "name": "Canada",
-    "value": 8.8,
+    "value": 8.78,
     "rank": 2
    },
    {
     "code": "DE",
     "name": "Germany",
-    "value": 3.9,
+    "value": 3.91,
     "rank": 3
    },
    {
@@ -18795,13 +18800,13 @@
    {
     "code": "IL",
     "name": "Israel",
-    "value": 2.85,
+    "value": 2.81,
     "rank": 5
    },
    {
     "code": "FR",
     "name": "France",
-    "value": 2.31,
+    "value": 2.34,
     "rank": 6
    },
    {
@@ -18813,19 +18818,19 @@
    {
     "code": "AU",
     "name": "Australia",
-    "value": 1.86,
+    "value": 1.87,
     "rank": 8
    },
    {
     "code": "CN",
     "name": "China",
-    "value": 1.86,
+    "value": 1.85,
     "rank": 9
    },
    {
     "code": "HK",
     "name": "Hong Kong",
-    "value": 1.08,
+    "value": 1.1,
     "rank": 10
    },
    {
@@ -18851,7 +18856,7 @@
    {
     "code": "US",
     "name": "United States",
-    "value": 55.96,
+    "value": 55.98,
     "rank": 1
    },
    {
@@ -18875,7 +18880,7 @@
    {
     "code": "IL",
     "name": "Israel",
-    "value": 2.64,
+    "value": 2.63,
     "rank": 5
    },
    {
@@ -18887,7 +18892,7 @@
    {
     "code": "CN",
     "name": "China",
-    "value": 2.18,
+    "value": 2.17,
     "rank": 7
    },
    {
