@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T20:31:06Z",
+ "updated": "2026-11-30T21:01:25Z",
  "news": [
   {
    "id": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
@@ -10607,6 +10607,19 @@
    ]
   },
   {
+   "id": "apt73|amerifreightsystems.com",
+   "victim": "amerifreightsystems.com",
+   "group": "apt73",
+   "country": "US",
+   "sector": "Transportation",
+   "date": "2026-11-30T16:32:13",
+   "link": "https://www.ransomware.live/group/apt73",
+   "summary": "AmeriFreight Systems LLC is an American private transportation and logistics company specializing...",
+   "sources": [
+    "ransomware.live"
+   ]
+  },
+  {
    "id": "eclipse|Zhangjiagang Yangtze Spinning Co., Ltd.",
    "victim": "Zhangjiagang Yangtze Spinning Co., Ltd.",
    "group": "Eclipse",
@@ -12414,6 +12427,19 @@
    ]
   },
   {
+   "id": "dark project|Pumptech",
+   "victim": "Pumptech",
+   "group": "Dark Project",
+   "country": "",
+   "sector": "",
+   "date": "2026-11-25T23:23:09",
+   "link": "https://www.ransomlook.io/group/dark project",
+   "summary": "As a result of the attack on The Pumptech, more than 150 GB of confidential data was stolen. This data includes more than 158,000 files containing property and maintenance documentation, documents related to owners and tenants - including personal da…",
+   "sources": [
+    "RansomLook"
+   ]
+  },
+  {
    "id": "medusalocker|Tessilopera",
    "victim": "Tessilopera",
    "group": "medusalocker",
@@ -12490,20 +12516,6 @@
    "date": "2026-11-25T22:24:37",
    "link": "https://www.ransomware.live/group/N0n",
    "summary": "financial planning and insurance · Canada | The client database of a Canadian financial planning and insurance practice: 113,978 distinct email addresses and 6,457 telephone numbers recovered, with client financial correspondence naming clients and t…",
-   "sources": [
-    "ransomware.live",
-    "RansomLook"
-   ]
-  },
-  {
-   "id": "Dark Project|Pumptech",
-   "victim": "Pumptech",
-   "group": "Dark Project",
-   "country": "US",
-   "sector": "Manufacturing",
-   "date": "2026-11-25T22:21:54",
-   "link": "https://www.ransomware.live/group/Dark Project",
-   "summary": "About Pumptech PumpTech, headquartered in Bellevue, Washington, is a premier distributor of high-quality pumping products and systems in the Pacific Northwest. As a result of the attack on The Pumptech, more than 150 GB of confidential data was stole…",
    "sources": [
     "ransomware.live",
     "RansomLook"
@@ -13749,16 +13761,6 @@
    "last": "2026-11-30T13:16:34"
   },
   {
-   "name": "Sandworm",
-   "type": "apt",
-   "country": "RU",
-   "watch": true,
-   "mentions": 0,
-   "claims": 0,
-   "claims_it": 0,
-   "last": ""
-  },
-  {
    "name": "NoName057(16)",
    "type": "hacktivist",
    "country": "RU",
@@ -13779,8 +13781,8 @@
    "last": ""
   },
   {
-   "name": "Killnet",
-   "type": "hacktivist",
+   "name": "APT28",
+   "type": "apt",
    "country": "RU",
    "watch": true,
    "mentions": 0,
@@ -13789,8 +13791,18 @@
    "last": ""
   },
   {
-   "name": "APT28",
+   "name": "Sandworm",
    "type": "apt",
+   "country": "RU",
+   "watch": true,
+   "mentions": 0,
+   "claims": 0,
+   "claims_it": 0,
+   "last": ""
+  },
+  {
+   "name": "Killnet",
+   "type": "hacktivist",
    "country": "RU",
    "watch": true,
    "mentions": 0,
@@ -14269,6 +14281,16 @@
    "last": "2026-11-30T17:21:39"
   },
   {
+   "name": "apt73",
+   "type": "ransomware",
+   "country": "",
+   "watch": false,
+   "mentions": 0,
+   "claims": 1,
+   "claims_it": 0,
+   "last": "2026-11-30T16:32:13"
+  },
+  {
    "name": "Black-Eris",
    "type": "ransomware",
    "country": "",
@@ -14404,6 +14426,7 @@
   "Whitearmor": "ransomware",
   "akira": "ransomware",
   "anubis": "ransomware",
+  "apt73": "ransomware",
   "aurora": "ransomware",
   "beast": "ransomware",
   "bravox": "ransomware",
@@ -14449,6 +14472,179 @@
  },
  "known_actors": 1532,
  "iocs": [
+  {
+   "ioc": "d84ecef1d977bad831b6f8601f8f535abe93584c3e4c9d20138db05caa70a471",
+   "type": "sha256_hash",
+   "threat": "Indicator that identifies a malware sample (payload)",
+   "malware": "Unknown Stealer",
+   "confidence": 75,
+   "date": "2026-11-30T20:59:14",
+   "tags": [
+    "Clipper",
+    "jar",
+    "java",
+    "runelure",
+    "stealer"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2062339/"
+  },
+  {
+   "ioc": "promptreel[.]xo[.]je",
+   "type": "domain",
+   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
+   "malware": "MopsStealer",
+   "confidence": 50,
+   "date": "2026-11-30T20:54:40",
+   "tags": [
+    "MopsStealer",
+    "TrojanPony"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2062338/"
+  },
+  {
+   "ioc": "192[.]162[.]199[.]167:408",
+   "type": "ip:port",
+   "threat": "Indicator that identifies a botnet command&control server (C&C)",
+   "malware": "MopsStealer",
+   "confidence": 75,
+   "date": "2026-11-30T20:54:36",
+   "tags": [
+    "MopsStealer",
+    "TrojanPony"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2062337/"
+  },
+  {
+   "ioc": "moooooooooooops[.]cv",
+   "type": "domain",
+   "threat": "Indicator that identifies a botnet command&control server (C&C)",
+   "malware": "MopsStealer",
+   "confidence": 50,
+   "date": "2026-11-30T20:54:32",
+   "tags": [
+    "MopsStealer",
+    "TrojanPony"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2062336/"
+  },
+  {
+   "ioc": "172[.]235[.]196[.]12:8388",
+   "type": "ip:port",
+   "threat": "Indicator that identifies a botnet command&control server (C&C)",
+   "malware": "Mirai",
+   "confidence": 95,
+   "date": "2026-11-30T20:50:40",
+   "tags": [
+    "honeypot",
+    "Mirai"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2062335/"
+  },
+  {
+   "ioc": "hxxps://nimbusanchor2[.]com/curl/abo1an7k8ef/bootstrap[.]sh",
+   "type": "url",
+   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
+   "malware": "AMOS",
+   "confidence": 100,
+   "date": "2026-11-30T20:48:56",
+   "tags": [
+    "Amos",
+    "ClickFix",
+    "Foxveil",
+    "macOS"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2062332/"
+  },
+  {
+   "ioc": "hxxps://nimbusanchor2[.]com/f/zh2s2xptaamrnzpdyiq0ng/vj1ury4s",
+   "type": "url",
+   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
+   "malware": "AMOS",
+   "confidence": 100,
+   "date": "2026-11-30T20:48:56",
+   "tags": [
+    "Amos",
+    "ClickFix",
+    "Foxveil",
+    "macOS"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2062333/"
+  },
+  {
+   "ioc": "nimbusanchor2[.]com",
+   "type": "domain",
+   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
+   "malware": "AMOS",
+   "confidence": 100,
+   "date": "2026-11-30T20:48:56",
+   "tags": [
+    "Amos",
+    "ClickFix",
+    "Foxveil",
+    "macOS"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2062334/"
+  },
+  {
+   "ioc": "7431fea04206b1372686c7abc78960b128deb1cda8895031469053511ad47bf3",
+   "type": "sha256_hash",
+   "threat": "Indicator that identifies a malware sample (payload)",
+   "malware": "AMOS",
+   "confidence": 100,
+   "date": "2026-11-30T20:48:55",
+   "tags": [
+    "Amos",
+    "ClickFix",
+    "Foxveil",
+    "macOS"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2062330/"
+  },
+  {
+   "ioc": "b245209d643e1d5bbfa3743ff3cd0d2927ba3cd290bae84d4f6f51c2aa0fe2cc",
+   "type": "sha256_hash",
+   "threat": "Indicator that identifies a malware sample (payload)",
+   "malware": "AMOS",
+   "confidence": 100,
+   "date": "2026-11-30T20:48:55",
+   "tags": [
+    "Amos",
+    "ClickFix",
+    "Foxveil",
+    "macOS"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2062331/"
+  },
+  {
+   "ioc": "hxxps://thisisafalsepositive[.]st/shard/prefireMc",
+   "type": "url",
+   "threat": "Indicator that identifies a botnet command&control server (C&C)",
+   "malware": "Unknown Stealer",
+   "confidence": 75,
+   "date": "2026-11-30T20:37:34",
+   "tags": [
+    "anubis",
+    "jar",
+    "minecraft",
+    "SilentNet"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2062329/"
+  },
+  {
+   "ioc": "8366e88d48b3488385547c45271ef135f61f2726d2528b94e01215b7e9dc6d03",
+   "type": "sha256_hash",
+   "threat": "Indicator that identifies a malware sample (payload)",
+   "malware": "AMOS",
+   "confidence": 100,
+   "date": "2026-11-30T20:35:39",
+   "tags": [
+    "Amos",
+    "ClickFix",
+    "Foxveil",
+    "macOS"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2062328/"
+  },
   {
    "ioc": "bestseller-buecher[.]com",
    "type": "domain",
@@ -17031,157 +17227,108 @@
     "RemcosRAT"
    ],
    "link": "https://threatfox.abuse.ch/ioc/2062139/"
-  },
-  {
-   "ioc": "103[.]83[.]87[.]173:14643",
-   "type": "ip:port",
-   "threat": "Indicator that identifies a botnet command&control server (C&C)",
-   "malware": "Remcos",
-   "confidence": 75,
-   "date": "2026-11-30T19:43:10",
-   "tags": [
-    "drb-ra",
-    "RAT",
-    "RemcosRAT"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2062138/"
-  },
-  {
-   "ioc": "102[.]220[.]163[.]126:14645",
-   "type": "ip:port",
-   "threat": "Indicator that identifies a botnet command&control server (C&C)",
-   "malware": "Remcos",
-   "confidence": 75,
-   "date": "2026-11-30T19:43:05",
-   "tags": [
-    "drb-ra",
-    "RAT",
-    "RemcosRAT"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2062137/"
-  },
-  {
-   "ioc": "hxxps://tecnologiaentusmanos[.]com[.]co/",
-   "type": "url",
-   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
-   "malware": "Unknown malware",
-   "confidence": 90,
-   "date": "2026-11-30T19:30:54",
-   "tags": [
-    "ClickFix"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2062131/"
-  },
-  {
-   "ioc": "hxxps://thebutler[.]group/",
-   "type": "url",
-   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
-   "malware": "Unknown malware",
-   "confidence": 90,
-   "date": "2026-11-30T19:30:54",
-   "tags": [
-    "ClickFix"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2062132/"
-  },
-  {
-   "ioc": "hxxps://tg88ka[.]net/",
-   "type": "url",
-   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
-   "malware": "Unknown malware",
-   "confidence": 90,
-   "date": "2026-11-30T19:30:54",
-   "tags": [
-    "ClickFix"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2062133/"
-  },
-  {
-   "ioc": "hxxps://thatsentertainmentsv[.]com/",
-   "type": "url",
-   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
-   "malware": "Unknown malware",
-   "confidence": 90,
-   "date": "2026-11-30T19:30:54",
-   "tags": [
-    "ClickFix"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2062134/"
-  },
-  {
-   "ioc": "hxxps://tickets-barcelona[.]org/",
-   "type": "url",
-   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
-   "malware": "Unknown malware",
-   "confidence": 90,
-   "date": "2026-11-30T19:30:54",
-   "tags": [
-    "ClickFix"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2062135/"
-  },
-  {
-   "ioc": "hxxps://warsanusantara[.]com/",
-   "type": "url",
-   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
-   "malware": "Unknown malware",
-   "confidence": 90,
-   "date": "2026-11-30T19:30:54",
-   "tags": [
-    "ClickFix"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2062136/"
-  },
-  {
-   "ioc": "hxxps://sailwars[.]com/",
-   "type": "url",
-   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
-   "malware": "Unknown malware",
-   "confidence": 90,
-   "date": "2026-11-30T19:30:53",
-   "tags": [
-    "ClickFix"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2062117/"
-  },
-  {
-   "ioc": "hxxps://qagency[.]dev/",
-   "type": "url",
-   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
-   "malware": "Unknown malware",
-   "confidence": 90,
-   "date": "2026-11-30T19:30:53",
-   "tags": [
-    "ClickFix"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2062118/"
-  },
-  {
-   "ioc": "hxxps://sbaanews[.]id/",
-   "type": "url",
-   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
-   "malware": "Unknown malware",
-   "confidence": 90,
-   "date": "2026-11-30T19:30:53",
-   "tags": [
-    "ClickFix"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2062119/"
-  },
-  {
-   "ioc": "hxxps://snf-fond[.]sumy[.]ua/",
-   "type": "url",
-   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
-   "malware": "Unknown malware",
-   "confidence": 90,
-   "date": "2026-11-30T19:30:53",
-   "tags": [
-    "ClickFix"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2062120/"
   }
  ],
  "urlhaus": [
+  {
+   "ioc": "hxxp://115[.]55[.]188[.]123:38930/i",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "Mozi"
+   ],
+   "date": "2026-11-30T20:47:07",
+   "link": "https://urlhaus.abuse.ch/url/4083204/"
+  },
+  {
+   "ioc": "hxxp://125[.]44[.]60[.]133:45260/bin[.]sh",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "Mozi"
+   ],
+   "date": "2026-11-30T20:47:06",
+   "link": "https://urlhaus.abuse.ch/url/4083203/"
+  },
+  {
+   "ioc": "hxxp://115[.]48[.]147[.]131:54905/i",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "Mozi"
+   ],
+   "date": "2026-11-30T20:47:06",
+   "link": "https://urlhaus.abuse.ch/url/4083202/"
+  },
+  {
+   "ioc": "hxxp://42[.]226[.]69[.]184:42358/bin[.]sh",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "Mozi"
+   ],
+   "date": "2026-11-30T20:47:06",
+   "link": "https://urlhaus.abuse.ch/url/4083201/"
+  },
+  {
+   "ioc": "hxxp://182[.]126[.]127[.]60:44485/bin[.]sh",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "Mozi"
+   ],
+   "date": "2026-11-30T20:47:05",
+   "link": "https://urlhaus.abuse.ch/url/4083200/"
+  },
+  {
+   "ioc": "hxxps://gitlab[.]com/wakkaflame/skriptgg/-/raw/main/SkriptGG[.]exe",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "gitlab",
+    "LummaStealer"
+   ],
+   "date": "2026-11-30T20:46:12",
+   "link": "https://urlhaus.abuse.ch/url/4083199/"
+  },
+  {
+   "ioc": "hxxps://gitlab[.]com/memphisray/escape-from-tarkov-cheat-undetected-with-aimbot-esp-wallhack-radar-hack-and-more/-/raw/main/eft_hack[.]zip",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "gitlab",
+    "LummaStealer"
+   ],
+   "date": "2026-11-30T20:46:09",
+   "link": "https://urlhaus.abuse.ch/url/4083198/"
+  },
+  {
+   "ioc": "hxxp://27[.]44[.]145[.]109:50677/bin[.]sh",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [],
+   "date": "2026-11-30T20:32:06",
+   "link": "https://urlhaus.abuse.ch/url/4083197/"
+  },
+  {
+   "ioc": "hxxp://219[.]155[.]201[.]108:46052/i",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "Mozi"
+   ],
+   "date": "2026-11-30T20:32:06",
+   "link": "https://urlhaus.abuse.ch/url/4083196/"
+  },
   {
    "ioc": "hxxps://raw[.]githubusercontent[.]com/cikafeee/cikafeee[.]github[.]io/refs/heads/main/data/1[.]9[.]zip",
    "host_it": false,
@@ -18967,123 +19114,6 @@
    ],
    "date": "2026-11-30T18:54:06",
    "link": "https://urlhaus.abuse.ch/url/4083055/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/AbuZafor99/Android-Java-/refs/heads/main/Assignment-1/app/src/androidTest/java/com/example/classdemo/public/fonts/fa-solid-600[.]ttf",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "github",
-    "js",
-    "VSCode"
-   ],
-   "date": "2026-11-30T18:54:06",
-   "link": "https://urlhaus.abuse.ch/url/4083054/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/lakshyatyagi24/login_assignment_Kenechukwu/refs/heads/main/login/src/components/public/fonts/fa-brand-400[.]orc",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "github",
-    "js",
-    "VSCode"
-   ],
-   "date": "2026-11-30T18:54:06",
-   "link": "https://urlhaus.abuse.ch/url/4083053/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/laxman-chaudhary/DevOpsByAlex/refs/heads/master/dh-s3-mount/config/public/fonts/fa-solid-600[.]ttf",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "github",
-    "js",
-    "VSCode"
-   ],
-   "date": "2026-11-30T18:54:06",
-   "link": "https://urlhaus.abuse.ch/url/4083052/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/Sadeepa11/elegance-mobile-app/refs/heads/main/app/src/main/java/com/nexora/elegance/ui/admin/public/fonts/fa-solid-600[.]ttf",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "github",
-    "js",
-    "VSCode"
-   ],
-   "date": "2026-11-30T18:54:05",
-   "link": "https://urlhaus.abuse.ch/url/4083051/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/elyse003/My-Temperature-Converter-Flutter-App/refs/heads/master/android/app/src/main/kotlin/com/example/temp_converter_final/public/fonts/fa-solid-600[.]ttf",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "github",
-    "js",
-    "VSCode"
-   ],
-   "date": "2026-11-30T18:53:09",
-   "link": "https://urlhaus.abuse.ch/url/4083050/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/JMNaveeth/SLT_First_Project/refs/heads/main/android/app/src/main/kotlin/com/example/theme_update/public/fonts/fa-solid-600[.]ttf",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "github",
-    "js",
-    "VSCode"
-   ],
-   "date": "2026-11-30T18:53:07",
-   "link": "https://urlhaus.abuse.ch/url/4083049/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/denuwan9/StudentManagmentSystem/refs/heads/main/project/bin/Debug/net6[.]0-windows/runtimes/unix/lib/netcoreapp2[.]1/public/fonts/fa-solid-600[.]ttf",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "github",
-    "js",
-    "VSCode"
-   ],
-   "date": "2026-11-30T18:53:07",
-   "link": "https://urlhaus.abuse.ch/url/4083048/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/uplancera/two-wheel-balancing-robot/refs/heads/master/libraries/MPU6050/examples/MPU6050_DMP6/Processing/MPUTeapot/public/fonts/fa-solid-600[.]ttf",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "github",
-    "js",
-    "VSCode"
-   ],
-   "date": "2026-11-30T18:53:07",
-   "link": "https://urlhaus.abuse.ch/url/4083047/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/Anurag-spec1/FinTrack/refs/heads/master/app/src/main/java/com/hustlers/fintrack/activities/public/fonts/fa-solid-600[.]ttf",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "github",
-    "js",
-    "VSCode"
-   ],
-   "date": "2026-11-30T18:53:06",
-   "link": "https://urlhaus.abuse.ch/url/4083046/"
   }
  ],
  "malware_top": [
@@ -19092,28 +19122,32 @@
    "count": 221
   },
   {
-   "name": "ClearFake",
-   "count": 76
-  },
-  {
    "name": "Vidar",
    "count": 72
   },
   {
+   "name": "ClearFake",
+   "count": 72
+  },
+  {
    "name": "Mirai",
-   "count": 68
+   "count": 71
   },
   {
    "name": "Unknown Stealer",
-   "count": 59
-  },
-  {
-   "name": "StrelaStealer",
-   "count": 27
+   "count": 61
   },
   {
    "name": "Cobalt Strike",
    "count": 26
+  },
+  {
+   "name": "StrelaStealer",
+   "count": 26
+  },
+  {
+   "name": "AMOS",
+   "count": 23
   },
   {
    "name": "Raven Stealer",
@@ -19125,10 +19159,6 @@
   },
   {
    "name": "SigLoader",
-   "count": 18
-  },
-  {
-   "name": "Jackskid",
    "count": 18
   },
   {
@@ -19144,7 +19174,7 @@
    "count": 17
   },
   {
-   "name": "AMOS",
+   "name": "Jackskid",
    "count": 17
   },
   {
@@ -19164,6 +19194,10 @@
    "count": 15
   },
   {
+   "name": "MopsStealer",
+   "count": 14
+  },
+  {
    "name": "VShell",
    "count": 13
   },
@@ -19173,10 +19207,6 @@
   },
   {
    "name": "RevStealer",
-   "count": 11
-  },
-  {
-   "name": "MopsStealer",
    "count": 11
   },
   {
@@ -19222,73 +19252,73 @@
    {
     "code": "US",
     "name": "United States",
-    "value": 56.64,
+    "value": 56.62,
     "rank": 1
    },
    {
     "code": "CA",
     "name": "Canada",
-    "value": 9.13,
+    "value": 9.21,
     "rank": 2
    },
    {
     "code": "GB",
     "name": "United Kingdom",
-    "value": 3.3,
+    "value": 3.36,
     "rank": 3
    },
    {
     "code": "FR",
     "name": "France",
-    "value": 3.03,
+    "value": 2.99,
     "rank": 4
    },
    {
     "code": "DE",
     "name": "Germany",
-    "value": 2.8,
+    "value": 2.78,
     "rank": 5
    },
    {
     "code": "IL",
     "name": "Israel",
-    "value": 2.53,
+    "value": 2.51,
     "rank": 6
    },
    {
     "code": "CN",
     "name": "China",
-    "value": 2.12,
+    "value": 2.1,
     "rank": 7
    },
    {
     "code": "MY",
     "name": "Malaysia",
-    "value": 2.08,
+    "value": 2.06,
     "rank": 8
    },
    {
     "code": "HK",
     "name": "Hong Kong",
-    "value": 1.19,
+    "value": 1.18,
     "rank": 9
-   },
-   {
-    "code": "IN",
-    "name": "India",
-    "value": 1.13,
-    "rank": 10
    },
    {
     "code": "AU",
     "name": "Australia",
     "value": 1.1,
+    "rank": 10
+   },
+   {
+    "code": "IN",
+    "name": "India",
+    "value": 1.09,
     "rank": 11
    },
    {
     "code": "SG",
     "name": "Singapore",
-    "value": 0.84,
+    "value": 0.83,
     "rank": 12
    }
   ],
@@ -19302,13 +19332,13 @@
    {
     "code": "US",
     "name": "United States",
-    "value": 56.31,
+    "value": 56.29,
     "rank": 1
    },
    {
     "code": "CA",
     "name": "Canada",
-    "value": 8.11,
+    "value": 8.13,
     "rank": 2
    },
    {
@@ -19320,7 +19350,7 @@
    {
     "code": "GB",
     "name": "United Kingdom",
-    "value": 2.95,
+    "value": 2.97,
     "rank": 4
    },
    {
@@ -19338,13 +19368,13 @@
    {
     "code": "FR",
     "name": "France",
-    "value": 2.12,
+    "value": 2.13,
     "rank": 7
    },
    {
     "code": "CN",
     "name": "China",
-    "value": 1.97,
+    "value": 1.96,
     "rank": 8
    },
    {
