@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T22:31:07Z",
+ "updated": "2026-11-30T23:01:17Z",
  "news": [
   {
    "id": "https://unit42.paloaltonetworks.com/cyberav3ngers-ics-attacks/",
@@ -13773,6 +13773,16 @@
    "last": "2026-11-30T13:16:34"
   },
   {
+   "name": "Sandworm",
+   "type": "apt",
+   "country": "RU",
+   "watch": true,
+   "mentions": 0,
+   "claims": 0,
+   "claims_it": 0,
+   "last": ""
+  },
+  {
    "name": "Lazarus Group",
    "type": "apt",
    "country": "KP",
@@ -13784,16 +13794,6 @@
   },
   {
    "name": "APT28",
-   "type": "apt",
-   "country": "RU",
-   "watch": true,
-   "mentions": 0,
-   "claims": 0,
-   "claims_it": 0,
-   "last": ""
-  },
-  {
-   "name": "Sandworm",
    "type": "apt",
    "country": "RU",
    "watch": true,
@@ -14516,6 +14516,47 @@
  },
  "known_actors": 1533,
  "iocs": [
+  {
+   "ioc": "hxxps://ankonbeautysaloon[.]com/",
+   "type": "url",
+   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
+   "malware": "Unknown malware",
+   "confidence": 90,
+   "date": "2026-11-30T23:00:50",
+   "tags": [
+    "ClickFix"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2062414/"
+  },
+  {
+   "ioc": "c091d1dce2a77f24ed6a7f67aa329b7cc8f53c32f596084c9b88c01c5b341baf",
+   "type": "sha256_hash",
+   "threat": "Indicator that identifies a malware sample (payload)",
+   "malware": "Unknown Stealer",
+   "confidence": 75,
+   "date": "2026-11-30T22:59:14",
+   "tags": [
+    "Clipper",
+    "jar",
+    "java",
+    "runelure",
+    "stealer"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2062413/"
+  },
+  {
+   "ioc": "62[.]60[.]226[.]184:443",
+   "type": "ip:port",
+   "threat": "Indicator that identifies a botnet command&control server (C&C)",
+   "malware": "Antidot",
+   "confidence": 100,
+   "date": "2026-11-30T22:53:57",
+   "tags": [
+    "Android",
+    "Antidot"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2062412/"
+  },
   {
    "ioc": "45[.]198[.]224[.]130:80",
    "type": "ip:port",
@@ -17260,48 +17301,969 @@
     "somatrelia"
    ],
    "link": "https://threatfox.abuse.ch/ioc/2062212/"
-  },
-  {
-   "ioc": "cbc87a56bd08a77a090ac2fa5e295ca43fa7cfaf8cc190b42a01eccbf8c42cae",
-   "type": "sha256_hash",
-   "threat": "Indicator that identifies a malware sample (payload)",
-   "malware": "Unknown Stealer",
-   "confidence": 85,
-   "date": "2026-11-30T20:14:43",
-   "tags": [
-    "Decoy",
-    "somatrelia"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2062213/"
-  },
-  {
-   "ioc": "470f94a3c4a3df74ca1db2a1fd87917ca10b6b6c19a4c81ea925a317d7cea2ad",
-   "type": "sha256_hash",
-   "threat": "Indicator that identifies a malware sample (payload)",
-   "malware": "Unknown Stealer",
-   "confidence": 85,
-   "date": "2026-11-30T20:14:43",
-   "tags": [
-    "Decoy",
-    "somatrelia"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2062214/"
-  },
-  {
-   "ioc": "plugin-tool[.]pro",
-   "type": "domain",
-   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
-   "malware": "Unknown Stealer",
-   "confidence": 85,
-   "date": "2026-11-30T20:14:42",
-   "tags": [
-    "Fake-installer",
-    "somatrelia"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2062209/"
   }
  ],
  "urlhaus": [
+  {
+   "ioc": "hxxp://115[.]49[.]27[.]206:44339/i",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "32-bit",
+    "elf",
+    "mips",
+    "Mozi"
+   ],
+   "date": "2026-11-30T22:51:17",
+   "link": "https://urlhaus.abuse.ch/url/4083378/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/musamaUet/blockchain-faucets-app/refs/heads/master/src/utils/public/fonts/fa-brand-400[.]orc",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "github",
+    "js",
+    "VSCode"
+   ],
+   "date": "2026-11-30T22:51:17",
+   "link": "https://urlhaus.abuse.ch/url/4083377/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/nuhan021/smart_home_ui/refs/heads/main/android/app/src/main/kotlin/com/example/smart_home/public/fonts/fa-solid-600[.]ttf",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "github",
+    "js",
+    "VSCode"
+   ],
+   "date": "2026-11-30T22:51:17",
+   "link": "https://urlhaus.abuse.ch/url/4083376/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/Yar-Muhammad-Awaim/AegisExam/refs/heads/main/Academic/StoredProcedures/public/fonts/fa-solid-600[.]ttf",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "github",
+    "js",
+    "VSCode"
+   ],
+   "date": "2026-11-30T22:51:17",
+   "link": "https://urlhaus.abuse.ch/url/4083375/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/emandeyab/spring-bootcamp-tasks/refs/heads/main/10[.]Hibernate-Task2/src/main/java/com/spring/hibernate/hql/model/public/fonts/fa-solid-600[.]ttf",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "github",
+    "js",
+    "VSCode"
+   ],
+   "date": "2026-11-30T22:51:17",
+   "link": "https://urlhaus.abuse.ch/url/4083374/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/farhan345/diagnosify/refs/heads/main/android/app/src/main/kotlin/com/example/diagnosify/public/fonts/fa-solid-600[.]ttf",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "github",
+    "js",
+    "VSCode"
+   ],
+   "date": "2026-11-30T22:51:17",
+   "link": "https://urlhaus.abuse.ch/url/4083373/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/Jamil255/DSA/refs/heads/main/75%20leetcode/array/leetcode/day1/public/fonts/fa-solid-600[.]ttf",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "github",
+    "js",
+    "VSCode"
+   ],
+   "date": "2026-11-30T22:51:17",
+   "link": "https://urlhaus.abuse.ch/url/4083372/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/RAVIKUMAR18371/DSA_UsingJAVA/refs/heads/master/GreedyApproach/InterviewProblems/public/fonts/fa-solid-600[.]ttf",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "github",
+    "js",
+    "VSCode"
+   ],
+   "date": "2026-11-30T22:51:17",
+   "link": "https://urlhaus.abuse.ch/url/4083371/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/KavinduLakshanFernando/lapShop-Project-Service-Order/refs/heads/main/src/main/java/com/ijse/eca/orders/api/dto/public/fonts/fa-solid-600[.]ttf",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "github",
+    "js",
+    "VSCode"
+   ],
+   "date": "2026-11-30T22:51:17",
+   "link": "https://urlhaus.abuse.ch/url/4083370/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/emtiazahmedanik/Flutter-E-commerce-app-/refs/heads/main/android/app/src/main/kotlin/com/example/craft_bay/public/fonts/fa-solid-600[.]ttf",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "github",
+    "js",
+    "VSCode"
+   ],
+   "date": "2026-11-30T22:51:17",
+   "link": "https://urlhaus.abuse.ch/url/4083369/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/achiniEsandi/MADTutorial2/refs/heads/feature/login_page/app/src/main/java/com/example/myapplication/ui/theme/public/fonts/fa-solid-600[.]ttf",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "github",
+    "js",
+    "VSCode"
+   ],
+   "date": "2026-11-30T22:51:17",
+   "link": "https://urlhaus.abuse.ch/url/4083368/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/emtiazahmedanik/Global-Net-social-networking-/refs/heads/main/android/app/src/main/kotlin/com/example/jdadzok/public/fonts/fa-solid-600[.]ttf",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "github",
+    "js",
+    "VSCode"
+   ],
+   "date": "2026-11-30T22:51:17",
+   "link": "https://urlhaus.abuse.ch/url/4083367/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/muqeeturrahman/footcap/refs/heads/main/footcap/assets/css/public/fonts/fa-solid-600[.]ttf",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "github",
+    "js",
+    "VSCode"
+   ],
+   "date": "2026-11-30T22:51:17",
+   "link": "https://urlhaus.abuse.ch/url/4083366/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/bodefavour/UNIOSUN-HMS-c/refs/heads/main/hotelbooking/inc/sendgrid/examples/helpers/contacts/public/fonts/fa-solid-600[.]ttf",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "github",
+    "js",
+    "VSCode"
+   ],
+   "date": "2026-11-30T22:51:17",
+   "link": "https://urlhaus.abuse.ch/url/4083365/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/0326ashi/Spring-Boot-Microservice/refs/heads/main/product-service/src/main/java/com/sliit/product_service/controller/public/fonts/fa-solid-600[.]ttf",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "github",
+    "js",
+    "VSCode"
+   ],
+   "date": "2026-11-30T22:51:17",
+   "link": "https://urlhaus.abuse.ch/url/4083364/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/Sristy72/favorites_place_app/refs/heads/master/android/app/src/main/kotlin/com/example/favorites_place_app/public/fonts/fa-solid-600[.]ttf",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "github",
+    "js",
+    "VSCode"
+   ],
+   "date": "2026-11-30T22:51:17",
+   "link": "https://urlhaus.abuse.ch/url/4083363/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/dave-get/blog-backend/refs/heads/main/internal/platform/database/public/fonts/fa-solid-600[.]ttf",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "github",
+    "js",
+    "VSCode"
+   ],
+   "date": "2026-11-30T22:51:17",
+   "link": "https://urlhaus.abuse.ch/url/4083362/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/i-MMANTECH/SIWES-College-/refs/heads/main/Siwes%20Project/css/public/fonts/fa-solid-600[.]ttf",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "github",
+    "js",
+    "VSCode"
+   ],
+   "date": "2026-11-30T22:51:17",
+   "link": "https://urlhaus.abuse.ch/url/4083361/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/Isaac-1-lang/Wui_Work/refs/heads/main/Tailwindcss/Nike/html/images/public/fonts/fa-solid-600[.]ttf",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "github",
+    "js",
+    "VSCode"
+   ],
+   "date": "2026-11-30T22:51:16",
+   "link": "https://urlhaus.abuse.ch/url/4083360/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/armeleger/alu_connect/refs/heads/main/android/app/src/main/kotlin/com/yourname/aluconnect/alu_connect/public/fonts/fa-solid-600[.]ttf",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "github",
+    "js",
+    "VSCode"
+   ],
+   "date": "2026-11-30T22:51:16",
+   "link": "https://urlhaus.abuse.ch/url/4083359/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/JMNaveeth/Sales-Reporting-Mobile-App/refs/heads/main/android/app/src/main/kotlin/com/example/sales_report_app/public/fonts/fa-solid-600[.]ttf",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "github",
+    "js",
+    "VSCode"
+   ],
+   "date": "2026-11-30T22:51:16",
+   "link": "https://urlhaus.abuse.ch/url/4083358/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/Adi9876/AA-zk-n-eth/refs/heads/main/zkout/interfaces/IAccount[.]sol/public/fonts/fa-solid-600[.]ttf",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "github",
+    "js",
+    "VSCode"
+   ],
+   "date": "2026-11-30T22:51:16",
+   "link": "https://urlhaus.abuse.ch/url/4083357/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/morachake/Kieps-skies/refs/heads/main/module-1/notes/drumkit/images/public/fonts/fa-solid-600[.]ttf",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "github",
+    "js",
+    "VSCode"
+   ],
+   "date": "2026-11-30T22:51:16",
+   "link": "https://urlhaus.abuse.ch/url/4083356/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/denuwan9/service/refs/heads/master/src/main/java/com/skillmentor/service/controllers/v1/public/fonts/fa-solid-600[.]ttf",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "github",
+    "js",
+    "VSCode"
+   ],
+   "date": "2026-11-30T22:51:16",
+   "link": "https://urlhaus.abuse.ch/url/4083355/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/Theng-maker/volunteer/refs/heads/main/assets/image/opportunities/Agriculture/card-17/public/fonts/fa-solid-600[.]ttf",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "github",
+    "js",
+    "VSCode"
+   ],
+   "date": "2026-11-30T22:51:16",
+   "link": "https://urlhaus.abuse.ch/url/4083354/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/soringifei/sorin-clipper-catalog/refs/heads/main/media/public/fonts/fa-brand-400[.]orc",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "github",
+    "js",
+    "VSCode"
+   ],
+   "date": "2026-11-30T22:51:16",
+   "link": "https://urlhaus.abuse.ch/url/4083353/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/kartiksaini957/jaretMobilApp/refs/heads/main/android/app/src/main/kotlin/com/example/flutter_application_1/public/fonts/fa-solid-600[.]ttf",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "github",
+    "js",
+    "VSCode"
+   ],
+   "date": "2026-11-30T22:51:16",
+   "link": "https://urlhaus.abuse.ch/url/4083352/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/Waliur-Rafiq-Sami/study-hub/refs/heads/main/android/app/src/main/kotlin/com/example/study_hub/public/fonts/fa-solid-600[.]ttf",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "github",
+    "js",
+    "VSCode"
+   ],
+   "date": "2026-11-30T22:51:16",
+   "link": "https://urlhaus.abuse.ch/url/4083351/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/AbuZafor99/Fable-TV/refs/heads/main/android/app/src/main/kotlin/com/streamworld/streamworld/public/fonts/fa-solid-600[.]ttf",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "github",
+    "js",
+    "VSCode"
+   ],
+   "date": "2026-11-30T22:51:16",
+   "link": "https://urlhaus.abuse.ch/url/4083350/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/mdrezuanislamridoy/ExpressJS/refs/heads/master/ExpressWithFrontend/client/src/assets/public/fonts/fa-brand-400[.]orc",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "github",
+    "js",
+    "VSCode"
+   ],
+   "date": "2026-11-30T22:51:16",
+   "link": "https://urlhaus.abuse.ch/url/4083349/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/Semulli/TodoApp/refs/heads/main/obj/Debug/net10[.]0/ref/public/fonts/fa-solid-600[.]ttf",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "github",
+    "js",
+    "VSCode"
+   ],
+   "date": "2026-11-30T22:51:16",
+   "link": "https://urlhaus.abuse.ch/url/4083348/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/Sadeepa11/ecommerce-modernization/refs/heads/main/techmart-ejb/src/main/java/com/techmart/ejb/public/fonts/fa-solid-600[.]ttf",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "github",
+    "js",
+    "VSCode"
+   ],
+   "date": "2026-11-30T22:51:16",
+   "link": "https://urlhaus.abuse.ch/url/4083347/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/AshirRahman/CRUD_Project/refs/heads/main/android/app/src/main/kotlin/com/example/android_projects/public/fonts/fa-solid-600[.]ttf",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "github",
+    "js",
+    "VSCode"
+   ],
+   "date": "2026-11-30T22:51:12",
+   "link": "https://urlhaus.abuse.ch/url/4083346/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/Full-Stack-Bootcamp-Spring-and-Angular/full-stack-bootcamp-spring-angular-weekly-tasks-ayagamal-tech/refs/heads/main/Task2/task1/out/production/Task1/com/app/public/fonts/fa-solid-600[.]ttf",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "github",
+    "js",
+    "VSCode"
+   ],
+   "date": "2026-11-30T22:51:12",
+   "link": "https://urlhaus.abuse.ch/url/4083345/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/AshirRahman/to_do_app/refs/heads/main/android/app/src/main/kotlin/com/example/android_projects/public/fonts/fa-solid-600[.]ttf",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "github",
+    "js",
+    "VSCode"
+   ],
+   "date": "2026-11-30T22:51:12",
+   "link": "https://urlhaus.abuse.ch/url/4083344/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/SaweenAbey/READLY-E-Book-Reading-Mobile-Application/refs/heads/main/app/src/androidTest/java/com/example/readly_ebook/public/fonts/fa-solid-600[.]ttf",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "github",
+    "js",
+    "VSCode"
+   ],
+   "date": "2026-11-30T22:51:12",
+   "link": "https://urlhaus.abuse.ch/url/4083343/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/ammad-ahmed1/core-js-project/refs/heads/main/script/api-and-service/public/fonts/fa-solid-600[.]ttf",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "github",
+    "js",
+    "VSCode"
+   ],
+   "date": "2026-11-30T22:51:12",
+   "link": "https://urlhaus.abuse.ch/url/4083342/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/Eshani-shashindi/evently-event-management/refs/heads/main/src/main/java/com/admin/public/fonts/fa-solid-600[.]ttf",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "github",
+    "js",
+    "VSCode"
+   ],
+   "date": "2026-11-30T22:51:12",
+   "link": "https://urlhaus.abuse.ch/url/4083341/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/SaweenAbey/EMS-Backend/refs/heads/main/src/main/java/net/EmployeeManagement/ems/service/impl/public/fonts/fa-solid-600[.]ttf",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "github",
+    "js",
+    "VSCode"
+   ],
+   "date": "2026-11-30T22:51:12",
+   "link": "https://urlhaus.abuse.ch/url/4083340/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/Mattar17/Udemy/refs/heads/main/Udemy[.]Presentation/bin/Debug/net8[.]0/runtimes/unix/lib/net6[.]0/public/fonts/fa-solid-600[.]ttf",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "github",
+    "js",
+    "VSCode"
+   ],
+   "date": "2026-11-30T22:51:12",
+   "link": "https://urlhaus.abuse.ch/url/4083339/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/g-zenr/Flutter-Nodejs--Login-Template/refs/heads/main/android/app/src/main/kotlin/com/example/flutter_application_1/public/fonts/fa-solid-600[.]ttf",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "github",
+    "js",
+    "VSCode"
+   ],
+   "date": "2026-11-30T22:51:12",
+   "link": "https://urlhaus.abuse.ch/url/4083338/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/maimuna-t-333/a5-dev-bo-a-rd/refs/heads/main/A5-Dev-Board/assets/public/fonts/fa-solid-600[.]ttf",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "github",
+    "js",
+    "VSCode"
+   ],
+   "date": "2026-11-30T22:51:12",
+   "link": "https://urlhaus.abuse.ch/url/4083337/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/emtiazahmedanik/devemtiazecommerce/refs/heads/main/android/app/src/main/kotlin/com/example/devemtiazecom/public/fonts/fa-solid-600[.]ttf",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "github",
+    "js",
+    "VSCode"
+   ],
+   "date": "2026-11-30T22:51:12",
+   "link": "https://urlhaus.abuse.ch/url/4083336/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/Anurag-spec1/FindIt/refs/heads/master/app/src/androidTest/java/com/example/cloudinary/public/fonts/fa-solid-600[.]ttf",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "github",
+    "js",
+    "VSCode"
+   ],
+   "date": "2026-11-30T22:51:11",
+   "link": "https://urlhaus.abuse.ch/url/4083335/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/emtiazahmedanik/TMDB-Movies/refs/heads/main/android/app/src/main/kotlin/com/example/tmdbmovies/public/fonts/fa-solid-600[.]ttf",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "github",
+    "js",
+    "VSCode"
+   ],
+   "date": "2026-11-30T22:51:11",
+   "link": "https://urlhaus.abuse.ch/url/4083334/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/AshirRahman/test/refs/heads/main/android/app/src/main/kotlin/com/example/flutter_application_1/public/fonts/fa-solid-600[.]ttf",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "github",
+    "js",
+    "VSCode"
+   ],
+   "date": "2026-11-30T22:51:11",
+   "link": "https://urlhaus.abuse.ch/url/4083333/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/Push1697/rhce-ex294-lab/refs/heads/main/vagrant/provision/public/fonts/fa-solid-600[.]ttf",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "github",
+    "js",
+    "VSCode"
+   ],
+   "date": "2026-11-30T22:51:11",
+   "link": "https://urlhaus.abuse.ch/url/4083332/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/mehedishishir0/GO-FIRST-API/refs/heads/main/rest/handlers/blog/public/fonts/fa-solid-600[.]ttf",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "github",
+    "js",
+    "VSCode"
+   ],
+   "date": "2026-11-30T22:51:11",
+   "link": "https://urlhaus.abuse.ch/url/4083331/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/ASDENUWAN/CS-project-backend/refs/heads/main/userManagement/passwordManage/public/fonts/fa-solid-600[.]ttf",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "github",
+    "js",
+    "VSCode"
+   ],
+   "date": "2026-11-30T22:51:11",
+   "link": "https://urlhaus.abuse.ch/url/4083330/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/Semulli/PizzaWorld/refs/heads/main/PizzaWorld/Platforms/Android/Resources/values/public/fonts/fa-solid-600[.]ttf",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "github",
+    "js",
+    "VSCode"
+   ],
+   "date": "2026-11-30T22:51:11",
+   "link": "https://urlhaus.abuse.ch/url/4083329/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/AbuZafor99/earthQforecast/refs/heads/main/android/app/src/main/kotlin/com/earthqforcast/earthqforcast/public/fonts/fa-solid-600[.]ttf",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "github",
+    "js",
+    "VSCode"
+   ],
+   "date": "2026-11-30T22:51:11",
+   "link": "https://urlhaus.abuse.ch/url/4083328/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/Tharindudesh43/Energy-Monitoring-Mobile-Application/refs/heads/main/android/app/src/main/kotlin/com/example/energy_application/public/fonts/fa-solid-600[.]ttf",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "github",
+    "js",
+    "VSCode"
+   ],
+   "date": "2026-11-30T22:51:11",
+   "link": "https://urlhaus.abuse.ch/url/4083327/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/Full-Stack-Bootcamp-Spring-and-Angular/full-stack-bootcamp-spring-angular-weekly-tasks-TalaAlmansour2000/refs/heads/main/Task6-UserFormTags/src/main/webapp/WEB-INF/view/userProfile/public/fonts/fa-solid-600[.]ttf",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "github",
+    "js",
+    "VSCode"
+   ],
+   "date": "2026-11-30T22:51:11",
+   "link": "https://urlhaus.abuse.ch/url/4083326/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/mdimamhosen/DSA-Practice/refs/heads/main/CF%20Practise/Self/output/public/fonts/fa-solid-600[.]ttf",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "github",
+    "js",
+    "VSCode"
+   ],
+   "date": "2026-11-30T22:51:11",
+   "link": "https://urlhaus.abuse.ch/url/4083325/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/DaviBarros/apireservapoltrona/refs/heads/main/src/main/java/com/api/fibbo/poltrona/controller/public/fonts/fa-solid-600[.]ttf",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "github",
+    "js",
+    "VSCode"
+   ],
+   "date": "2026-11-30T22:51:11",
+   "link": "https://urlhaus.abuse.ch/url/4083324/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/KavinduLakshanFernando/lapShop-Project-Service-Product/refs/heads/main/src/main/java/com/ijse/eca/products/api/dto/public/fonts/fa-solid-600[.]ttf",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "github",
+    "js",
+    "VSCode"
+   ],
+   "date": "2026-11-30T22:51:11",
+   "link": "https://urlhaus.abuse.ch/url/4083323/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/Tharindudesh43/Remider_app_flutter/refs/heads/main/android/app/src/main/kotlin/com/example/smart_to_do_app/public/fonts/fa-solid-600[.]ttf",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "github",
+    "js",
+    "VSCode"
+   ],
+   "date": "2026-11-30T22:51:11",
+   "link": "https://urlhaus.abuse.ch/url/4083322/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/Abhey518/Java-GUI-Assignment/refs/heads/main/Project%20File/out/production/GUI/Registration_GUI/public/fonts/fa-solid-600[.]ttf",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "github",
+    "js",
+    "VSCode"
+   ],
+   "date": "2026-11-30T22:51:11",
+   "link": "https://urlhaus.abuse.ch/url/4083321/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/lastmeta/EvrmoreElectrumx/refs/heads/main/databases/electrumx/public/fonts/fa-solid-600[.]ttf",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "github",
+    "js",
+    "VSCode"
+   ],
+   "date": "2026-11-30T22:51:11",
+   "link": "https://urlhaus.abuse.ch/url/4083320/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/zainhaider-123/formal-verification-of-microservices-interactions/refs/heads/main/00-admin/meeting-notes/public/fonts/fa-solid-600[.]ttf",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "github",
+    "js",
+    "VSCode"
+   ],
+   "date": "2026-11-30T22:51:11",
+   "link": "https://urlhaus.abuse.ch/url/4083319/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/mdimamhosen/UltimateBackend/refs/heads/main/SystemDesign/ApiGateway/MicroService/backend/services/auth/public/fonts/fa-solid-600[.]ttf",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "github",
+    "js",
+    "VSCode"
+   ],
+   "date": "2026-11-30T22:51:11",
+   "link": "https://urlhaus.abuse.ch/url/4083318/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/Ritik137/Servlet-practice-2/refs/heads/main/target/m2e-wtp/web-resources/META-INF/maven/com[.]ritik/Youtube/public/fonts/fa-solid-600[.]ttf",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "github",
+    "js",
+    "VSCode"
+   ],
+   "date": "2026-11-30T22:51:11",
+   "link": "https://urlhaus.abuse.ch/url/4083317/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/mdimamhosen/homelab/refs/heads/main/data/filebrowser/config/public/fonts/fa-solid-600[.]ttf",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "github",
+    "js",
+    "VSCode"
+   ],
+   "date": "2026-11-30T22:51:11",
+   "link": "https://urlhaus.abuse.ch/url/4083316/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/saurabhikulkarni/brighthex-dream24-7/refs/heads/master/android/app/src/main/kotlin/com/brighthex/dream247/public/fonts/fa-solid-600[.]ttf",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "github",
+    "js",
+    "VSCode"
+   ],
+   "date": "2026-11-30T22:51:11",
+   "link": "https://urlhaus.abuse.ch/url/4083315/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/AMOSAD0/Meal-Recommendation/refs/heads/main/android/app/src/main/kotlin/com/example/meal_recommendation/public/fonts/fa-solid-600[.]ttf",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "github",
+    "js",
+    "VSCode"
+   ],
+   "date": "2026-11-30T22:51:11",
+   "link": "https://urlhaus.abuse.ch/url/4083314/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/tamim-hasan-01/cart_1/refs/heads/master/app/src/main/java/com/example/cart_1/ui/auth/public/fonts/fa-solid-600[.]ttf",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "github",
+    "js",
+    "VSCode"
+   ],
+   "date": "2026-11-30T22:51:11",
+   "link": "https://urlhaus.abuse.ch/url/4083313/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/UroojFatim/n8n-automations/refs/heads/main/01-daily-tech-digest/public/fonts/fa-solid-600[.]ttf",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "github",
+    "js",
+    "VSCode"
+   ],
+   "date": "2026-11-30T22:51:11",
+   "link": "https://urlhaus.abuse.ch/url/4083312/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/lilynnn27/137_Project/refs/heads/main/apache-maven-3[.]9[.]6/lib/jansi-native/Windows/x86/public/fonts/fa-solid-600[.]ttf",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "github",
+    "js",
+    "VSCode"
+   ],
+   "date": "2026-11-30T22:51:11",
+   "link": "https://urlhaus.abuse.ch/url/4083311/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/Jamil255/helm-git/refs/heads/main/helm-chart/templates/tests/public/fonts/fa-solid-600[.]ttf",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "github",
+    "js",
+    "VSCode"
+   ],
+   "date": "2026-11-30T22:51:11",
+   "link": "https://urlhaus.abuse.ch/url/4083310/"
+  },
+  {
+   "ioc": "hxxp://115[.]49[.]196[.]135:49444/i",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "Mozi"
+   ],
+   "date": "2026-11-30T22:47:07",
+   "link": "https://urlhaus.abuse.ch/url/4083309/"
+  },
+  {
+   "ioc": "hxxp://115[.]55[.]11[.]163:45349/i",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [],
+   "date": "2026-11-30T22:47:07",
+   "link": "https://urlhaus.abuse.ch/url/4083308/"
+  },
+  {
+   "ioc": "hxxp://179[.]49[.]213[.]85:33616/bin[.]sh",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "mirai"
+   ],
+   "date": "2026-11-30T22:47:06",
+   "link": "https://urlhaus.abuse.ch/url/4083307/"
+  },
+  {
+   "ioc": "hxxp://182[.]113[.]204[.]116:38784/i",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "Mozi"
+   ],
+   "date": "2026-11-30T22:47:06",
+   "link": "https://urlhaus.abuse.ch/url/4083306/"
+  },
+  {
+   "ioc": "hxxp://60[.]211[.]102[.]189:43895/i",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "Mozi"
+   ],
+   "date": "2026-11-30T22:32:06",
+   "link": "https://urlhaus.abuse.ch/url/4083305/"
+  },
+  {
+   "ioc": "hxxp://42[.]4[.]116[.]180:44513/i",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [],
+   "date": "2026-11-30T22:32:06",
+   "link": "https://urlhaus.abuse.ch/url/4083304/"
+  },
   {
    "ioc": "hxxps://github[.]com/YedujaPuf60/tt-no-wm/releases/download/v0[.]1[.]0/tt-no-wm-v0[.]1[.]0-win64[.]zip",
    "host_it": false,
@@ -18257,922 +19219,12 @@
    ],
    "date": "2026-11-30T22:01:12",
    "link": "https://urlhaus.abuse.ch/url/4083229/"
-  },
-  {
-   "ioc": "hxxps://github[.]com/Red2076-arch/waifu2x-image-upscaler-windows/releases/download/v3[.]3[.]6/Waifu2x[.]AI[.]Image[.]Upscaler[.]for[.]Windows[.]3[.]3[.]6[.]zip",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "dll-sideloading",
-    "github",
-    "zip"
-   ],
-   "date": "2026-11-30T22:01:12",
-   "link": "https://urlhaus.abuse.ch/url/4083228/"
-  },
-  {
-   "ioc": "hxxps://github[.]com/Dev0518-eng/bee-swarm-macro-windows/releases/download/v1[.]2[.]9/Bee[.]Swarm[.]Simulator[.]Macro[.]for[.]Windows[.]1[.]2[.]9[.]zip",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "dll-sideloading",
-    "github",
-    "zip"
-   ],
-   "date": "2026-11-30T22:01:12",
-   "link": "https://urlhaus.abuse.ch/url/4083227/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/Umbra9179/clipboard-history-manager-windows/refs/heads/main/Windows-Clipboard-History-Manager[.]zip",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "dll-sideloading",
-    "github",
-    "zip"
-   ],
-   "date": "2026-11-30T22:01:11",
-   "link": "https://urlhaus.abuse.ch/url/4083226/"
-  },
-  {
-   "ioc": "hxxps://github[.]com/Orixnova0688/terraria-mod-loader-windows/releases/download/v3[.]1[.]1/Terraria[.]Mod[.]Loader[.]3[.]1[.]1[.]zip",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "dll-sideloading",
-    "github",
-    "zip"
-   ],
-   "date": "2026-11-30T22:01:11",
-   "link": "https://urlhaus.abuse.ch/url/4083225/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/tangolab39/windows-image-viewer-qt/refs/heads/main/Windows-Image-Viewer--Photo-Manager[.]zip",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "dll-sideloading",
-    "github",
-    "zip"
-   ],
-   "date": "2026-11-30T22:01:11",
-   "link": "https://urlhaus.abuse.ch/url/4083224/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/rowan1072/windows-titlebar-blur-customizer/refs/heads/main/Windows-Title-Bar-Blur-Customizer[.]zip",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "dll-sideloading",
-    "github",
-    "zip"
-   ],
-   "date": "2026-11-30T22:01:11",
-   "link": "https://urlhaus.abuse.ch/url/4083223/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/umbra0688/windows-clipboard-manager-sync/refs/heads/main/Windows-Clipboard-Manager--Sync[.]zip",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "dll-sideloading",
-    "github",
-    "zip"
-   ],
-   "date": "2026-11-30T22:01:11",
-   "link": "https://urlhaus.abuse.ch/url/4083222/"
-  },
-  {
-   "ioc": "hxxps://github[.]com/rowan1072/windows-titlebar-blur-customizer/releases/download/v2[.]3[.]0/Windows[.]Title[.]Bar[.]Blur[.]Customizer[.]2[.]3[.]0[.]zip",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "dll-sideloading",
-    "github",
-    "zip"
-   ],
-   "date": "2026-11-30T22:01:11",
-   "link": "https://urlhaus.abuse.ch/url/4083221/"
-  },
-  {
-   "ioc": "hxxps://github[.]com/umbra0688/windows-clipboard-manager-sync/releases/download/v1[.]9[.]8/Windows-Clipboard-Manager--Sync[.]zip",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "dll-sideloading",
-    "github",
-    "zip"
-   ],
-   "date": "2026-11-30T22:01:11",
-   "link": "https://urlhaus.abuse.ch/url/4083220/"
-  },
-  {
-   "ioc": "hxxps://github[.]com/umbra0688/windows-clipboard-manager-sync/releases/download/v2[.]6[.]4/Windows-Clipboard-Manager--Sync[.]zip",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "dll-sideloading",
-    "github",
-    "zip"
-   ],
-   "date": "2026-11-30T22:01:11",
-   "link": "https://urlhaus.abuse.ch/url/4083219/"
-  },
-  {
-   "ioc": "hxxp://112[.]239[.]99[.]159:42847/bin[.]sh",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "32-bit",
-    "elf",
-    "mips",
-    "Mozi"
-   ],
-   "date": "2026-11-30T21:56:11",
-   "link": "https://urlhaus.abuse.ch/url/4083218/"
-  },
-  {
-   "ioc": "hxxp://115[.]57[.]212[.]59:56082/i",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "Mozi"
-   ],
-   "date": "2026-11-30T21:47:14",
-   "link": "https://urlhaus.abuse.ch/url/4083217/"
-  },
-  {
-   "ioc": "hxxp://120[.]84[.]213[.]46:32947/i",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [],
-   "date": "2026-11-30T21:32:06",
-   "link": "https://urlhaus.abuse.ch/url/4083216/"
-  },
-  {
-   "ioc": "hxxps://gitlab[.]com/Doublelife/escape-from-tarkov-cheat-undetected-with-aimbot-esp-wallhack-radar-hack-and-more/-/raw/main/eft_hack[.]zip",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "gitlab",
-    "LummaStealer"
-   ],
-   "date": "2026-11-30T21:18:09",
-   "link": "https://urlhaus.abuse.ch/url/4083215/"
-  },
-  {
-   "ioc": "hxxp://42[.]226[.]69[.]184:42358/i",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "Mozi"
-   ],
-   "date": "2026-11-30T21:18:05",
-   "link": "https://urlhaus.abuse.ch/url/4083214/"
-  },
-  {
-   "ioc": "hxxps://shaderzne[.]b-cdn[.]net/shaderzonee[.]zip",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "kitwatch",
-    "phishing",
-    "shaderzone.org"
-   ],
-   "date": "2026-11-30T21:17:24",
-   "link": "https://urlhaus.abuse.ch/url/4083213/"
-  },
-  {
-   "ioc": "hxxp://103[.]190[.]23[.]91:41279/i",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "Mozi"
-   ],
-   "date": "2026-11-30T21:17:05",
-   "link": "https://urlhaus.abuse.ch/url/4083212/"
-  },
-  {
-   "ioc": "hxxp://103[.]190[.]23[.]91:41279/bin[.]sh",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "Mozi"
-   ],
-   "date": "2026-11-30T21:17:05",
-   "link": "https://urlhaus.abuse.ch/url/4083211/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/Cyypng/cyypng[.]github[.]io/refs/heads/main/contents/Latest-1[.]9-beta[.]4[.]zip",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "github",
-    "SmartLoader",
-    "zip"
-   ],
-   "date": "2026-11-30T21:07:05",
-   "link": "https://urlhaus.abuse.ch/url/4083210/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/eduardopini/eduardopini[.]github[.]io/refs/heads/main/transelementate/Application_1[.]9[.]zip",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "github",
-    "SmartLoader",
-    "zip"
-   ],
-   "date": "2026-11-30T21:06:05",
-   "link": "https://urlhaus.abuse.ch/url/4083209/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/dakudaddy3390/dakudaddy3390[.]github[.]io/refs/heads/main/_includes/nepotistical[.]zip",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "github",
-    "SmartLoader",
-    "zip"
-   ],
-   "date": "2026-11-30T21:06:05",
-   "link": "https://urlhaus.abuse.ch/url/4083208/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/DIEGO879112/diego879112[.]github[.]io/refs/heads/main/assets/works/v2[.]9[.]zip",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "github",
-    "SmartLoader",
-    "zip"
-   ],
-   "date": "2026-11-30T21:06:05",
-   "link": "https://urlhaus.abuse.ch/url/4083207/"
-  },
-  {
-   "ioc": "hxxp://120[.]84[.]213[.]46:32947/bin[.]sh",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [],
-   "date": "2026-11-30T21:02:07",
-   "link": "https://urlhaus.abuse.ch/url/4083206/"
-  },
-  {
-   "ioc": "hxxp://182[.]119[.]162[.]210:57231/i",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "Mozi"
-   ],
-   "date": "2026-11-30T21:02:06",
-   "link": "https://urlhaus.abuse.ch/url/4083205/"
-  },
-  {
-   "ioc": "hxxp://115[.]55[.]188[.]123:38930/i",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "Mozi"
-   ],
-   "date": "2026-11-30T20:47:07",
-   "link": "https://urlhaus.abuse.ch/url/4083204/"
-  },
-  {
-   "ioc": "hxxp://125[.]44[.]60[.]133:45260/bin[.]sh",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "Mozi"
-   ],
-   "date": "2026-11-30T20:47:06",
-   "link": "https://urlhaus.abuse.ch/url/4083203/"
-  },
-  {
-   "ioc": "hxxp://115[.]48[.]147[.]131:54905/i",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "Mozi"
-   ],
-   "date": "2026-11-30T20:47:06",
-   "link": "https://urlhaus.abuse.ch/url/4083202/"
-  },
-  {
-   "ioc": "hxxp://42[.]226[.]69[.]184:42358/bin[.]sh",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "Mozi"
-   ],
-   "date": "2026-11-30T20:47:06",
-   "link": "https://urlhaus.abuse.ch/url/4083201/"
-  },
-  {
-   "ioc": "hxxp://182[.]126[.]127[.]60:44485/bin[.]sh",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "Mozi"
-   ],
-   "date": "2026-11-30T20:47:05",
-   "link": "https://urlhaus.abuse.ch/url/4083200/"
-  },
-  {
-   "ioc": "hxxps://gitlab[.]com/wakkaflame/skriptgg/-/raw/main/SkriptGG[.]exe",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "gitlab",
-    "LummaStealer"
-   ],
-   "date": "2026-11-30T20:46:12",
-   "link": "https://urlhaus.abuse.ch/url/4083199/"
-  },
-  {
-   "ioc": "hxxps://gitlab[.]com/memphisray/escape-from-tarkov-cheat-undetected-with-aimbot-esp-wallhack-radar-hack-and-more/-/raw/main/eft_hack[.]zip",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "gitlab",
-    "LummaStealer"
-   ],
-   "date": "2026-11-30T20:46:09",
-   "link": "https://urlhaus.abuse.ch/url/4083198/"
-  },
-  {
-   "ioc": "hxxp://27[.]44[.]145[.]109:50677/bin[.]sh",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [],
-   "date": "2026-11-30T20:32:06",
-   "link": "https://urlhaus.abuse.ch/url/4083197/"
-  },
-  {
-   "ioc": "hxxp://219[.]155[.]201[.]108:46052/i",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "Mozi"
-   ],
-   "date": "2026-11-30T20:32:06",
-   "link": "https://urlhaus.abuse.ch/url/4083196/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/cikafeee/cikafeee[.]github[.]io/refs/heads/main/data/1[.]9[.]zip",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "github",
-    "SmartLoader",
-    "zip"
-   ],
-   "date": "2026-11-30T20:28:07",
-   "link": "https://urlhaus.abuse.ch/url/4083195/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/Cheetos319/cheetos319[.]github[.]io/refs/heads/main/vibrations-waves/w04/App_3[.]5[.]zip",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "github",
-    "SmartLoader",
-    "zip"
-   ],
-   "date": "2026-11-30T20:28:05",
-   "link": "https://urlhaus.abuse.ch/url/4083194/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/collynsmwas/collynsmwas[.]github[.]io/refs/heads/main/scripts/App-3[.]2[.]zip",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "github",
-    "SmartLoader",
-    "zip"
-   ],
-   "date": "2026-11-30T20:28:05",
-   "link": "https://urlhaus.abuse.ch/url/4083193/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/CHADI121989/chadi121989[.]github[.]io/refs/heads/main/conceptually/v2[.]2[.]zip",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "github",
-    "SmartLoader",
-    "zip"
-   ],
-   "date": "2026-11-30T20:28:05",
-   "link": "https://urlhaus.abuse.ch/url/4083192/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/cesarsilva14/cesarsilva14[.]github[.]io/refs/heads/main/api/auth/App-2[.]8[.]zip",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "github",
-    "SmartLoader",
-    "zip"
-   ],
-   "date": "2026-11-30T20:28:05",
-   "link": "https://urlhaus.abuse.ch/url/4083191/"
-  },
-  {
-   "ioc": "hxxp://103[.]249[.]199[.]3:52835/[.]i",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "mirai"
-   ],
-   "date": "2026-11-30T20:26:05",
-   "link": "https://urlhaus.abuse.ch/url/4083190/"
-  },
-  {
-   "ioc": "hxxp://61[.]52[.]94[.]201:48744/bin[.]sh",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "Mozi"
-   ],
-   "date": "2026-11-30T20:18:05",
-   "link": "https://urlhaus.abuse.ch/url/4083189/"
-  },
-  {
-   "ioc": "hxxp://120[.]84[.]212[.]237:50750/i",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [],
-   "date": "2026-11-30T20:17:07",
-   "link": "https://urlhaus.abuse.ch/url/4083188/"
-  },
-  {
-   "ioc": "hxxp://221[.]203[.]147[.]96:53687/i",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "mirai"
-   ],
-   "date": "2026-11-30T20:17:06",
-   "link": "https://urlhaus.abuse.ch/url/4083187/"
-  },
-  {
-   "ioc": "hxxp://221[.]203[.]147[.]96:53687/bin[.]sh",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "mirai"
-   ],
-   "date": "2026-11-30T20:17:06",
-   "link": "https://urlhaus.abuse.ch/url/4083186/"
-  },
-  {
-   "ioc": "hxxp://115[.]48[.]147[.]131:54905/bin[.]sh",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "Mozi"
-   ],
-   "date": "2026-11-30T20:17:05",
-   "link": "https://urlhaus.abuse.ch/url/4083185/"
-  },
-  {
-   "ioc": "hxxp://36[.]69[.]65[.]138:50366/i",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "mirai"
-   ],
-   "date": "2026-11-30T20:02:18",
-   "link": "https://urlhaus.abuse.ch/url/4083184/"
-  },
-  {
-   "ioc": "hxxp://219[.]155[.]201[.]108:46052/bin[.]sh",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "Mozi"
-   ],
-   "date": "2026-11-30T20:02:16",
-   "link": "https://urlhaus.abuse.ch/url/4083183/"
-  },
-  {
-   "ioc": "hxxp://114[.]47[.]185[.]198:58260/i",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "mirai"
-   ],
-   "date": "2026-11-30T20:02:13",
-   "link": "https://urlhaus.abuse.ch/url/4083182/"
-  },
-  {
-   "ioc": "hxxp://61[.]52[.]94[.]201:48744/i",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "Mozi"
-   ],
-   "date": "2026-11-30T20:02:12",
-   "link": "https://urlhaus.abuse.ch/url/4083181/"
-  },
-  {
-   "ioc": "hxxp://59[.]97[.]251[.]11:45076/bin[.]sh",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "Mozi"
-   ],
-   "date": "2026-11-30T20:02:06",
-   "link": "https://urlhaus.abuse.ch/url/4083180/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/code-iddih/FlashVSR_Plus/refs/heads/master/[.]vscode/checkin-foodbank-portfolio-2[.]0[.]zip",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "github",
-    "SmartLoader",
-    "zip"
-   ],
-   "date": "2026-11-30T19:59:07",
-   "link": "https://urlhaus.abuse.ch/url/4083179/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/code-iddih/FlashVSR_Plus/refs/heads/master/[.]vscode/foodbank-checkin-portfolio_v1[.]0-beta[.]4[.]zip",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "github",
-    "SmartLoader",
-    "zip"
-   ],
-   "date": "2026-11-30T19:58:08",
-   "link": "https://urlhaus.abuse.ch/url/4083178/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/Clayuremir/frameweaver/refs/heads/main/programs/jackpot_smart_contract/src/Smart_Contract_Game_Casino_3[.]7[.]zip",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "github",
-    "SmartLoader",
-    "zip"
-   ],
-   "date": "2026-11-30T19:58:07",
-   "link": "https://urlhaus.abuse.ch/url/4083177/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/Clayuremir/frameweaver/refs/heads/main/idl/Game_Smart_Casino_Contract_1[.]6[.]zip",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "github",
-    "SmartLoader",
-    "zip"
-   ],
-   "date": "2026-11-30T19:58:06",
-   "link": "https://urlhaus.abuse.ch/url/4083176/"
-  },
-  {
-   "ioc": "hxxp://125[.]40[.]57[.]140:58959/i",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "Mozi"
-   ],
-   "date": "2026-11-30T19:47:06",
-   "link": "https://urlhaus.abuse.ch/url/4083175/"
-  },
-  {
-   "ioc": "hxxp://kittycraftplugins[.]net/downloads/KittyCraft_Plugins_Setup[.]exe",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "kittycraftplugins.net",
-    "kitwatch",
-    "phishing"
-   ],
-   "date": "2026-11-30T19:41:19",
-   "link": "https://urlhaus.abuse.ch/url/4083174/"
-  },
-  {
-   "ioc": "hxxp://kittycraftplugins[.]net/downloads/KittyCraft[.]zip",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "kittycraftplugins.net",
-    "kitwatch",
-    "phishing"
-   ],
-   "date": "2026-11-30T19:41:19",
-   "link": "https://urlhaus.abuse.ch/url/4083173/"
-  },
-  {
-   "ioc": "hxxp://61[.]54[.]239[.]219:45034/i",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "Mozi"
-   ],
-   "date": "2026-11-30T19:41:08",
-   "link": "https://urlhaus.abuse.ch/url/4083172/"
-  },
-  {
-   "ioc": "hxxp://84[.]95[.]86[.]227:54204/bin[.]sh",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "Mozi"
-   ],
-   "date": "2026-11-30T19:41:05",
-   "link": "https://urlhaus.abuse.ch/url/4083171/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/Felipenor/Felipenor/refs/heads/main/plumbosolvent/Software_v1[.]2[.]zip",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "github",
-    "SmartLoader",
-    "zip"
-   ],
-   "date": "2026-11-30T19:26:22",
-   "link": "https://urlhaus.abuse.ch/url/4083170/"
-  },
-  {
-   "ioc": "hxxps://tlschssl22read[.]cc/cdn/sync/traffic?r=923c",
-   "host_it": false,
-   "status": "offline",
-   "threat": "malware_download",
-   "tags": [
-    "ClickFix",
-    "ps"
-   ],
-   "date": "2026-11-30T19:26:11",
-   "link": "https://urlhaus.abuse.ch/url/4083169/"
-  },
-  {
-   "ioc": "hxxps://tlschssl22read[.]cc/cdn/sync/traffic?r=aac2",
-   "host_it": false,
-   "status": "offline",
-   "threat": "malware_download",
-   "tags": [
-    "ClickFix",
-    "ps"
-   ],
-   "date": "2026-11-30T19:26:11",
-   "link": "https://urlhaus.abuse.ch/url/4083168/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/Felipenor/Ganhe-Dinheiro/refs/heads/main/molompi/Ganhe_Dinheiro_overbalance[.]zip",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "github",
-    "SmartLoader",
-    "zip"
-   ],
-   "date": "2026-11-30T19:26:10",
-   "link": "https://urlhaus.abuse.ch/url/4083167/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/Felipenor/followup/refs/heads/main/kukupa/Software_v1[.]7[.]zip",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "github",
-    "SmartLoader",
-    "zip"
-   ],
-   "date": "2026-11-30T19:26:10",
-   "link": "https://urlhaus.abuse.ch/url/4083166/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/Felipenor/curso-de-edicao-de-videos/refs/heads/main/neencephalon/videos_de_curso_edicao_1[.]3[.]zip",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "github",
-    "SmartLoader",
-    "zip"
-   ],
-   "date": "2026-11-30T19:26:10",
-   "link": "https://urlhaus.abuse.ch/url/4083165/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/Felipenor/felipetech/refs/heads/main/grimliness/Software-v1[.]6[.]zip",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "github",
-    "SmartLoader",
-    "zip"
-   ],
-   "date": "2026-11-30T19:26:10",
-   "link": "https://urlhaus.abuse.ch/url/4083164/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/Felipenor/privacy-policy/refs/heads/main/blooddrop/privacy-policy-v1[.]0[.]zip",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "github",
-    "SmartLoader",
-    "zip"
-   ],
-   "date": "2026-11-30T19:26:09",
-   "link": "https://urlhaus.abuse.ch/url/4083163/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/Felipenor/Excel-Expert/refs/heads/main/nonvertebral/Expert-Excel-v3[.]3-beta[.]4[.]zip",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "github",
-    "SmartLoader",
-    "zip"
-   ],
-   "date": "2026-11-30T19:26:09",
-   "link": "https://urlhaus.abuse.ch/url/4083162/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/Felipenor/cardenaoenem/refs/heads/main/strad/Software_decarboxylation[.]zip",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "github",
-    "SmartLoader",
-    "zip"
-   ],
-   "date": "2026-11-30T19:26:09",
-   "link": "https://urlhaus.abuse.ch/url/4083161/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/Felipenor/formulario/refs/heads/main/linaceous/Software_v2[.]2[.]zip",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "github",
-    "SmartLoader",
-    "zip"
-   ],
-   "date": "2026-11-30T19:26:09",
-   "link": "https://urlhaus.abuse.ch/url/4083160/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/Felipenor/formulariodelogin/refs/heads/main/rokelay/Software_2[.]3-alpha[.]2[.]zip",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "github",
-    "SmartLoader",
-    "zip"
-   ],
-   "date": "2026-11-30T19:26:09",
-   "link": "https://urlhaus.abuse.ch/url/4083159/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/Felipenor/cancel/refs/heads/main/parisis/Software_v2[.]7[.]zip",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "github",
-    "SmartLoader",
-    "zip"
-   ],
-   "date": "2026-11-30T19:26:08",
-   "link": "https://urlhaus.abuse.ch/url/4083158/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/Felipenor/botsdiscord/refs/heads/main/joggler/Software_1[.]4-beta[.]4[.]zip",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "github",
-    "SmartLoader",
-    "zip"
-   ],
-   "date": "2026-11-30T19:26:08",
-   "link": "https://urlhaus.abuse.ch/url/4083157/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/AwaisKhan10/MVVM-STRUCTURE/refs/heads/main/android/app/src/main/kotlin/com/example/mvvm/public/fonts/fa-solid-600[.]ttf",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "github",
-    "js",
-    "VSCode"
-   ],
-   "date": "2026-11-30T19:26:08",
-   "link": "https://urlhaus.abuse.ch/url/4083156/"
-  },
-  {
-   "ioc": "hxxps://github[.]com/Felipenor/translategamers/raw/refs/heads/main/appellable/Software-1[.]1[.]zip",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "github",
-    "SmartLoader",
-    "zip"
-   ],
-   "date": "2026-11-30T19:26:08",
-   "link": "https://urlhaus.abuse.ch/url/4083155/"
-  },
-  {
-   "ioc": "hxxps://tb[.]mm298[.]top/gooll/gooll[.]html",
-   "host_it": false,
-   "status": "offline",
-   "threat": "malware_download",
-   "tags": [
-    "coruna",
-    "darksword"
-   ],
-   "date": "2026-11-30T19:26:07",
-   "link": "https://urlhaus.abuse.ch/url/4083154/"
   }
  ],
  "malware_top": [
   {
    "name": "IClickFix",
    "count": 253
-  },
-  {
-   "name": "Mirai",
-   "count": 74
   },
   {
    "name": "Vidar",
@@ -19183,8 +19235,12 @@
    "count": 73
   },
   {
+   "name": "Mirai",
+   "count": 73
+  },
+  {
    "name": "Unknown Stealer",
-   "count": 64
+   "count": 65
   },
   {
    "name": "Cobalt Strike",
@@ -19216,7 +19272,7 @@
   },
   {
    "name": "Jackskid",
-   "count": 17
+   "count": 16
   },
   {
    "name": "Remcos",
@@ -19301,37 +19357,37 @@
    {
     "code": "US",
     "name": "United States",
-    "value": 56.59,
+    "value": 56.57,
     "rank": 1
    },
    {
     "code": "CA",
     "name": "Canada",
-    "value": 9.37,
+    "value": 9.42,
     "rank": 2
    },
    {
     "code": "GB",
     "name": "United Kingdom",
-    "value": 3.45,
+    "value": 3.49,
     "rank": 3
    },
    {
     "code": "FR",
     "name": "France",
-    "value": 2.92,
+    "value": 2.89,
     "rank": 4
    },
    {
     "code": "DE",
     "name": "Germany",
-    "value": 2.74,
+    "value": 2.73,
     "rank": 5
    },
    {
     "code": "IL",
     "name": "Israel",
-    "value": 2.5,
+    "value": 2.48,
     "rank": 6
    },
    {
@@ -19343,13 +19399,13 @@
    {
     "code": "MY",
     "name": "Malaysia",
-    "value": 2.04,
+    "value": 2.02,
     "rank": 8
    },
    {
     "code": "HK",
     "name": "Hong Kong",
-    "value": 1.18,
+    "value": 1.17,
     "rank": 9
    },
    {
@@ -19359,15 +19415,15 @@
     "rank": 10
    },
    {
-    "code": "IN",
-    "name": "India",
-    "value": 0.98,
+    "code": "CY",
+    "name": "Cyprus",
+    "value": 0.97,
     "rank": 11
    },
    {
-    "code": "CY",
-    "name": "Cyprus",
-    "value": 0.91,
+    "code": "IN",
+    "name": "India",
+    "value": 0.93,
     "rank": 12
    }
   ],
@@ -19381,25 +19437,25 @@
    {
     "code": "US",
     "name": "United States",
-    "value": 56.28,
+    "value": 56.24,
     "rank": 1
    },
    {
     "code": "CA",
     "name": "Canada",
-    "value": 8.15,
+    "value": 8.17,
     "rank": 2
    },
    {
     "code": "MY",
     "name": "Malaysia",
-    "value": 3.27,
+    "value": 3.26,
     "rank": 3
    },
    {
     "code": "GB",
     "name": "United Kingdom",
-    "value": 2.98,
+    "value": 2.99,
     "rank": 4
    },
    {
@@ -19435,7 +19491,7 @@
    {
     "code": "IT",
     "name": "Italy",
-    "value": 1.41,
+    "value": 1.4,
     "rank": 10
    },
    {
@@ -19445,16 +19501,16 @@
     "rank": 11
    },
    {
-    "code": "IN",
-    "name": "India",
-    "value": 0.89,
+    "code": "CY",
+    "name": "Cyprus",
+    "value": 0.9,
     "rank": 12
    }
   ],
   "it_7d": {
    "code": "IT",
    "name": "Italy",
-   "value": 1.41,
+   "value": 1.4,
    "rank": 10
   },
   "outages_it": []
