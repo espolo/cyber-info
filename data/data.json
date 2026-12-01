@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T13:49:32Z",
+ "updated": "2026-12-01T14:01:24Z",
  "news": [
   {
    "id": "https://www.securityweek.com/easydns-data-breach-impacts-customer-information/",
@@ -13892,9 +13892,9 @@
    "last": "2026-11-30T13:16:34"
   },
   {
-   "name": "NoName057(16)",
-   "type": "hacktivist",
-   "country": "RU",
+   "name": "Scattered Spider",
+   "type": "criminal",
+   "country": "",
    "watch": true,
    "mentions": 0,
    "claims": 0,
@@ -13912,9 +13912,9 @@
    "last": ""
   },
   {
-   "name": "Scattered Spider",
-   "type": "criminal",
-   "country": "",
+   "name": "NoName057(16)",
+   "type": "hacktivist",
+   "country": "RU",
    "watch": true,
    "mentions": 0,
    "claims": 0,
@@ -13932,9 +13932,9 @@
    "last": ""
   },
   {
-   "name": "APT28",
+   "name": "Lazarus Group",
    "type": "apt",
-   "country": "RU",
+   "country": "KP",
    "watch": true,
    "mentions": 0,
    "claims": 0,
@@ -13942,9 +13942,9 @@
    "last": ""
   },
   {
-   "name": "Lazarus Group",
+   "name": "APT28",
    "type": "apt",
-   "country": "KP",
+   "country": "RU",
    "watch": true,
    "mentions": 0,
    "claims": 0,
@@ -14668,6 +14668,35 @@
  },
  "known_actors": 1534,
  "iocs": [
+  {
+   "ioc": "www[.]chloe-illustree[.]ch",
+   "type": "domain",
+   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
+   "malware": "ClearFake",
+   "confidence": 90,
+   "date": "2026-12-01T13:59:24",
+   "tags": [
+    "compromised",
+    "etherhide"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2063385/"
+  },
+  {
+   "ioc": "6476f3674defd8bd1d7309cc69320761ca7f013bb703c0195feda37666430a1f",
+   "type": "sha256_hash",
+   "threat": "Indicator that identifies a malware sample (payload)",
+   "malware": "Unknown Stealer",
+   "confidence": 75,
+   "date": "2026-12-01T13:59:16",
+   "tags": [
+    "Clipper",
+    "jar",
+    "java",
+    "runelure",
+    "stealer"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2063384/"
+  },
   {
    "ioc": "198[.]44[.]51[.]245:443",
    "type": "ip:port",
@@ -17418,35 +17447,53 @@
    "date": "2026-12-01T09:37:27",
    "tags": [],
    "link": "https://threatfox.abuse.ch/ioc/2063163/"
-  },
-  {
-   "ioc": "hxxp://13[.]143[.]132[.]220/",
-   "type": "url",
-   "threat": "Indicator that identifies a botnet command&control server (C&C)",
-   "malware": "Stadia",
-   "confidence": 100,
-   "date": "2026-12-01T09:37:26",
-   "tags": [],
-   "link": "https://threatfox.abuse.ch/ioc/2063164/"
-  },
-  {
-   "ioc": "hxxp://194[.]35[.]226[.]140/",
-   "type": "url",
-   "threat": "Indicator that identifies a botnet command&control server (C&C)",
-   "malware": "Stadia",
-   "confidence": 100,
-   "date": "2026-12-01T09:37:26",
-   "tags": [],
-   "link": "https://threatfox.abuse.ch/ioc/2063165/"
   }
  ],
  "urlhaus": [
+  {
+   "ioc": "hxxps://github[.]com/Screwpenozzle66/adobe-photoshop-2026/releases/download/v1[.]0[.]0/Photoshop[.]rar",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "github",
+    "SalatStealer"
+   ],
+   "date": "2026-12-01T13:55:10",
+   "link": "https://urlhaus.abuse.ch/url/4085153/"
+  },
+  {
+   "ioc": "hxxps://github[.]com/Screwpenozzle66/robrun-cheat/releases/download/v1[.]0[.]0/ROB[.]RUN[.]rar",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "github",
+    "SalatStealer"
+   ],
+   "date": "2026-12-01T13:55:09",
+   "link": "https://urlhaus.abuse.ch/url/4085152/"
+  },
+  {
+   "ioc": "hxxps://github[.]com/Screwpenozzle66/PUBG-Cheat/releases/download/v1[.]0[.]0/PUBG[.]Cheat[.]rar",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "github",
+    "SalatStealer"
+   ],
+   "date": "2026-12-01T13:55:08",
+   "link": "https://urlhaus.abuse.ch/url/4085151/"
+  },
   {
    "ioc": "hxxp://36[.]69[.]65[.]143:52265/bin[.]sh",
    "host_it": false,
    "status": "online",
    "threat": "malware_download",
-   "tags": [],
+   "tags": [
+    "mirai"
+   ],
    "date": "2026-12-01T13:47:22",
    "link": "https://urlhaus.abuse.ch/url/4085150/"
   },
@@ -17455,7 +17502,9 @@
    "host_it": false,
    "status": "online",
    "threat": "malware_download",
-   "tags": [],
+   "tags": [
+    "mirai"
+   ],
    "date": "2026-12-01T13:47:10",
    "link": "https://urlhaus.abuse.ch/url/4085149/"
   },
@@ -17464,7 +17513,9 @@
    "host_it": false,
    "status": "online",
    "threat": "malware_download",
-   "tags": [],
+   "tags": [
+    "Mozi"
+   ],
    "date": "2026-12-01T13:46:05",
    "link": "https://urlhaus.abuse.ch/url/4085148/"
   },
@@ -19144,45 +19195,6 @@
    ],
    "date": "2026-12-01T12:16:06",
    "link": "https://urlhaus.abuse.ch/url/4085004/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/i228808/oxide/refs/heads/master/oxide-framework-core/src/auth/public/fonts/fa-solid-700[.]ttf",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "github",
-    "js",
-    "VSCode"
-   ],
-   "date": "2026-12-01T12:16:06",
-   "link": "https://urlhaus.abuse.ch/url/4085003/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/i228808/alpenmesh-edge-worker/refs/heads/master/src/bin/public/fonts/fa-solid-700[.]ttf",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "github",
-    "js",
-    "VSCode"
-   ],
-   "date": "2026-12-01T12:16:06",
-   "link": "https://urlhaus.abuse.ch/url/4085002/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/amilashanaka/Ardunio_3V-Trinket/refs/heads/main/Debounce/public/fonts/fa-solid-700[.]ttf",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "github",
-    "js",
-    "VSCode"
-   ],
-   "date": "2026-12-01T12:16:05",
-   "link": "https://urlhaus.abuse.ch/url/4085001/"
   }
  ],
  "malware_top": [
@@ -19192,7 +19204,7 @@
   },
   {
    "name": "Mirai",
-   "count": 89
+   "count": 90
   },
   {
    "name": "WARDENStealer",
@@ -19200,7 +19212,7 @@
   },
   {
    "name": "Unknown Stealer",
-   "count": 55
+   "count": 56
   },
   {
    "name": "Remcos",
@@ -19212,7 +19224,7 @@
   },
   {
    "name": "ClearFake",
-   "count": 47
+   "count": 48
   },
   {
    "name": "AMOS",
@@ -19321,43 +19333,43 @@
    {
     "code": "US",
     "name": "United States",
-    "value": 55.22,
+    "value": 55.2,
     "rank": 1
    },
    {
     "code": "CA",
     "name": "Canada",
-    "value": 9.13,
+    "value": 9.19,
     "rank": 2
    },
    {
     "code": "GB",
     "name": "United Kingdom",
-    "value": 4.37,
+    "value": 4.32,
     "rank": 3
    },
    {
     "code": "DE",
     "name": "Germany",
-    "value": 2.63,
+    "value": 2.6,
     "rank": 4
    },
    {
     "code": "MY",
     "name": "Malaysia",
-    "value": 2.5,
+    "value": 2.54,
     "rank": 5
    },
    {
     "code": "IL",
     "name": "Israel",
-    "value": 2.37,
+    "value": 2.38,
     "rank": 6
    },
    {
     "code": "FR",
     "name": "France",
-    "value": 2.3,
+    "value": 2.28,
     "rank": 7
    },
    {
@@ -19369,25 +19381,25 @@
    {
     "code": "CY",
     "name": "Cyprus",
-    "value": 1.82,
+    "value": 1.81,
     "rank": 9
    },
    {
     "code": "AU",
     "name": "Australia",
-    "value": 1.16,
+    "value": 1.18,
     "rank": 10
    },
    {
     "code": "HK",
     "name": "Hong Kong",
-    "value": 1.08,
+    "value": 1.07,
     "rank": 11
    },
    {
     "code": "IN",
     "name": "India",
-    "value": 0.9,
+    "value": 0.92,
     "rank": 12
    }
   ],
@@ -19407,7 +19419,7 @@
    {
     "code": "CA",
     "name": "Canada",
-    "value": 8.36,
+    "value": 8.37,
     "rank": 2
    },
    {
@@ -19437,7 +19449,7 @@
    {
     "code": "FR",
     "name": "France",
-    "value": 2.18,
+    "value": 2.19,
     "rank": 7
    },
    {
@@ -19455,7 +19467,7 @@
    {
     "code": "IT",
     "name": "Italy",
-    "value": 1.3,
+    "value": 1.29,
     "rank": 10
    },
    {
@@ -19474,7 +19486,7 @@
   "it_7d": {
    "code": "IT",
    "name": "Italy",
-   "value": 1.3,
+   "value": 1.29,
    "rank": 10
   },
   "outages_it": []
