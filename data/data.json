@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T20:30:57Z",
+ "updated": "2026-12-04T21:01:16Z",
  "news": [
   {
    "id": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
@@ -11193,19 +11193,6 @@
    ]
   },
   {
-   "id": "everest|Infor",
-   "victim": "Infor",
-   "group": "everest",
-   "country": "",
-   "sector": "",
-   "date": "2026-12-04T17:17:12",
-   "link": "https://www.ransomlook.io/group/everest",
-   "summary": "2 posts - 1h",
-   "sources": [
-    "RansomLook"
-   ]
-  },
-  {
    "id": "handsome boy hacking club|FIFA (Fédération Internationale de Football Association)",
    "victim": "FIFA (Fédération Internationale de Football Association)",
    "group": "Handsome Boy Hacking Club",
@@ -11228,6 +11215,20 @@
    "link": "https://www.ransomlook.io/group/handsome boy hacking club",
    "summary": "Countdown Location: Santa Clara, California, USA Industry: IPO advisors Connor Group is a professional services firm (est. 2006, Santa Clara, CA) with 500+ experts serving the CFO, CIO/CTO, and CHRO. Key strengths: IPO advisory (54% Bay Area market s…",
    "sources": [
+    "RansomLook"
+   ]
+  },
+  {
+   "id": "everest|Infor",
+   "victim": "Infor",
+   "group": "everest",
+   "country": "US",
+   "sector": "Technology",
+   "date": "2026-12-04T16:37:57",
+   "link": "https://www.ransomware.live/group/everest",
+   "summary": "[AI generated] Infor is an American enterprise software company headquartered in New York City, United States. It develops and sells industry-specific cloud-based ERP (Enterprise Resource Planning) software and business applications, serving sectors …",
+   "sources": [
+    "ransomware.live",
     "RansomLook"
    ]
   },
@@ -13451,19 +13452,6 @@
    "sources": [
     "ransomware.live"
    ]
-  },
-  {
-   "id": "clop|OMLAW.COM",
-   "victim": "OMLAW.COM",
-   "group": "clop",
-   "country": "",
-   "sector": "Professional Services",
-   "date": "2026-12-02T15:47:03",
-   "link": "https://www.ransomware.live/group/clop",
-   "summary": "[AI generated] N/A I don't have reliable, verified information about a specific company operating at \"OMLAW.COM.\" I'm not able to confirm its business activities, industry classification, or country of operation with confidence. Providing fabricated …",
-   "sources": [
-    "ransomware.live"
-   ]
   }
  ],
  "kev": [
@@ -13850,8 +13838,28 @@
    "last": "2026-12-03T15:01:31"
   },
   {
+   "name": "Lazarus Group",
+   "type": "apt",
+   "country": "KP",
+   "watch": true,
+   "mentions": 0,
+   "claims": 0,
+   "claims_it": 0,
+   "last": ""
+  },
+  {
    "name": "Sandworm",
    "type": "apt",
+   "country": "RU",
+   "watch": true,
+   "mentions": 0,
+   "claims": 0,
+   "claims_it": 0,
+   "last": ""
+  },
+  {
+   "name": "Killnet",
+   "type": "hacktivist",
    "country": "RU",
    "watch": true,
    "mentions": 0,
@@ -13870,19 +13878,9 @@
    "last": ""
   },
   {
-   "name": "Lazarus Group",
-   "type": "apt",
-   "country": "KP",
-   "watch": true,
-   "mentions": 0,
-   "claims": 0,
-   "claims_it": 0,
-   "last": ""
-  },
-  {
-   "name": "NoName057(16)",
-   "type": "hacktivist",
-   "country": "RU",
+   "name": "LockBit",
+   "type": "ransomware",
+   "country": "",
    "watch": true,
    "mentions": 0,
    "claims": 0,
@@ -13900,19 +13898,9 @@
    "last": ""
   },
   {
-   "name": "Killnet",
+   "name": "NoName057(16)",
    "type": "hacktivist",
    "country": "RU",
-   "watch": true,
-   "mentions": 0,
-   "claims": 0,
-   "claims_it": 0,
-   "last": ""
-  },
-  {
-   "name": "LockBit",
-   "type": "ransomware",
-   "country": "",
    "watch": true,
    "mentions": 0,
    "claims": 0,
@@ -14408,16 +14396,6 @@
    "claims": 1,
    "claims_it": 0,
    "last": "2026-12-03T07:17:15"
-  },
-  {
-   "name": "clop",
-   "type": "ransomware",
-   "country": "",
-   "watch": false,
-   "mentions": 0,
-   "claims": 1,
-   "claims_it": 0,
-   "last": "2026-12-02T15:47:03"
   }
  ],
  "actor_types": {
@@ -14447,7 +14425,6 @@
   "Whitearmor": "ransomware",
   "akira": "ransomware",
   "bravox": "ransomware",
-  "clop": "ransomware",
   "everest": "ransomware",
   "everstake": "ransomware",
   "incransom": "ransomware",
@@ -14482,6 +14459,531 @@
  },
  "known_actors": 1538,
  "iocs": [
+  {
+   "ioc": "hxxps://featherswallet[.]net/download/files/releases/win-installer/feather-2[.]8[.]1-win[.]zip",
+   "type": "url",
+   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
+   "malware": "Unknown malware",
+   "confidence": 100,
+   "date": "2026-12-04T20:59:57",
+   "tags": [
+    "fake-wallet",
+    "FeatherWallet",
+    "monero"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2073052/"
+  },
+  {
+   "ioc": "hxxps://featherswallet[.]net/download/files/releases/win-installer/FeatherWalletSetup-2[.]8[.]1[.]exe",
+   "type": "url",
+   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
+   "malware": "Unknown malware",
+   "confidence": 100,
+   "date": "2026-12-04T20:59:41",
+   "tags": [
+    "fake-wallet",
+    "FeatherWallet",
+    "monero"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2073050/"
+  },
+  {
+   "ioc": "featherswallet[.]net",
+   "type": "domain",
+   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
+   "malware": "Unknown malware",
+   "confidence": 100,
+   "date": "2026-12-04T20:59:41",
+   "tags": [
+    "fake-wallet",
+    "FeatherWallet",
+    "monero"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2073051/"
+  },
+  {
+   "ioc": "e900d53fcc87ce8bea72983851dfeb6840a04657cafa17b97f2780acad489436",
+   "type": "sha256_hash",
+   "threat": "Indicator that identifies a malware sample (payload)",
+   "malware": "Unknown Stealer",
+   "confidence": 75,
+   "date": "2026-12-04T20:59:20",
+   "tags": [
+    "Clipper",
+    "jar",
+    "java",
+    "runelure",
+    "stealer"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2073049/"
+  },
+  {
+   "ioc": "hxxp://82[.]22[.]62[.]147:8080/cat[.]sh",
+   "type": "url",
+   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
+   "malware": "Mirai",
+   "confidence": 100,
+   "date": "2026-12-04T20:47:44",
+   "tags": [
+    "Mirai",
+    "SA",
+    "script"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2073048/"
+  },
+  {
+   "ioc": "hxxp://82[.]22[.]62[.]147:8080/bot[.]x86_64",
+   "type": "url",
+   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
+   "malware": "Mirai",
+   "confidence": 100,
+   "date": "2026-12-04T20:47:43",
+   "tags": [
+    "elf",
+    "Mirai",
+    "SA"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2073047/"
+  },
+  {
+   "ioc": "hxxp://82[.]22[.]62[.]147:8080/bot[.]sh4",
+   "type": "url",
+   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
+   "malware": "Mirai",
+   "confidence": 100,
+   "date": "2026-12-04T20:47:42",
+   "tags": [
+    "elf",
+    "Mirai",
+    "SA"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2073046/"
+  },
+  {
+   "ioc": "hxxp://82[.]22[.]62[.]147:8080/bot[.]mips",
+   "type": "url",
+   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
+   "malware": "Mirai",
+   "confidence": 100,
+   "date": "2026-12-04T20:46:26",
+   "tags": [
+    "elf",
+    "Mirai",
+    "SA"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2073045/"
+  },
+  {
+   "ioc": "hxxp://82[.]22[.]62[.]147:8080/bot[.]m68k",
+   "type": "url",
+   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
+   "malware": "Mirai",
+   "confidence": 100,
+   "date": "2026-12-04T20:46:25",
+   "tags": [
+    "elf",
+    "Mirai",
+    "SA"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2073044/"
+  },
+  {
+   "ioc": "hxxp://82[.]22[.]62[.]147:8080/bot[.]i686",
+   "type": "url",
+   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
+   "malware": "Mirai",
+   "confidence": 100,
+   "date": "2026-12-04T20:46:23",
+   "tags": [
+    "elf",
+    "Mirai",
+    "SA"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2073043/"
+  },
+  {
+   "ioc": "atomicai[.]ch",
+   "type": "domain",
+   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
+   "malware": "ClearFake",
+   "confidence": 90,
+   "date": "2026-12-04T20:42:25",
+   "tags": [
+    "compromised",
+    "etherhide"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2073042/"
+  },
+  {
+   "ioc": "hxxps://0212proklyod[.]com/",
+   "type": "url",
+   "threat": "Indicator that identifies a botnet command&control server (C&C)",
+   "malware": "WARDENStealer",
+   "confidence": 75,
+   "date": "2026-12-04T20:39:02",
+   "tags": [],
+   "link": "https://threatfox.abuse.ch/ioc/2073041/"
+  },
+  {
+   "ioc": "hxxps://proklyod0212[.]com/",
+   "type": "url",
+   "threat": "Indicator that identifies a botnet command&control server (C&C)",
+   "malware": "WARDENStealer",
+   "confidence": 75,
+   "date": "2026-12-04T20:39:01",
+   "tags": [],
+   "link": "https://threatfox.abuse.ch/ioc/2073040/"
+  },
+  {
+   "ioc": "53d9e8d9c504a4fe61c53a496e49fe620ff06eaf3f67b085be3b6df71c36559d",
+   "type": "sha256_hash",
+   "threat": "Indicator that identifies a malware sample (payload)",
+   "malware": "Unknown malware",
+   "confidence": 75,
+   "date": "2026-12-04T20:35:48",
+   "tags": [
+    "SnoopyTriage"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2073039/"
+  },
+  {
+   "ioc": "509ec33b0f4ee0c1ff426b05d98eea984d24574cdfdbb0771832b897ea05dc5a",
+   "type": "sha256_hash",
+   "threat": "Indicator that identifies a malware sample (payload)",
+   "malware": "Unknown malware",
+   "confidence": 75,
+   "date": "2026-12-04T20:35:47",
+   "tags": [
+    "SnoopyTriage"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2073038/"
+  },
+  {
+   "ioc": "hxxp://182[.]16[.]98[.]92/?h=182[.]16[.]98[.]92&p=80&t=ws&a=l64&stage=true",
+   "type": "url",
+   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
+   "malware": "SNOWLIGHT",
+   "confidence": 100,
+   "date": "2026-12-04T20:35:44",
+   "tags": [
+    "elf",
+    "Hong Kong",
+    "SNOWLIGHT"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2073037/"
+  },
+  {
+   "ioc": "hxxp://182[.]16[.]98[.]90/?h=182[.]16[.]98[.]90&p=80&t=ws&a=m64&stage=true",
+   "type": "url",
+   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
+   "malware": "VShell",
+   "confidence": 100,
+   "date": "2026-12-04T20:35:43",
+   "tags": [
+    "Hong Kong",
+    "macho",
+    "Vshell"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2073036/"
+  },
+  {
+   "ioc": "3554a7142eb98788f79515bdc4835fa0e4dad4f6719f10a2ebee3607b046a24d",
+   "type": "sha256_hash",
+   "threat": "Indicator that identifies a malware sample (payload)",
+   "malware": "Unknown malware",
+   "confidence": 75,
+   "date": "2026-12-04T20:35:42",
+   "tags": [
+    "SnoopyTriage"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2073035/"
+  },
+  {
+   "ioc": "31dd340430362c65fdbad14c245c8880514eb5dd8e0a50811d70dbd8c6d1c0f2",
+   "type": "sha256_hash",
+   "threat": "Indicator that identifies a malware sample (payload)",
+   "malware": "Unknown malware",
+   "confidence": 75,
+   "date": "2026-12-04T20:35:40",
+   "tags": [
+    "SnoopyTriage"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2073034/"
+  },
+  {
+   "ioc": "16712c81775830f66cc571cce42710ff2c305f27341c79ebbd356b4408e75663",
+   "type": "sha256_hash",
+   "threat": "Indicator that identifies a malware sample (payload)",
+   "malware": "Unknown malware",
+   "confidence": 75,
+   "date": "2026-12-04T20:35:35",
+   "tags": [
+    "SnoopyTriage"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2073033/"
+  },
+  {
+   "ioc": "0f5185b7c2055c3be211afd09fbb354e6e88a57e1761490a3365c438c595cc55",
+   "type": "sha256_hash",
+   "threat": "Indicator that identifies a malware sample (payload)",
+   "malware": "Unknown malware",
+   "confidence": 75,
+   "date": "2026-12-04T20:35:33",
+   "tags": [
+    "SnoopyTriage"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2073032/"
+  },
+  {
+   "ioc": "0d6a77e63cac1079e1910ce9fe906099f03a3547f052aa0279786c4e8bec882d",
+   "type": "sha256_hash",
+   "threat": "Indicator that identifies a malware sample (payload)",
+   "malware": "Unknown malware",
+   "confidence": 75,
+   "date": "2026-12-04T20:35:32",
+   "tags": [
+    "SnoopyTriage"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2073031/"
+  },
+  {
+   "ioc": "03b4a557b16acf2b2970028dd4c0e33a8f9f3aba6a1a32bdc59509f59949e9a8",
+   "type": "sha256_hash",
+   "threat": "Indicator that identifies a malware sample (payload)",
+   "malware": "Unknown malware",
+   "confidence": 75,
+   "date": "2026-12-04T20:35:29",
+   "tags": [
+    "SnoopyTriage"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2073030/"
+  },
+  {
+   "ioc": "hxxp://182[.]16[.]98[.]86/?h=182[.]16[.]98[.]86&p=80&t=ws&a=l32&stage=true",
+   "type": "url",
+   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
+   "malware": "VShell",
+   "confidence": 100,
+   "date": "2026-12-04T20:34:36",
+   "tags": [
+    "elf",
+    "Hong Kong",
+    "Vshell"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2073029/"
+  },
+  {
+   "ioc": "hxxp://119[.]42[.]148[.]186/?h=119[.]42[.]148[.]186&p=80&t=tcp&a=l32&stage=true",
+   "type": "url",
+   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
+   "malware": "SNOWLIGHT",
+   "confidence": 100,
+   "date": "2026-12-04T20:34:35",
+   "tags": [
+    "elf",
+    "Hong Kong",
+    "SNOWLIGHT"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2073028/"
+  },
+  {
+   "ioc": "hxxp://182[.]16[.]98[.]92/?h=182[.]16[.]98[.]92&p=80&t=tcp&a=a32&stage=true",
+   "type": "url",
+   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
+   "malware": "VShell",
+   "confidence": 100,
+   "date": "2026-12-04T20:34:34",
+   "tags": [
+    "elf",
+    "Hong Kong",
+    "Vshell"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2073027/"
+  },
+  {
+   "ioc": "hxxp://119[.]42[.]148[.]186/?h=119[.]42[.]148[.]186&p=80&t=tcp&a=a64&stage=true",
+   "type": "url",
+   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
+   "malware": "VShell",
+   "confidence": 100,
+   "date": "2026-12-04T20:33:28",
+   "tags": [
+    "elf",
+    "Hong Kong",
+    "Vshell"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2073026/"
+  },
+  {
+   "ioc": "hxxp://119[.]42[.]148[.]190/?h=119[.]42[.]148[.]190&p=80&t=ws&a=a64&stage=true",
+   "type": "url",
+   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
+   "malware": "VShell",
+   "confidence": 100,
+   "date": "2026-12-04T20:33:27",
+   "tags": [
+    "elf",
+    "Hong Kong",
+    "Vshell"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2073025/"
+  },
+  {
+   "ioc": "hxxp://119[.]42[.]148[.]186/?h=119[.]42[.]148[.]186&p=80&t=tcp&a=d64&stage=true",
+   "type": "url",
+   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
+   "malware": "VShell",
+   "confidence": 100,
+   "date": "2026-12-04T20:33:26",
+   "tags": [
+    "Hong Kong",
+    "macho",
+    "Vshell"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2073024/"
+  },
+  {
+   "ioc": "hxxp://182[.]16[.]98[.]87/?h=182[.]16[.]98[.]87&p=80&t=tcp&a=m64&stage=true",
+   "type": "url",
+   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
+   "malware": "VShell",
+   "confidence": 100,
+   "date": "2026-12-04T20:33:25",
+   "tags": [
+    "Hong Kong",
+    "macho",
+    "Vshell"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2073023/"
+  },
+  {
+   "ioc": "hxxp://119[.]42[.]148[.]187/?h=119[.]42[.]148[.]187&p=80&t=ws&a=l32&stage=true",
+   "type": "url",
+   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
+   "malware": "SNOWLIGHT",
+   "confidence": 100,
+   "date": "2026-12-04T20:33:24",
+   "tags": [
+    "elf",
+    "Hong Kong",
+    "SNOWLIGHT"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2073022/"
+  },
+  {
+   "ioc": "hxxp://182[.]16[.]98[.]87:8081/?h=182[.]16[.]98[.]87&p=8081&t=ws&a=m64&stage=true",
+   "type": "url",
+   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
+   "malware": "VShell",
+   "confidence": 100,
+   "date": "2026-12-04T20:33:22",
+   "tags": [
+    "Hong Kong",
+    "macho",
+    "Vshell"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2073021/"
+  },
+  {
+   "ioc": "hxxp://119[.]42[.]148[.]186:21/?h=119[.]42[.]148[.]186&p=21&t=tcp&a=m64&stage=true",
+   "type": "url",
+   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
+   "malware": "VShell",
+   "confidence": 100,
+   "date": "2026-12-04T20:33:20",
+   "tags": [
+    "Hong Kong",
+    "macho",
+    "Vshell"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2073020/"
+  },
+  {
+   "ioc": "hxxp://182[.]16[.]98[.]88:2333/?h=182[.]16[.]98[.]88&p=2333&t=tcp&a=d64&stage=true",
+   "type": "url",
+   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
+   "malware": "VShell",
+   "confidence": 100,
+   "date": "2026-12-04T20:33:18",
+   "tags": [
+    "Hong Kong",
+    "macho",
+    "Vshell"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2073019/"
+  },
+  {
+   "ioc": "hxxp://182[.]16[.]98[.]92/?h=182[.]16[.]98[.]92&p=80&t=tcp&a=l32&stage=true",
+   "type": "url",
+   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
+   "malware": "SNOWLIGHT",
+   "confidence": 100,
+   "date": "2026-12-04T20:33:16",
+   "tags": [
+    "elf",
+    "Hong Kong",
+    "SNOWLIGHT"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2073018/"
+  },
+  {
+   "ioc": "hxxps://bj8865[.]com/",
+   "type": "url",
+   "threat": "Indicator that identifies a botnet command&control server (C&C)",
+   "malware": "NjRAT",
+   "confidence": 100,
+   "date": "2026-12-04T20:32:11",
+   "tags": [
+    "discovery",
+    "malware",
+    "njrat",
+    "trojan",
+    "win32exe"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2073017/"
+  },
+  {
+   "ioc": "hxxp://182[.]16[.]98[.]87/?h=182[.]16[.]98[.]87&p=80&t=tcp&a=a64&stage=true",
+   "type": "url",
+   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
+   "malware": "VShell",
+   "confidence": 100,
+   "date": "2026-12-04T20:32:08",
+   "tags": [
+    "elf",
+    "Hong Kong",
+    "Vshell"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2073016/"
+  },
+  {
+   "ioc": "hxxp://106[.]12[.]47[.]232:52806/?h=106[.]12[.]47[.]232&p=52806&t=ws&a=a32&stage=true",
+   "type": "url",
+   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
+   "malware": "VShell",
+   "confidence": 100,
+   "date": "2026-12-04T20:32:06",
+   "tags": [
+    "China",
+    "elf",
+    "Vshell"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2073015/"
+  },
+  {
+   "ioc": "hxxp://119[.]42[.]148[.]190:2333/?h=119[.]42[.]148[.]190&p=2333&t=tcp&a=a64&stage=true",
+   "type": "url",
+   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
+   "malware": "VShell",
+   "confidence": 100,
+   "date": "2026-12-04T20:32:03",
+   "tags": [
+    "elf",
+    "Hong Kong",
+    "Vshell"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2073014/"
+  },
   {
    "ioc": "hxxp://182[.]16[.]98[.]86/?h=182[.]16[.]98[.]86&p=80&t=tcp&a=w32&stage=true",
    "type": "url",
@@ -14929,20 +15431,6 @@
    "link": "https://threatfox.abuse.ch/ioc/2072982/"
   },
   {
-   "ioc": "185[.]161[.]187[.]38:443",
-   "type": "ip:port",
-   "threat": "Indicator that identifies a botnet command&control server (C&C)",
-   "malware": "Unknown malware",
-   "confidence": 75,
-   "date": "2026-12-04T20:23:20",
-   "tags": [
-    "AOF",
-    "ARTEX",
-    "offensive-agency"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2072981/"
-  },
-  {
    "ioc": "185[.]161[.]187[.]44:443",
    "type": "ip:port",
    "threat": "Indicator that identifies a botnet command&control server (C&C)",
@@ -14955,6 +15443,20 @@
     "offensive-agency"
    ],
    "link": "https://threatfox.abuse.ch/ioc/2072980/"
+  },
+  {
+   "ioc": "185[.]161[.]187[.]38:443",
+   "type": "ip:port",
+   "threat": "Indicator that identifies a botnet command&control server (C&C)",
+   "malware": "Unknown malware",
+   "confidence": 75,
+   "date": "2026-12-04T20:23:20",
+   "tags": [
+    "AOF",
+    "ARTEX",
+    "offensive-agency"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2072981/"
   },
   {
    "ioc": "185[.]227[.]152[.]69:8081",
@@ -15432,20 +15934,6 @@
    "link": "https://threatfox.abuse.ch/ioc/2072946/"
   },
   {
-   "ioc": "91[.]224[.]92[.]163:8888",
-   "type": "ip:port",
-   "threat": "Indicator that identifies a botnet command&control server (C&C)",
-   "malware": "Unknown malware",
-   "confidence": 75,
-   "date": "2026-12-04T20:20:10",
-   "tags": [
-    "AOF",
-    "CyberStrikeAI",
-    "offensive-agency"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2072945/"
-  },
-  {
    "ioc": "91[.]224[.]92[.]163:8787",
    "type": "ip:port",
    "threat": "Indicator that identifies a botnet command&control server (C&C)",
@@ -15458,6 +15946,20 @@
     "offensive-agency"
    ],
    "link": "https://threatfox.abuse.ch/ioc/2072944/"
+  },
+  {
+   "ioc": "91[.]224[.]92[.]163:8888",
+   "type": "ip:port",
+   "threat": "Indicator that identifies a botnet command&control server (C&C)",
+   "malware": "Unknown malware",
+   "confidence": 75,
+   "date": "2026-12-04T20:20:10",
+   "tags": [
+    "AOF",
+    "CyberStrikeAI",
+    "offensive-agency"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2072945/"
   },
   {
    "ioc": "92[.]112[.]53[.]232:8787",
@@ -16108,7 +16610,7 @@
    "link": "https://threatfox.abuse.ch/ioc/2072896/"
   },
   {
-   "ioc": "65[.]110[.]40[.]18:443",
+   "ioc": "23[.]137[.]104[.]210:443",
    "type": "ip:port",
    "threat": "Indicator that identifies a malware distribution server (payload delivery)",
    "malware": "Unknown malware",
@@ -16122,24 +16624,7 @@
     "Trigram",
     "UNK_DeadDrop"
    ],
-   "link": "https://threatfox.abuse.ch/ioc/2072895/"
-  },
-  {
-   "ioc": "170[.]205[.]28[.]251:443",
-   "type": "ip:port",
-   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
-   "malware": "Unknown malware",
-   "confidence": 60,
-   "date": "2026-12-04T19:59:47",
-   "tags": [
-    "ClickFix",
-    "DPRK",
-    "fake-job",
-    "kimsuky",
-    "Trigram",
-    "UNK_DeadDrop"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2072894/"
+   "link": "https://threatfox.abuse.ch/ioc/2072892/"
   },
   {
    "ioc": "170[.]205[.]28[.]162:443",
@@ -16159,7 +16644,7 @@
    "link": "https://threatfox.abuse.ch/ioc/2072893/"
   },
   {
-   "ioc": "23[.]137[.]104[.]210:443",
+   "ioc": "170[.]205[.]28[.]251:443",
    "type": "ip:port",
    "threat": "Indicator that identifies a malware distribution server (payload delivery)",
    "malware": "Unknown malware",
@@ -16173,15 +16658,15 @@
     "Trigram",
     "UNK_DeadDrop"
    ],
-   "link": "https://threatfox.abuse.ch/ioc/2072892/"
+   "link": "https://threatfox.abuse.ch/ioc/2072894/"
   },
   {
-   "ioc": "workwithsonic[.]online",
-   "type": "domain",
+   "ioc": "65[.]110[.]40[.]18:443",
+   "type": "ip:port",
    "threat": "Indicator that identifies a malware distribution server (payload delivery)",
    "malware": "Unknown malware",
    "confidence": 60,
-   "date": "2026-12-04T19:59:45",
+   "date": "2026-12-04T19:59:47",
    "tags": [
     "ClickFix",
     "DPRK",
@@ -16190,228 +16675,7 @@
     "Trigram",
     "UNK_DeadDrop"
    ],
-   "link": "https://threatfox.abuse.ch/ioc/2072891/"
-  },
-  {
-   "ioc": "workwitheigen[.]xyz",
-   "type": "domain",
-   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
-   "malware": "Unknown malware",
-   "confidence": 60,
-   "date": "2026-12-04T19:59:45",
-   "tags": [
-    "ClickFix",
-    "DPRK",
-    "fake-job",
-    "kimsuky",
-    "Trigram",
-    "UNK_DeadDrop"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2072890/"
-  },
-  {
-   "ioc": "succincttalents[.]online",
-   "type": "domain",
-   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
-   "malware": "Unknown malware",
-   "confidence": 60,
-   "date": "2026-12-04T19:59:45",
-   "tags": [
-    "ClickFix",
-    "DPRK",
-    "fake-job",
-    "kimsuky",
-    "Trigram",
-    "UNK_DeadDrop"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2072889/"
-  },
-  {
-   "ioc": "scrolltalents[.]online",
-   "type": "domain",
-   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
-   "malware": "Unknown malware",
-   "confidence": 60,
-   "date": "2026-12-04T19:59:45",
-   "tags": [
-    "ClickFix",
-    "DPRK",
-    "fake-job",
-    "kimsuky",
-    "Trigram",
-    "UNK_DeadDrop"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2072888/"
-  },
-  {
-   "ioc": "movementgigs[.]site",
-   "type": "domain",
-   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
-   "malware": "Unknown malware",
-   "confidence": 60,
-   "date": "2026-12-04T19:59:45",
-   "tags": [
-    "ClickFix",
-    "DPRK",
-    "fake-job",
-    "kimsuky",
-    "Trigram",
-    "UNK_DeadDrop"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2072887/"
-  },
-  {
-   "ioc": "joinmotus[.]site",
-   "type": "domain",
-   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
-   "malware": "Unknown malware",
-   "confidence": 60,
-   "date": "2026-12-04T19:59:45",
-   "tags": [
-    "ClickFix",
-    "DPRK",
-    "fake-job",
-    "kimsuky",
-    "Trigram",
-    "UNK_DeadDrop"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2072886/"
-  },
-  {
-   "ioc": "inv2bullish[.]xyz",
-   "type": "domain",
-   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
-   "malware": "Unknown malware",
-   "confidence": 60,
-   "date": "2026-12-04T19:59:45",
-   "tags": [
-    "ClickFix",
-    "DPRK",
-    "fake-job",
-    "kimsuky",
-    "Trigram",
-    "UNK_DeadDrop"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2072885/"
-  },
-  {
-   "ioc": "minabuilders[.]site",
-   "type": "domain",
-   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
-   "malware": "Unknown malware",
-   "confidence": 60,
-   "date": "2026-12-04T19:59:45",
-   "tags": [
-    "ClickFix",
-    "DPRK",
-    "fake-job",
-    "kimsuky",
-    "Trigram",
-    "UNK_DeadDrop"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2072884/"
-  },
-  {
-   "ioc": "fuelcouncil[.]ink",
-   "type": "domain",
-   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
-   "malware": "Unknown malware",
-   "confidence": 60,
-   "date": "2026-12-04T19:59:45",
-   "tags": [
-    "ClickFix",
-    "DPRK",
-    "fake-job",
-    "kimsuky",
-    "Trigram",
-    "UNK_DeadDrop"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2072883/"
-  },
-  {
-   "ioc": "buildwithmercor[.]site",
-   "type": "domain",
-   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
-   "malware": "Unknown malware",
-   "confidence": 60,
-   "date": "2026-12-04T19:59:45",
-   "tags": [
-    "ClickFix",
-    "DPRK",
-    "fake-job",
-    "kimsuky",
-    "Trigram",
-    "UNK_DeadDrop"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2072882/"
-  },
-  {
-   "ioc": "verifearth[.]space",
-   "type": "domain",
-   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
-   "malware": "Unknown malware",
-   "confidence": 60,
-   "date": "2026-12-04T19:59:45",
-   "tags": [
-    "ClickFix",
-    "DPRK",
-    "fake-job",
-    "kimsuky",
-    "Trigram",
-    "UNK_DeadDrop"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2072881/"
-  },
-  {
-   "ioc": "veriearth[.]xyz",
-   "type": "domain",
-   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
-   "malware": "Unknown malware",
-   "confidence": 60,
-   "date": "2026-12-04T19:59:45",
-   "tags": [
-    "ClickFix",
-    "DPRK",
-    "fake-job",
-    "kimsuky",
-    "Trigram",
-    "UNK_DeadDrop"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2072880/"
-  },
-  {
-   "ioc": "terraverro[.]info",
-   "type": "domain",
-   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
-   "malware": "Unknown malware",
-   "confidence": 60,
-   "date": "2026-12-04T19:59:45",
-   "tags": [
-    "ClickFix",
-    "DPRK",
-    "fake-job",
-    "kimsuky",
-    "Trigram",
-    "UNK_DeadDrop"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2072879/"
-  },
-  {
-   "ioc": "pixelground[.]xyz",
-   "type": "domain",
-   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
-   "malware": "Unknown malware",
-   "confidence": 60,
-   "date": "2026-12-04T19:59:45",
-   "tags": [
-    "ClickFix",
-    "DPRK",
-    "fake-job",
-    "kimsuky",
-    "Trigram",
-    "UNK_DeadDrop"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2072878/"
+   "link": "https://threatfox.abuse.ch/ioc/2072895/"
   },
   {
    "ioc": "nadirva[.]info",
@@ -16431,12 +16695,12 @@
    "link": "https://threatfox.abuse.ch/ioc/2072877/"
   },
   {
-   "ioc": "joinalephzero[.]online",
+   "ioc": "pixelground[.]xyz",
    "type": "domain",
    "threat": "Indicator that identifies a malware distribution server (payload delivery)",
    "malware": "Unknown malware",
    "confidence": 60,
-   "date": "2026-12-04T19:59:44",
+   "date": "2026-12-04T19:59:45",
    "tags": [
     "ClickFix",
     "DPRK",
@@ -16445,15 +16709,15 @@
     "Trigram",
     "UNK_DeadDrop"
    ],
-   "link": "https://threatfox.abuse.ch/ioc/2072876/"
+   "link": "https://threatfox.abuse.ch/ioc/2072878/"
   },
   {
-   "ioc": "joinalephzero[.]ink",
+   "ioc": "terraverro[.]info",
    "type": "domain",
    "threat": "Indicator that identifies a malware distribution server (payload delivery)",
    "malware": "Unknown malware",
    "confidence": 60,
-   "date": "2026-12-04T19:59:44",
+   "date": "2026-12-04T19:59:45",
    "tags": [
     "ClickFix",
     "DPRK",
@@ -16462,15 +16726,15 @@
     "Trigram",
     "UNK_DeadDrop"
    ],
-   "link": "https://threatfox.abuse.ch/ioc/2072875/"
+   "link": "https://threatfox.abuse.ch/ioc/2072879/"
   },
   {
-   "ioc": "groundvy[.]xyz",
+   "ioc": "veriearth[.]xyz",
    "type": "domain",
    "threat": "Indicator that identifies a malware distribution server (payload delivery)",
    "malware": "Unknown malware",
    "confidence": 60,
-   "date": "2026-12-04T19:59:44",
+   "date": "2026-12-04T19:59:45",
    "tags": [
     "ClickFix",
     "DPRK",
@@ -16479,15 +16743,15 @@
     "Trigram",
     "UNK_DeadDrop"
    ],
-   "link": "https://threatfox.abuse.ch/ioc/2072874/"
+   "link": "https://threatfox.abuse.ch/ioc/2072880/"
   },
   {
-   "ioc": "geoveral[.]online",
+   "ioc": "verifearth[.]space",
    "type": "domain",
    "threat": "Indicator that identifies a malware distribution server (payload delivery)",
    "malware": "Unknown malware",
    "confidence": 60,
-   "date": "2026-12-04T19:59:44",
+   "date": "2026-12-04T19:59:45",
    "tags": [
     "ClickFix",
     "DPRK",
@@ -16496,15 +16760,15 @@
     "Trigram",
     "UNK_DeadDrop"
    ],
-   "link": "https://threatfox.abuse.ch/ioc/2072873/"
+   "link": "https://threatfox.abuse.ch/ioc/2072881/"
   },
   {
-   "ioc": "geoveral[.]ink",
+   "ioc": "buildwithmercor[.]site",
    "type": "domain",
    "threat": "Indicator that identifies a malware distribution server (payload delivery)",
    "malware": "Unknown malware",
    "confidence": 60,
-   "date": "2026-12-04T19:59:44",
+   "date": "2026-12-04T19:59:45",
    "tags": [
     "ClickFix",
     "DPRK",
@@ -16513,15 +16777,15 @@
     "Trigram",
     "UNK_DeadDrop"
    ],
-   "link": "https://threatfox.abuse.ch/ioc/2072872/"
+   "link": "https://threatfox.abuse.ch/ioc/2072882/"
   },
   {
-   "ioc": "aztechires[.]online",
+   "ioc": "fuelcouncil[.]ink",
    "type": "domain",
    "threat": "Indicator that identifies a malware distribution server (payload delivery)",
    "malware": "Unknown malware",
    "confidence": 60,
-   "date": "2026-12-04T19:59:44",
+   "date": "2026-12-04T19:59:45",
    "tags": [
     "ClickFix",
     "DPRK",
@@ -16530,15 +16794,15 @@
     "Trigram",
     "UNK_DeadDrop"
    ],
-   "link": "https://threatfox.abuse.ch/ioc/2072871/"
+   "link": "https://threatfox.abuse.ch/ioc/2072883/"
   },
   {
-   "ioc": "albedorb[.]world",
+   "ioc": "minabuilders[.]site",
    "type": "domain",
    "threat": "Indicator that identifies a malware distribution server (payload delivery)",
    "malware": "Unknown malware",
    "confidence": 60,
-   "date": "2026-12-04T19:59:44",
+   "date": "2026-12-04T19:59:45",
    "tags": [
     "ClickFix",
     "DPRK",
@@ -16547,15 +16811,15 @@
     "Trigram",
     "UNK_DeadDrop"
    ],
-   "link": "https://threatfox.abuse.ch/ioc/2072870/"
+   "link": "https://threatfox.abuse.ch/ioc/2072884/"
   },
   {
-   "ioc": "pixelaground[.]space",
+   "ioc": "inv2bullish[.]xyz",
    "type": "domain",
    "threat": "Indicator that identifies a malware distribution server (payload delivery)",
    "malware": "Unknown malware",
    "confidence": 60,
-   "date": "2026-12-04T19:59:44",
+   "date": "2026-12-04T19:59:45",
    "tags": [
     "ClickFix",
     "DPRK",
@@ -16564,15 +16828,15 @@
     "Trigram",
     "UNK_DeadDrop"
    ],
-   "link": "https://threatfox.abuse.ch/ioc/2072869/"
+   "link": "https://threatfox.abuse.ch/ioc/2072885/"
   },
   {
-   "ioc": "azteccouncil[.]xyz",
+   "ioc": "joinmotus[.]site",
    "type": "domain",
    "threat": "Indicator that identifies a malware distribution server (payload delivery)",
    "malware": "Unknown malware",
    "confidence": 60,
-   "date": "2026-12-04T19:59:44",
+   "date": "2026-12-04T19:59:45",
    "tags": [
     "ClickFix",
     "DPRK",
@@ -16581,7 +16845,92 @@
     "Trigram",
     "UNK_DeadDrop"
    ],
-   "link": "https://threatfox.abuse.ch/ioc/2072868/"
+   "link": "https://threatfox.abuse.ch/ioc/2072886/"
+  },
+  {
+   "ioc": "movementgigs[.]site",
+   "type": "domain",
+   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
+   "malware": "Unknown malware",
+   "confidence": 60,
+   "date": "2026-12-04T19:59:45",
+   "tags": [
+    "ClickFix",
+    "DPRK",
+    "fake-job",
+    "kimsuky",
+    "Trigram",
+    "UNK_DeadDrop"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2072887/"
+  },
+  {
+   "ioc": "scrolltalents[.]online",
+   "type": "domain",
+   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
+   "malware": "Unknown malware",
+   "confidence": 60,
+   "date": "2026-12-04T19:59:45",
+   "tags": [
+    "ClickFix",
+    "DPRK",
+    "fake-job",
+    "kimsuky",
+    "Trigram",
+    "UNK_DeadDrop"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2072888/"
+  },
+  {
+   "ioc": "succincttalents[.]online",
+   "type": "domain",
+   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
+   "malware": "Unknown malware",
+   "confidence": 60,
+   "date": "2026-12-04T19:59:45",
+   "tags": [
+    "ClickFix",
+    "DPRK",
+    "fake-job",
+    "kimsuky",
+    "Trigram",
+    "UNK_DeadDrop"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2072889/"
+  },
+  {
+   "ioc": "workwitheigen[.]xyz",
+   "type": "domain",
+   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
+   "malware": "Unknown malware",
+   "confidence": 60,
+   "date": "2026-12-04T19:59:45",
+   "tags": [
+    "ClickFix",
+    "DPRK",
+    "fake-job",
+    "kimsuky",
+    "Trigram",
+    "UNK_DeadDrop"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2072890/"
+  },
+  {
+   "ioc": "workwithsonic[.]online",
+   "type": "domain",
+   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
+   "malware": "Unknown malware",
+   "confidence": 60,
+   "date": "2026-12-04T19:59:45",
+   "tags": [
+    "ClickFix",
+    "DPRK",
+    "fake-job",
+    "kimsuky",
+    "Trigram",
+    "UNK_DeadDrop"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2072891/"
   },
   {
    "ioc": "apexeftalents[.]online",
@@ -16601,6 +16950,159 @@
    "link": "https://threatfox.abuse.ch/ioc/2072867/"
   },
   {
+   "ioc": "azteccouncil[.]xyz",
+   "type": "domain",
+   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
+   "malware": "Unknown malware",
+   "confidence": 60,
+   "date": "2026-12-04T19:59:44",
+   "tags": [
+    "ClickFix",
+    "DPRK",
+    "fake-job",
+    "kimsuky",
+    "Trigram",
+    "UNK_DeadDrop"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2072868/"
+  },
+  {
+   "ioc": "pixelaground[.]space",
+   "type": "domain",
+   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
+   "malware": "Unknown malware",
+   "confidence": 60,
+   "date": "2026-12-04T19:59:44",
+   "tags": [
+    "ClickFix",
+    "DPRK",
+    "fake-job",
+    "kimsuky",
+    "Trigram",
+    "UNK_DeadDrop"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2072869/"
+  },
+  {
+   "ioc": "albedorb[.]world",
+   "type": "domain",
+   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
+   "malware": "Unknown malware",
+   "confidence": 60,
+   "date": "2026-12-04T19:59:44",
+   "tags": [
+    "ClickFix",
+    "DPRK",
+    "fake-job",
+    "kimsuky",
+    "Trigram",
+    "UNK_DeadDrop"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2072870/"
+  },
+  {
+   "ioc": "aztechires[.]online",
+   "type": "domain",
+   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
+   "malware": "Unknown malware",
+   "confidence": 60,
+   "date": "2026-12-04T19:59:44",
+   "tags": [
+    "ClickFix",
+    "DPRK",
+    "fake-job",
+    "kimsuky",
+    "Trigram",
+    "UNK_DeadDrop"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2072871/"
+  },
+  {
+   "ioc": "geoveral[.]ink",
+   "type": "domain",
+   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
+   "malware": "Unknown malware",
+   "confidence": 60,
+   "date": "2026-12-04T19:59:44",
+   "tags": [
+    "ClickFix",
+    "DPRK",
+    "fake-job",
+    "kimsuky",
+    "Trigram",
+    "UNK_DeadDrop"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2072872/"
+  },
+  {
+   "ioc": "geoveral[.]online",
+   "type": "domain",
+   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
+   "malware": "Unknown malware",
+   "confidence": 60,
+   "date": "2026-12-04T19:59:44",
+   "tags": [
+    "ClickFix",
+    "DPRK",
+    "fake-job",
+    "kimsuky",
+    "Trigram",
+    "UNK_DeadDrop"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2072873/"
+  },
+  {
+   "ioc": "groundvy[.]xyz",
+   "type": "domain",
+   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
+   "malware": "Unknown malware",
+   "confidence": 60,
+   "date": "2026-12-04T19:59:44",
+   "tags": [
+    "ClickFix",
+    "DPRK",
+    "fake-job",
+    "kimsuky",
+    "Trigram",
+    "UNK_DeadDrop"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2072874/"
+  },
+  {
+   "ioc": "joinalephzero[.]ink",
+   "type": "domain",
+   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
+   "malware": "Unknown malware",
+   "confidence": 60,
+   "date": "2026-12-04T19:59:44",
+   "tags": [
+    "ClickFix",
+    "DPRK",
+    "fake-job",
+    "kimsuky",
+    "Trigram",
+    "UNK_DeadDrop"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2072875/"
+  },
+  {
+   "ioc": "joinalephzero[.]online",
+   "type": "domain",
+   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
+   "malware": "Unknown malware",
+   "confidence": 60,
+   "date": "2026-12-04T19:59:44",
+   "tags": [
+    "ClickFix",
+    "DPRK",
+    "fake-job",
+    "kimsuky",
+    "Trigram",
+    "UNK_DeadDrop"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2072876/"
+  },
+  {
    "ioc": "516183a692af050d1450af84b2dbeccae7f543cba4008945ad2505d9d2479545",
    "type": "sha256_hash",
    "threat": "Indicator that identifies a malware sample (payload)",
@@ -16617,34 +17119,17 @@
    "link": "https://threatfox.abuse.ch/ioc/2072866/"
   },
   {
-   "ioc": "94[.]26[.]81[.]26:56002",
+   "ioc": "94[.]26[.]41[.]4:80",
    "type": "ip:port",
    "threat": "Indicator that identifies a botnet command&control server (C&C)",
-   "malware": "PureRAT",
+   "malware": "Tsundere",
    "confidence": 75,
    "date": "2026-12-04T19:46:08",
    "tags": [
-    "drb-ra",
-    "PureHVNC",
-    "PureRAT",
-    "RAT"
+    "DinDoor",
+    "drb-ra"
    ],
-   "link": "https://threatfox.abuse.ch/ioc/2072865/"
-  },
-  {
-   "ioc": "94[.]26[.]81[.]26:56001",
-   "type": "ip:port",
-   "threat": "Indicator that identifies a botnet command&control server (C&C)",
-   "malware": "PureRAT",
-   "confidence": 75,
-   "date": "2026-12-04T19:46:08",
-   "tags": [
-    "drb-ra",
-    "PureHVNC",
-    "PureRAT",
-    "RAT"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2072864/"
+   "link": "https://threatfox.abuse.ch/ioc/2072862/"
   },
   {
    "ioc": "94[.]26[.]81[.]26:443",
@@ -16662,17 +17147,34 @@
    "link": "https://threatfox.abuse.ch/ioc/2072863/"
   },
   {
-   "ioc": "94[.]26[.]41[.]4:80",
+   "ioc": "94[.]26[.]81[.]26:56001",
    "type": "ip:port",
    "threat": "Indicator that identifies a botnet command&control server (C&C)",
-   "malware": "Tsundere",
+   "malware": "PureRAT",
    "confidence": 75,
    "date": "2026-12-04T19:46:08",
    "tags": [
-    "DinDoor",
-    "drb-ra"
+    "drb-ra",
+    "PureHVNC",
+    "PureRAT",
+    "RAT"
    ],
-   "link": "https://threatfox.abuse.ch/ioc/2072862/"
+   "link": "https://threatfox.abuse.ch/ioc/2072864/"
+  },
+  {
+   "ioc": "94[.]26[.]81[.]26:56002",
+   "type": "ip:port",
+   "threat": "Indicator that identifies a botnet command&control server (C&C)",
+   "malware": "PureRAT",
+   "confidence": 75,
+   "date": "2026-12-04T19:46:08",
+   "tags": [
+    "drb-ra",
+    "PureHVNC",
+    "PureRAT",
+    "RAT"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2072865/"
   },
   {
    "ioc": "93[.]152[.]206[.]85:80",
@@ -16796,528 +17298,357 @@
     "RemcosRAT"
    ],
    "link": "https://threatfox.abuse.ch/ioc/2072853/"
-  },
-  {
-   "ioc": "38[.]246[.]94[.]57:7707",
-   "type": "ip:port",
-   "threat": "Indicator that identifies a botnet command&control server (C&C)",
-   "malware": "AsyncRAT",
-   "confidence": 75,
-   "date": "2026-12-04T19:45:20",
-   "tags": [
-    "asyncrat",
-    "drb-ra",
-    "RAT"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2072852/"
-  },
-  {
-   "ioc": "23[.]248[.]230[.]209:4321",
-   "type": "ip:port",
-   "threat": "Indicator that identifies a botnet command&control server (C&C)",
-   "malware": "AdaptixC2",
-   "confidence": 75,
-   "date": "2026-12-04T19:45:08",
-   "tags": [
-    "AdaptixC2",
-    "drb-ra"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2072851/"
-  },
-  {
-   "ioc": "23[.]238[.]1[.]51:1337",
-   "type": "ip:port",
-   "threat": "Indicator that identifies a botnet command&control server (C&C)",
-   "malware": "Evilginx",
-   "confidence": 75,
-   "date": "2026-12-04T19:45:08",
-   "tags": [
-    "drb-ra",
-    "EvilGinx",
-    "EvilGoPhish"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2072850/"
-  },
-  {
-   "ioc": "211[.]159[.]223[.]14:22007",
-   "type": "ip:port",
-   "threat": "Indicator that identifies a botnet command&control server (C&C)",
-   "malware": "Remcos",
-   "confidence": 75,
-   "date": "2026-12-04T19:44:43",
-   "tags": [
-    "drb-ra",
-    "RAT",
-    "RemcosRAT"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2072849/"
-  },
-  {
-   "ioc": "211[.]159[.]223[.]14:21911",
-   "type": "ip:port",
-   "threat": "Indicator that identifies a botnet command&control server (C&C)",
-   "malware": "Remcos",
-   "confidence": 75,
-   "date": "2026-12-04T19:44:42",
-   "tags": [
-    "drb-ra",
-    "RAT",
-    "RemcosRAT"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2072848/"
-  },
-  {
-   "ioc": "209[.]99[.]184[.]39:56001",
-   "type": "ip:port",
-   "threat": "Indicator that identifies a botnet command&control server (C&C)",
-   "malware": "PureRAT",
-   "confidence": 75,
-   "date": "2026-12-04T19:44:41",
-   "tags": [
-    "drb-ra",
-    "PureHVNC",
-    "PureRAT",
-    "RAT"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2072847/"
-  },
-  {
-   "ioc": "203[.]86[.]123[.]7:21909",
-   "type": "ip:port",
-   "threat": "Indicator that identifies a botnet command&control server (C&C)",
-   "malware": "Remcos",
-   "confidence": 75,
-   "date": "2026-12-04T19:44:38",
-   "tags": [
-    "drb-ra",
-    "RAT",
-    "RemcosRAT"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2072846/"
-  },
-  {
-   "ioc": "20[.]204[.]61[.]204:21897",
-   "type": "ip:port",
-   "threat": "Indicator that identifies a botnet command&control server (C&C)",
-   "malware": "Remcos",
-   "confidence": 75,
-   "date": "2026-12-04T19:44:35",
-   "tags": [
-    "drb-ra",
-    "RAT",
-    "RemcosRAT"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2072845/"
-  },
-  {
-   "ioc": "199[.]190[.]45[.]20:21987",
-   "type": "ip:port",
-   "threat": "Indicator that identifies a botnet command&control server (C&C)",
-   "malware": "Remcos",
-   "confidence": 75,
-   "date": "2026-12-04T19:44:32",
-   "tags": [
-    "drb-ra",
-    "RAT",
-    "RemcosRAT"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2072844/"
-  },
-  {
-   "ioc": "198[.]44[.]7[.]133:7443",
-   "type": "ip:port",
-   "threat": "Indicator that identifies a botnet command&control server (C&C)",
-   "malware": "Unknown malware",
-   "confidence": 75,
-   "date": "2026-12-04T19:44:32",
-   "tags": [
-    "drb-ra",
-    "Mythic"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2072843/"
-  },
-  {
-   "ioc": "196[.]251[.]102[.]41:1114",
-   "type": "ip:port",
-   "threat": "Indicator that identifies a botnet command&control server (C&C)",
-   "malware": "Remcos",
-   "confidence": 75,
-   "date": "2026-12-04T19:44:28",
-   "tags": [
-    "drb-ra",
-    "RAT",
-    "RemcosRAT"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2072842/"
-  },
-  {
-   "ioc": "162[.]128[.]72[.]203:21989",
-   "type": "ip:port",
-   "threat": "Indicator that identifies a botnet command&control server (C&C)",
-   "malware": "Remcos",
-   "confidence": 75,
-   "date": "2026-12-04T19:44:03",
-   "tags": [
-    "drb-ra",
-    "RAT",
-    "RemcosRAT"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2072841/"
-  },
-  {
-   "ioc": "162[.]128[.]165[.]11:21911",
-   "type": "ip:port",
-   "threat": "Indicator that identifies a botnet command&control server (C&C)",
-   "malware": "Remcos",
-   "confidence": 75,
-   "date": "2026-12-04T19:44:02",
-   "tags": [
-    "drb-ra",
-    "RAT",
-    "RemcosRAT"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2072840/"
-  },
-  {
-   "ioc": "154[.]249[.]153[.]206:8443",
-   "type": "ip:port",
-   "threat": "Indicator that identifies a botnet command&control server (C&C)",
-   "malware": "Havoc",
-   "confidence": 75,
-   "date": "2026-12-04T19:43:55",
-   "tags": [
-    "drb-ra",
-    "Havoc"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2072839/"
-  },
-  {
-   "ioc": "137[.]131[.]179[.]112:443",
-   "type": "ip:port",
-   "threat": "Indicator that identifies a botnet command&control server (C&C)",
-   "malware": "DanaBot",
-   "confidence": 75,
-   "date": "2026-12-04T19:43:28",
-   "tags": [
-    "DanBot",
-    "drb-ra"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2072838/"
-  },
-  {
-   "ioc": "128[.]90[.]102[.]112:5002",
-   "type": "ip:port",
-   "threat": "Indicator that identifies a botnet command&control server (C&C)",
-   "malware": "DCRat",
-   "confidence": 75,
-   "date": "2026-12-04T19:43:21",
-   "tags": [
-    "dcrat",
-    "drb-ra",
-    "RAT"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2072837/"
-  },
-  {
-   "ioc": "118[.]107[.]44[.]99:4321",
-   "type": "ip:port",
-   "threat": "Indicator that identifies a botnet command&control server (C&C)",
-   "malware": "AdaptixC2",
-   "confidence": 75,
-   "date": "2026-12-04T19:43:19",
-   "tags": [
-    "AdaptixC2",
-    "drb-ra"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2072836/"
-  },
-  {
-   "ioc": "118[.]107[.]44[.]119:4321",
-   "type": "ip:port",
-   "threat": "Indicator that identifies a botnet command&control server (C&C)",
-   "malware": "AdaptixC2",
-   "confidence": 75,
-   "date": "2026-12-04T19:43:19",
-   "tags": [
-    "AdaptixC2",
-    "drb-ra"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2072835/"
-  },
-  {
-   "ioc": "118[.]107[.]44[.]112:4321",
-   "type": "ip:port",
-   "threat": "Indicator that identifies a botnet command&control server (C&C)",
-   "malware": "AdaptixC2",
-   "confidence": 75,
-   "date": "2026-12-04T19:43:19",
-   "tags": [
-    "AdaptixC2",
-    "drb-ra"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2072834/"
-  },
-  {
-   "ioc": "116[.]169[.]115[.]231:5507",
-   "type": "ip:port",
-   "threat": "Indicator that identifies a botnet command&control server (C&C)",
-   "malware": "Remcos",
-   "confidence": 75,
-   "date": "2026-12-04T19:43:19",
-   "tags": [
-    "drb-ra",
-    "RAT",
-    "RemcosRAT"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2072833/"
-  },
-  {
-   "ioc": "112[.]90[.]142[.]206:3551",
-   "type": "ip:port",
-   "threat": "Indicator that identifies a botnet command&control server (C&C)",
-   "malware": "Remcos",
-   "confidence": 75,
-   "date": "2026-12-04T19:43:18",
-   "tags": [
-    "drb-ra",
-    "RAT",
-    "RemcosRAT"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2072832/"
-  },
-  {
-   "ioc": "109[.]111[.]45[.]217:443",
-   "type": "ip:port",
-   "threat": "Indicator that identifies a botnet command&control server (C&C)",
-   "malware": "PureRAT",
-   "confidence": 75,
-   "date": "2026-12-04T19:43:16",
-   "tags": [
-    "drb-ra",
-    "PureHVNC",
-    "PureRAT",
-    "RAT"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2072831/"
-  },
-  {
-   "ioc": "103[.]83[.]87[.]173:14647",
-   "type": "ip:port",
-   "threat": "Indicator that identifies a botnet command&control server (C&C)",
-   "malware": "Remcos",
-   "confidence": 75,
-   "date": "2026-12-04T19:43:10",
-   "tags": [
-    "drb-ra",
-    "RAT",
-    "RemcosRAT"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2072830/"
-  },
-  {
-   "ioc": "1[.]14[.]150[.]182:21887",
-   "type": "ip:port",
-   "threat": "Indicator that identifies a botnet command&control server (C&C)",
-   "malware": "Remcos",
-   "confidence": 75,
-   "date": "2026-12-04T19:43:02",
-   "tags": [
-    "drb-ra",
-    "RAT",
-    "RemcosRAT"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2072829/"
-  },
-  {
-   "ioc": "5541fd68a9bb9001fac7367d1b47282edb0513f84593f06d8ab9cab4956b32ac",
-   "type": "sha256_hash",
-   "threat": "Indicator that identifies a malware sample (payload)",
-   "malware": "Unknown malware",
-   "confidence": 75,
-   "date": "2026-12-04T19:35:47",
-   "tags": [
-    "SnoopyTriage"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2072828/"
-  },
-  {
-   "ioc": "53cf7272e991a48d1a07f935e9b4cd5f8e07cd94ac2c62c4dc29fef38a4b276c",
-   "type": "sha256_hash",
-   "threat": "Indicator that identifies a malware sample (payload)",
-   "malware": "Unknown malware",
-   "confidence": 75,
-   "date": "2026-12-04T19:35:46",
-   "tags": [
-    "SnoopyTriage"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2072827/"
-  },
-  {
-   "ioc": "51de108fedd8c0ddcd67630ced9104a06b543a9005813b34f9d2ba3d6b7d69eb",
-   "type": "sha256_hash",
-   "threat": "Indicator that identifies a malware sample (payload)",
-   "malware": "Unknown malware",
-   "confidence": 75,
-   "date": "2026-12-04T19:35:44",
-   "tags": [
-    "SnoopyTriage"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2072826/"
-  },
-  {
-   "ioc": "45ae896c7122c43e581f964a5c440a125fb43ffc57615007ab22cc408669ff54",
-   "type": "sha256_hash",
-   "threat": "Indicator that identifies a malware sample (payload)",
-   "malware": "Unknown malware",
-   "confidence": 75,
-   "date": "2026-12-04T19:35:41",
-   "tags": [
-    "SnoopyTriage"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2072825/"
-  },
-  {
-   "ioc": "4052eba09b220a43686ebadfe5f8ce1d5e9e5db2422d6f9893e2aa98bca16974",
-   "type": "sha256_hash",
-   "threat": "Indicator that identifies a malware sample (payload)",
-   "malware": "Unknown malware",
-   "confidence": 75,
-   "date": "2026-12-04T19:35:40",
-   "tags": [
-    "SnoopyTriage"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2072824/"
-  },
-  {
-   "ioc": "3d3728de75cca4eeed23ebe0da556aaee2fb644a8c587c5df4a5efb62e589b55",
-   "type": "sha256_hash",
-   "threat": "Indicator that identifies a malware sample (payload)",
-   "malware": "Unknown malware",
-   "confidence": 75,
-   "date": "2026-12-04T19:35:39",
-   "tags": [
-    "SnoopyTriage"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2072823/"
-  },
-  {
-   "ioc": "3b002aeecbd65ff70c08e907a5148fae222d3b9c95219992669d8c1093d77a73",
-   "type": "sha256_hash",
-   "threat": "Indicator that identifies a malware sample (payload)",
-   "malware": "Unknown malware",
-   "confidence": 75,
-   "date": "2026-12-04T19:35:38",
-   "tags": [
-    "SnoopyTriage"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2072822/"
-  },
-  {
-   "ioc": "209d74cfe42ccf308ab3526c94c19b1d76158135258c8ced20fe2488c4d4ea6b",
-   "type": "sha256_hash",
-   "threat": "Indicator that identifies a malware sample (payload)",
-   "malware": "Unknown malware",
-   "confidence": 75,
-   "date": "2026-12-04T19:35:33",
-   "tags": [
-    "SnoopyTriage"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2072821/"
-  },
-  {
-   "ioc": "1fcbbfd8c38fdc1dc62c2ccd78bc4e56a9eae415acbedd8f7833354ee0d02c72",
-   "type": "sha256_hash",
-   "threat": "Indicator that identifies a malware sample (payload)",
-   "malware": "Unknown malware",
-   "confidence": 75,
-   "date": "2026-12-04T19:35:33",
-   "tags": [
-    "SnoopyTriage"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2072820/"
-  },
-  {
-   "ioc": "09689f3cd53ab7e6ed5e152a929002596880f198338a90346de78914072b2c5d",
-   "type": "sha256_hash",
-   "threat": "Indicator that identifies a malware sample (payload)",
-   "malware": "Unknown malware",
-   "confidence": 75,
-   "date": "2026-12-04T19:35:28",
-   "tags": [
-    "SnoopyTriage"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2072819/"
-  },
-  {
-   "ioc": "06f18fca8a47e7ab9d30fc2837e4c95d031597142700e8efb1adec68d8193f00",
-   "type": "sha256_hash",
-   "threat": "Indicator that identifies a malware sample (payload)",
-   "malware": "Unknown malware",
-   "confidence": 75,
-   "date": "2026-12-04T19:35:27",
-   "tags": [
-    "SnoopyTriage"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2072818/"
-  },
-  {
-   "ioc": "01722081917c60c131f0db1e50b3c317ab2d5ca5af784efa281a998f09ab4974",
-   "type": "sha256_hash",
-   "threat": "Indicator that identifies a malware sample (payload)",
-   "malware": "Unknown malware",
-   "confidence": 75,
-   "date": "2026-12-04T19:35:25",
-   "tags": [
-    "SnoopyTriage"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2072817/"
-  },
-  {
-   "ioc": "b1704b284fdf0ab15fec3118d423e9ddac23619c78749915e6e3f4ddf7c111df",
-   "type": "sha256_hash",
-   "threat": "Indicator that identifies a malware sample (payload)",
-   "malware": "AMOS",
-   "confidence": 100,
-   "date": "2026-12-04T19:31:03",
-   "tags": [
-    "Amos",
-    "ClickFix",
-    "Foxveil",
-    "macOS"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2072816/"
-  },
-  {
-   "ioc": "c1d6149d3004b57a2176e6ca111d062de97ab306f7ab87afbbd3f2c8f934f939",
-   "type": "sha256_hash",
-   "threat": "Indicator that identifies a malware sample (payload)",
-   "malware": "AMOS",
-   "confidence": 100,
-   "date": "2026-12-04T19:29:21",
-   "tags": [
-    "Amos",
-    "ClickFix",
-    "Foxveil",
-    "macOS"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2072815/"
-  },
-  {
-   "ioc": "hxxp://191[.]96[.]81[.]156:8000/arm64",
-   "type": "url",
-   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
-   "malware": "Mirai",
-   "confidence": 100,
-   "date": "2026-12-04T19:28:42",
-   "tags": [
-    "BR",
-    "elf",
-    "Mirai"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2072604/"
   }
  ],
  "urlhaus": [
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/ranjannkumar/go-grpc-graphql-microservice/refs/heads/master/account/cmd/account/public/fonts/fa-solid-700[.]ttf",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "github",
+    "js",
+    "VSCode"
+   ],
+   "date": "2026-12-04T20:50:12",
+   "link": "https://urlhaus.abuse.ch/url/4092230/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/Jahidul007/live_cricket_mania/refs/heads/master/android/app/src/main/kotlin/com/example/cricket_mania/public/fonts/fa-solid-700[.]ttf",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "ContagiousInterview",
+    "github",
+    "js",
+    "VSCode"
+   ],
+   "date": "2026-12-04T20:50:12",
+   "link": "https://urlhaus.abuse.ch/url/4092229/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/Maleesha29/jenkins-argo-pipeline/refs/heads/main/spring-boot-app/src/main/java/com/abhishek/public/fonts/fa-solid-700[.]ttf",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "github",
+    "js",
+    "VSCode"
+   ],
+   "date": "2026-12-04T20:50:12",
+   "link": "https://urlhaus.abuse.ch/url/4092228/"
+  },
+  {
+   "ioc": "hxxp://95[.]137[.]159[.]9:54730/bin[.]sh",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "32-bit",
+    "elf",
+    "mips",
+    "Mozi"
+   ],
+   "date": "2026-12-04T20:50:12",
+   "link": "https://urlhaus.abuse.ch/url/4092227/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/ranjannkumar/Mock-ClearingHouse/refs/heads/master/data/public/fonts/fa-solid-700[.]ttf",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "github",
+    "js",
+    "VSCode"
+   ],
+   "date": "2026-12-04T20:50:12",
+   "link": "https://urlhaus.abuse.ch/url/4092226/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/Fathi123-max/Eskan/refs/heads/main/android/app/src/main/java/io/flutter/app/public/fonts/fa-solid-700[.]ttf",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "github",
+    "js",
+    "VSCode"
+   ],
+   "date": "2026-12-04T20:50:12",
+   "link": "https://urlhaus.abuse.ch/url/4092225/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/Kamrul-Islam-171/js-proglem-solving/refs/heads/main/problems/public/fonts/fa-solid-700[.]ttf",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "github",
+    "js",
+    "VSCode"
+   ],
+   "date": "2026-12-04T20:50:12",
+   "link": "https://urlhaus.abuse.ch/url/4092224/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/Himanshu25102005/landing-page/refs/heads/main/assets/css/images/public/fonts/fa-solid-700[.]ttf",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "github",
+    "js",
+    "VSCode"
+   ],
+   "date": "2026-12-04T20:50:12",
+   "link": "https://urlhaus.abuse.ch/url/4092223/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/iryansa/SocialMediaClone/refs/heads/main/ConnectMe/app/src/main/java/com/assignment2/connectme/adapters/public/fonts/fa-solid-700[.]ttf",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "github",
+    "js",
+    "VSCode"
+   ],
+   "date": "2026-12-04T20:50:12",
+   "link": "https://urlhaus.abuse.ch/url/4092222/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/Lahiru075/Capstone-Project-Service-Program/refs/heads/main/src/main/java/lk/ijse/eca/programservice/service/impl/public/fonts/fa-solid-700[.]ttf",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "github",
+    "js",
+    "VSCode"
+   ],
+   "date": "2026-12-04T20:50:12",
+   "link": "https://urlhaus.abuse.ch/url/4092221/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/rizanad/Form/refs/heads/main/resources/public/fonts/fa-solid-700[.]ttf",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "github",
+    "js",
+    "VSCode"
+   ],
+   "date": "2026-12-04T20:50:12",
+   "link": "https://urlhaus.abuse.ch/url/4092220/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/iryansa/QuizCraft/refs/heads/main/QuizCraft/app/src/main/java/com/DreamDev/quizcraft/ui/classroom/public/fonts/fa-solid-700[.]ttf",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "github",
+    "js",
+    "VSCode"
+   ],
+   "date": "2026-12-04T20:50:12",
+   "link": "https://urlhaus.abuse.ch/url/4092219/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/ranjannkumar/InfinityIsland-backend/refs/heads/main/src/main/resources/META-INF/resources/webjars/swagger-ui/5[.]18[.]2/public/fonts/fa-solid-700[.]ttf",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "github",
+    "js",
+    "VSCode"
+   ],
+   "date": "2026-12-04T20:50:12",
+   "link": "https://urlhaus.abuse.ch/url/4092218/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/Adityo-dev/problem-solve/refs/heads/main/class-02/public/fonts/fa-solid-700[.]ttf",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "github",
+    "js",
+    "VSCode"
+   ],
+   "date": "2026-12-04T20:50:12",
+   "link": "https://urlhaus.abuse.ch/url/4092217/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/rizanad/7thSem-JAVA/refs/heads/main/MailSystem/src/main/java/com/java/emailsender/ui/public/fonts/fa-solid-700[.]ttf",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "github",
+    "js",
+    "VSCode"
+   ],
+   "date": "2026-12-04T20:50:12",
+   "link": "https://urlhaus.abuse.ch/url/4092216/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/Himanshu25102005/Resume/refs/heads/main/Images/public/fonts/fa-solid-700[.]ttf",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "github",
+    "js",
+    "VSCode"
+   ],
+   "date": "2026-12-04T20:50:12",
+   "link": "https://urlhaus.abuse.ch/url/4092215/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/ranjannkumar/go_grpc-demo/refs/heads/master/client/public/fonts/fa-solid-700[.]ttf",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "github",
+    "js",
+    "VSCode"
+   ],
+   "date": "2026-12-04T20:50:12",
+   "link": "https://urlhaus.abuse.ch/url/4092214/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/Jahidul007/E-Pharmacy/refs/heads/master/app/src/main/java/com/tutorial/authentication/brands/public/fonts/fa-solid-700[.]ttf",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "github",
+    "js",
+    "VSCode"
+   ],
+   "date": "2026-12-04T20:50:12",
+   "link": "https://urlhaus.abuse.ch/url/4092213/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/nimurr/biker-zone-1/refs/heads/main/images/icons/public/fonts/fa-solid-700[.]ttf",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "github",
+    "js",
+    "VSCode"
+   ],
+   "date": "2026-12-04T20:50:11",
+   "link": "https://urlhaus.abuse.ch/url/4092212/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/Lahiru075/Capstone-Project-Configuration/refs/heads/main/platform/public/fonts/fa-solid-700[.]ttf",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "github",
+    "js",
+    "VSCode"
+   ],
+   "date": "2026-12-04T20:50:11",
+   "link": "https://urlhaus.abuse.ch/url/4092211/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/iryansa/CompilerConstruction/refs/heads/main/simplecompiler1/src/RENFADFA/public/fonts/fa-solid-700[.]ttf",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "github",
+    "js",
+    "VSCode"
+   ],
+   "date": "2026-12-04T20:50:11",
+   "link": "https://urlhaus.abuse.ch/url/4092210/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/Lahiru075/css-position/refs/heads/master/assets/gif/public/fonts/fa-solid-700[.]ttf",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "github",
+    "js",
+    "VSCode"
+   ],
+   "date": "2026-12-04T20:50:11",
+   "link": "https://urlhaus.abuse.ch/url/4092209/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/ranjannkumar/Distributed-File-Storage/refs/heads/master/p2p/public/fonts/fa-solid-700[.]ttf",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "github",
+    "js",
+    "VSCode"
+   ],
+   "date": "2026-12-04T20:50:11",
+   "link": "https://urlhaus.abuse.ch/url/4092208/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/Jahidul007/Web-Scrapping-With-JSOUP/refs/heads/master/src/main/java/com/jahid/public/fonts/fa-solid-700[.]ttf",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "ContagiousInterview",
+    "github",
+    "js",
+    "VSCode"
+   ],
+   "date": "2026-12-04T20:50:11",
+   "link": "https://urlhaus.abuse.ch/url/4092207/"
+  },
+  {
+   "ioc": "hxxp://78[.]66[.]253[.]210:11102/bin[.]sh",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "mirai"
+   ],
+   "date": "2026-12-04T20:47:10",
+   "link": "https://urlhaus.abuse.ch/url/4092206/"
+  },
+  {
+   "ioc": "hxxp://95[.]137[.]209[.]112:50958/bin[.]sh",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "Mozi"
+   ],
+   "date": "2026-12-04T20:47:05",
+   "link": "https://urlhaus.abuse.ch/url/4092205/"
+  },
+  {
+   "ioc": "hxxp://81[.]26[.]83[.]155:59231/[.]i",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "Mozi"
+   ],
+   "date": "2026-12-04T20:33:31",
+   "link": "https://urlhaus.abuse.ch/url/4092204/"
+  },
   {
    "ioc": "hxxp://46[.]61[.]22[.]193:53076/[.]i",
    "host_it": false,
@@ -18747,373 +19078,20 @@
    ],
    "date": "2026-12-04T19:01:22",
    "link": "https://urlhaus.abuse.ch/url/4092081/"
-  },
-  {
-   "ioc": "hxxp://5[.]253[.]86[.]163:9999/hvs[.]exe",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "5-253-86-163-9999",
-    "exe",
-    "ua-wget"
-   ],
-   "date": "2026-12-04T19:01:22",
-   "link": "https://urlhaus.abuse.ch/url/4092080/"
-  },
-  {
-   "ioc": "hxxp://5[.]253[.]86[.]163:9999/capvnc7[.]exe",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "5-253-86-163-9999",
-    "exe",
-    "ua-wget"
-   ],
-   "date": "2026-12-04T19:01:22",
-   "link": "https://urlhaus.abuse.ch/url/4092079/"
-  },
-  {
-   "ioc": "hxxp://5[.]253[.]86[.]163:9999/hvst5[.]exe",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "5-253-86-163-9999",
-    "exe",
-    "ua-wget"
-   ],
-   "date": "2026-12-04T19:01:22",
-   "link": "https://urlhaus.abuse.ch/url/4092078/"
-  },
-  {
-   "ioc": "hxxp://5[.]253[.]86[.]163:9999/hvn[.]exe",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "5-253-86-163-9999",
-    "exe",
-    "ua-wget"
-   ],
-   "date": "2026-12-04T19:01:22",
-   "link": "https://urlhaus.abuse.ch/url/4092077/"
-  },
-  {
-   "ioc": "hxxp://5[.]253[.]86[.]163:9999/hww[.]exe",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "5-253-86-163-9999",
-    "exe",
-    "ua-wget"
-   ],
-   "date": "2026-12-04T19:01:22",
-   "link": "https://urlhaus.abuse.ch/url/4092076/"
-  },
-  {
-   "ioc": "hxxp://5[.]253[.]86[.]163:9999/hvst8[.]exe",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "5-253-86-163-9999",
-    "exe",
-    "ua-wget"
-   ],
-   "date": "2026-12-04T19:01:21",
-   "link": "https://urlhaus.abuse.ch/url/4092075/"
-  },
-  {
-   "ioc": "hxxp://5[.]253[.]86[.]163:9999/hvf[.]exe",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "5-253-86-163-9999",
-    "CoinMiner",
-    "exe",
-    "ua-wget"
-   ],
-   "date": "2026-12-04T19:01:06",
-   "link": "https://urlhaus.abuse.ch/url/4092074/"
-  },
-  {
-   "ioc": "hxxp://5[.]253[.]86[.]163:9999/capdbsc[.]exe",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "5-253-86-163-9999",
-    "exe",
-    "ua-wget"
-   ],
-   "date": "2026-12-04T19:01:01",
-   "link": "https://urlhaus.abuse.ch/url/4092073/"
-  },
-  {
-   "ioc": "hxxp://5[.]253[.]86[.]163:9999/hvd[.]exe",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "5-253-86-163-9999",
-    "exe",
-    "ua-wget"
-   ],
-   "date": "2026-12-04T19:01:00",
-   "link": "https://urlhaus.abuse.ch/url/4092072/"
-  },
-  {
-   "ioc": "hxxp://5[.]253[.]86[.]163:9999/hvst6[.]exe",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "5-253-86-163-9999",
-    "exe",
-    "ua-wget"
-   ],
-   "date": "2026-12-04T19:00:58",
-   "link": "https://urlhaus.abuse.ch/url/4092071/"
-  },
-  {
-   "ioc": "hxxp://5[.]253[.]86[.]163:9999/b4m[.]exe",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "5-253-86-163-9999",
-    "exe",
-    "ua-wget"
-   ],
-   "date": "2026-12-04T19:00:54",
-   "link": "https://urlhaus.abuse.ch/url/4092070/"
-  },
-  {
-   "ioc": "hxxp://5[.]253[.]86[.]163:9999/hvs2[.]exe",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "5-253-86-163-9999",
-    "exe",
-    "ua-wget"
-   ],
-   "date": "2026-12-04T19:00:54",
-   "link": "https://urlhaus.abuse.ch/url/4092069/"
-  },
-  {
-   "ioc": "hxxp://5[.]253[.]86[.]163:9999/vbsn[.]vbs",
-   "host_it": false,
-   "status": "offline",
-   "threat": "malware_download",
-   "tags": [
-    "5-253-86-163-9999",
-    "ua-wget",
-    "vbs"
-   ],
-   "date": "2026-12-04T19:00:52",
-   "link": "https://urlhaus.abuse.ch/url/4092068/"
-  },
-  {
-   "ioc": "hxxp://5[.]253[.]86[.]163:9999/a4l2[.]exe",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "5-253-86-163-9999",
-    "exe",
-    "ua-wget"
-   ],
-   "date": "2026-12-04T19:00:52",
-   "link": "https://urlhaus.abuse.ch/url/4092067/"
-  },
-  {
-   "ioc": "hxxp://5[.]253[.]86[.]163:9999/capfix3[.]exe",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "5-253-86-163-9999",
-    "exe",
-    "ua-wget"
-   ],
-   "date": "2026-12-04T19:00:52",
-   "link": "https://urlhaus.abuse.ch/url/4092066/"
-  },
-  {
-   "ioc": "hxxp://5[.]253[.]86[.]163:9999/a1probe[.]exe",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "5-253-86-163-9999",
-    "exe",
-    "ua-wget"
-   ],
-   "date": "2026-12-04T19:00:51",
-   "link": "https://urlhaus.abuse.ch/url/4092065/"
-  },
-  {
-   "ioc": "hxxp://5[.]253[.]86[.]163:9999/hvc[.]exe",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "5-253-86-163-9999",
-    "exe",
-    "ua-wget"
-   ],
-   "date": "2026-12-04T19:00:51",
-   "link": "https://urlhaus.abuse.ch/url/4092064/"
-  },
-  {
-   "ioc": "hxxp://5[.]253[.]86[.]163:9999/capfix2[.]exe",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "5-253-86-163-9999",
-    "exe",
-    "ua-wget"
-   ],
-   "date": "2026-12-04T19:00:51",
-   "link": "https://urlhaus.abuse.ch/url/4092063/"
-  },
-  {
-   "ioc": "hxxp://5[.]253[.]86[.]163:9999/a1exe[.]exe",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "5-253-86-163-9999",
-    "exe",
-    "ua-wget"
-   ],
-   "date": "2026-12-04T19:00:50",
-   "link": "https://urlhaus.abuse.ch/url/4092062/"
-  },
-  {
-   "ioc": "hxxp://5[.]253[.]86[.]163:9999/hvw2[.]exe",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "5-253-86-163-9999",
-    "exe",
-    "ua-wget"
-   ],
-   "date": "2026-12-04T19:00:50",
-   "link": "https://urlhaus.abuse.ch/url/4092061/"
-  },
-  {
-   "ioc": "hxxp://5[.]253[.]86[.]163:9999/c4kpi[.]exe",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "5-253-86-163-9999",
-    "exe",
-    "ua-wget"
-   ],
-   "date": "2026-12-04T19:00:50",
-   "link": "https://urlhaus.abuse.ch/url/4092060/"
-  },
-  {
-   "ioc": "hxxp://5[.]253[.]86[.]163:9999/capvnc5[.]exe",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "5-253-86-163-9999",
-    "exe",
-    "ua-wget"
-   ],
-   "date": "2026-12-04T19:00:48",
-   "link": "https://urlhaus.abuse.ch/url/4092059/"
-  },
-  {
-   "ioc": "hxxp://5[.]253[.]86[.]163:9999/ss_exe[.]exe",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "5-253-86-163-9999",
-    "exe",
-    "ua-wget"
-   ],
-   "date": "2026-12-04T19:00:48",
-   "link": "https://urlhaus.abuse.ch/url/4092058/"
-  },
-  {
-   "ioc": "hxxp://5[.]253[.]86[.]163:9999/hvns[.]exe",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "5-253-86-163-9999",
-    "exe",
-    "ua-wget"
-   ],
-   "date": "2026-12-04T19:00:46",
-   "link": "https://urlhaus.abuse.ch/url/4092057/"
-  },
-  {
-   "ioc": "hxxp://5[.]253[.]86[.]163:9999/hvst3[.]exe",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "5-253-86-163-9999",
-    "CoinMiner",
-    "exe",
-    "ua-wget"
-   ],
-   "date": "2026-12-04T19:00:45",
-   "link": "https://urlhaus.abuse.ch/url/4092056/"
-  },
-  {
-   "ioc": "hxxp://5[.]253[.]86[.]163:9999/capfast2[.]exe",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "5-253-86-163-9999",
-    "exe",
-    "ua-wget"
-   ],
-   "date": "2026-12-04T19:00:45",
-   "link": "https://urlhaus.abuse.ch/url/4092055/"
-  },
-  {
-   "ioc": "hxxp://5[.]253[.]86[.]163:9999/hvstable[.]exe",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "5-253-86-163-9999",
-    "exe",
-    "ua-wget"
-   ],
-   "date": "2026-12-04T19:00:44",
-   "link": "https://urlhaus.abuse.ch/url/4092054/"
   }
  ],
  "malware_top": [
   {
    "name": "VShell",
-   "count": 1663
+   "count": 1645
   },
   {
    "name": "Mirai",
-   "count": 431
+   "count": 402
   },
   {
    "name": "SNOWLIGHT",
-   "count": 242
+   "count": 246
   },
   {
    "name": "SalatStealer",
@@ -19124,32 +19102,32 @@
    "count": 106
   },
   {
-   "name": "Unknown Stealer",
-   "count": 79
-  },
-  {
-   "name": "Unknown RAT",
-   "count": 77
-  },
-  {
-   "name": "Unknown Loader",
-   "count": 71
-  },
-  {
    "name": "Drifter",
    "count": 50
   },
   {
    "name": "Vidar",
-   "count": 47
+   "count": 45
   },
   {
    "name": "Remcos",
-   "count": 40
+   "count": 39
   },
   {
    "name": "IClickFix",
    "count": 39
+  },
+  {
+   "name": "Unknown Stealer",
+   "count": 36
+  },
+  {
+   "name": "Unknown RAT",
+   "count": 35
+  },
+  {
+   "name": "Unknown Loader",
+   "count": 25
   },
   {
    "name": "SmartLoader",
@@ -19176,16 +19154,8 @@
    "count": 14
   },
   {
-   "name": "XWorm",
-   "count": 11
-  },
-  {
-   "name": "AsyncRAT",
-   "count": 9
-  },
-  {
    "name": "WARDENStealer",
-   "count": 9
+   "count": 11
   },
   {
    "name": "Sliver",
@@ -19202,6 +19172,14 @@
   {
    "name": "RevStealer",
    "count": 7
+  },
+  {
+   "name": "AsyncRAT",
+   "count": 6
+  },
+  {
+   "name": "XWorm",
+   "count": 6
   }
  ],
  "agid_campaigns": [],
@@ -19219,37 +19197,37 @@
    {
     "code": "US",
     "name": "United States",
-    "value": 57.26,
+    "value": 57.15,
     "rank": 1
    },
    {
     "code": "CA",
     "name": "Canada",
-    "value": 5.57,
+    "value": 5.55,
     "rank": 2
    },
    {
     "code": "CY",
     "name": "Cyprus",
-    "value": 3.32,
+    "value": 3.56,
     "rank": 3
    },
    {
     "code": "IL",
     "name": "Israel",
-    "value": 3.27,
+    "value": 3.23,
     "rank": 4
    },
    {
     "code": "MY",
     "name": "Malaysia",
-    "value": 3.21,
+    "value": 3.2,
     "rank": 5
    },
    {
     "code": "GB",
     "name": "United Kingdom",
-    "value": 2.91,
+    "value": 2.9,
     "rank": 6
    },
    {
@@ -19261,19 +19239,19 @@
    {
     "code": "TR",
     "name": "Turkey",
-    "value": 1.87,
+    "value": 1.88,
     "rank": 8
    },
    {
     "code": "CN",
     "name": "China",
-    "value": 1.75,
+    "value": 1.74,
     "rank": 9
    },
    {
     "code": "FR",
     "name": "France",
-    "value": 1.68,
+    "value": 1.69,
     "rank": 10
    },
    {
@@ -19285,7 +19263,7 @@
    {
     "code": "HK",
     "name": "Hong Kong",
-    "value": 1.0,
+    "value": 0.99,
     "rank": 12
    }
   ],
@@ -19299,13 +19277,13 @@
    {
     "code": "US",
     "name": "United States",
-    "value": 55.93,
+    "value": 55.92,
     "rank": 1
    },
    {
     "code": "CA",
     "name": "Canada",
-    "value": 7.72,
+    "value": 7.7,
     "rank": 2
    },
    {
@@ -19323,7 +19301,7 @@
    {
     "code": "MY",
     "name": "Malaysia",
-    "value": 2.83,
+    "value": 2.81,
     "rank": 5
    },
    {
@@ -19335,7 +19313,7 @@
    {
     "code": "FR",
     "name": "France",
-    "value": 2.25,
+    "value": 2.24,
     "rank": 7
    },
    {
@@ -19347,7 +19325,7 @@
    {
     "code": "CY",
     "name": "Cyprus",
-    "value": 1.64,
+    "value": 1.7,
     "rank": 9
    },
    {
