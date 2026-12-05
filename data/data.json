@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T08:43:30Z",
+ "updated": "2026-12-05T09:01:09Z",
  "news": [
   {
    "id": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
@@ -13716,7 +13716,7 @@
    "last": "2026-12-03T14:16:35"
   },
   {
-   "name": "Sandworm",
+   "name": "APT28",
    "type": "apt",
    "country": "RU",
    "watch": true,
@@ -13726,18 +13726,8 @@
    "last": ""
   },
   {
-   "name": "Lazarus Group",
-   "type": "apt",
-   "country": "KP",
-   "watch": true,
-   "mentions": 0,
-   "claims": 0,
-   "claims_it": 0,
-   "last": ""
-  },
-  {
-   "name": "Scattered Spider",
-   "type": "criminal",
+   "name": "LockBit",
+   "type": "ransomware",
    "country": "",
    "watch": true,
    "mentions": 0,
@@ -13756,6 +13746,16 @@
    "last": ""
   },
   {
+   "name": "Scattered Spider",
+   "type": "criminal",
+   "country": "",
+   "watch": true,
+   "mentions": 0,
+   "claims": 0,
+   "claims_it": 0,
+   "last": ""
+  },
+  {
    "name": "NoName057(16)",
    "type": "hacktivist",
    "country": "RU",
@@ -13766,9 +13766,9 @@
    "last": ""
   },
   {
-   "name": "APT28",
+   "name": "Lazarus Group",
    "type": "apt",
-   "country": "RU",
+   "country": "KP",
    "watch": true,
    "mentions": 0,
    "claims": 0,
@@ -13776,9 +13776,9 @@
    "last": ""
   },
   {
-   "name": "LockBit",
-   "type": "ransomware",
-   "country": "",
+   "name": "Sandworm",
+   "type": "apt",
+   "country": "RU",
    "watch": true,
    "mentions": 0,
    "claims": 0,
@@ -14316,6 +14316,205 @@
  "known_actors": 1537,
  "iocs": [
   {
+   "ioc": "1466c7e37b74625dc3344722a07a4c4dcb46175920ab12a16c0182de326d1785",
+   "type": "sha256_hash",
+   "threat": "Indicator that identifies a malware sample (payload)",
+   "malware": "Unknown Stealer",
+   "confidence": 75,
+   "date": "2026-12-05T08:59:17",
+   "tags": [
+    "Clipper",
+    "jar",
+    "java",
+    "runelure",
+    "stealer"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2074421/"
+  },
+  {
+   "ioc": "hxxp://193[.]32[.]204[.]47:8700/api/modules/hcdp/0[.]4[.]16",
+   "type": "url",
+   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
+   "malware": "Hermes (Stealer)",
+   "confidence": 100,
+   "date": "2026-12-05T08:48:44",
+   "tags": [],
+   "link": "https://threatfox.abuse.ch/ioc/2074419/"
+  },
+  {
+   "ioc": "hxxp://193[.]32[.]204[.]47:8700/api/modules/hidden-desktop/0[.]1[.]93",
+   "type": "url",
+   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
+   "malware": "Hermes (Stealer)",
+   "confidence": 100,
+   "date": "2026-12-05T08:48:44",
+   "tags": [],
+   "link": "https://threatfox.abuse.ch/ioc/2074420/"
+  },
+  {
+   "ioc": "hxxp://114[.]116[.]227[.]169:8084/?h=114[.]116[.]227[.]169&p=8084&t=ws&a=a64&stage=true",
+   "type": "url",
+   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
+   "malware": "VShell",
+   "confidence": 100,
+   "date": "2026-12-05T08:43:51",
+   "tags": [
+    "China",
+    "elf",
+    "Vshell"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2074387/"
+  },
+  {
+   "ioc": "hxxp://114[.]116[.]227[.]169:8084/?h=114[.]116[.]227[.]169&p=8084&t=ws&a=a32&stage=true",
+   "type": "url",
+   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
+   "malware": "VShell",
+   "confidence": 100,
+   "date": "2026-12-05T08:43:50",
+   "tags": [
+    "elf",
+    "Vshell"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2074388/"
+  },
+  {
+   "ioc": "hxxp://114[.]116[.]227[.]169:8084/?h=114[.]116[.]227[.]169&p=8084&t=ws&a=m64&stage=true",
+   "type": "url",
+   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
+   "malware": "VShell",
+   "confidence": 100,
+   "date": "2026-12-05T08:43:50",
+   "tags": [
+    "macho",
+    "Vshell"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2074389/"
+  },
+  {
+   "ioc": "hxxp://114[.]116[.]227[.]169:8084/?h=114[.]116[.]227[.]169&p=8084&t=ws&a=d64&stage=true",
+   "type": "url",
+   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
+   "malware": "VShell",
+   "confidence": 100,
+   "date": "2026-12-05T08:43:50",
+   "tags": [
+    "macho",
+    "Vshell"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2074390/"
+  },
+  {
+   "ioc": "hxxp://114[.]116[.]227[.]169:8084/?h=114[.]116[.]227[.]169&p=8084&t=ws&a=w64&stage=true",
+   "type": "url",
+   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
+   "malware": "VShell",
+   "confidence": 100,
+   "date": "2026-12-05T08:43:49",
+   "tags": [
+    "pe",
+    "Vshell"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2074391/"
+  },
+  {
+   "ioc": "hxxp://114[.]116[.]227[.]169:8084/?h=114[.]116[.]227[.]169&p=8084&t=ws&a=w32&stage=true",
+   "type": "url",
+   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
+   "malware": "VShell",
+   "confidence": 100,
+   "date": "2026-12-05T08:43:48",
+   "tags": [
+    "pe",
+    "Vshell"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2074392/"
+  },
+  {
+   "ioc": "hxxp://182[.]16[.]98[.]82/?h=182[.]16[.]98[.]82&p=80&t=tcp&a=a64&stage=true",
+   "type": "url",
+   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
+   "malware": "VShell",
+   "confidence": 100,
+   "date": "2026-12-05T08:43:48",
+   "tags": [
+    "elf",
+    "Hong Kong",
+    "Vshell"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2074393/"
+  },
+  {
+   "ioc": "hxxp://182[.]16[.]98[.]89:2333/?h=182[.]16[.]98[.]89&p=2333&t=tcp&a=d64&stage=true",
+   "type": "url",
+   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
+   "malware": "VShell",
+   "confidence": 100,
+   "date": "2026-12-05T08:43:48",
+   "tags": [
+    "Hong Kong",
+    "macho",
+    "Vshell"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2074395/"
+  },
+  {
+   "ioc": "hxxp://182[.]16[.]98[.]94/?h=182[.]16[.]98[.]94&p=80&t=ws&a=l64&stage=true",
+   "type": "url",
+   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
+   "malware": "SNOWLIGHT",
+   "confidence": 100,
+   "date": "2026-12-05T08:43:47",
+   "tags": [
+    "elf",
+    "Hong Kong",
+    "SNOWLIGHT"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2074394/"
+  },
+  {
+   "ioc": "hxxp://43[.]139[.]226[.]160:18084/?h=43[.]139[.]226[.]160&p=18084&t=tcp&a=l64&stage=true",
+   "type": "url",
+   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
+   "malware": "VShell",
+   "confidence": 100,
+   "date": "2026-12-05T08:43:47",
+   "tags": [
+    "China",
+    "elf",
+    "Vshell"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2074396/"
+  },
+  {
+   "ioc": "hxxp://182[.]16[.]98[.]89/?h=182[.]16[.]98[.]89&p=80&t=tcp&a=m64&stage=true",
+   "type": "url",
+   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
+   "malware": "VShell",
+   "confidence": 100,
+   "date": "2026-12-05T08:43:46",
+   "tags": [
+    "Hong Kong",
+    "macho",
+    "Vshell"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2074397/"
+  },
+  {
+   "ioc": "hxxp://182[.]16[.]98[.]82/?h=182[.]16[.]98[.]82&p=80&t=ws&a=l32&stage=true",
+   "type": "url",
+   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
+   "malware": "VShell",
+   "confidence": 100,
+   "date": "2026-12-05T08:43:46",
+   "tags": [
+    "elf",
+    "Hong Kong",
+    "Vshell"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2074398/"
+  },
+  {
    "ioc": "77723392ac2a9aa9dfb86ae659d89be0c316bf4205aa1ea1ead534d76d540e36",
    "type": "sha256_hash",
    "threat": "Indicator that identifies a malware sample (payload)",
@@ -14556,155 +14755,6 @@
    "link": "https://threatfox.abuse.ch/ioc/2074400/"
   },
   {
-   "ioc": "hxxp://182[.]16[.]98[.]82/?h=182[.]16[.]98[.]82&p=80&t=ws&a=l32&stage=true",
-   "type": "url",
-   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
-   "malware": "VShell",
-   "confidence": 100,
-   "date": "2026-12-05T08:27:22",
-   "tags": [
-    "elf",
-    "Hong Kong",
-    "Vshell"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2074398/"
-  },
-  {
-   "ioc": "hxxp://182[.]16[.]98[.]89/?h=182[.]16[.]98[.]89&p=80&t=tcp&a=m64&stage=true",
-   "type": "url",
-   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
-   "malware": "VShell",
-   "confidence": 100,
-   "date": "2026-12-05T08:27:21",
-   "tags": [
-    "Hong Kong",
-    "macho",
-    "Vshell"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2074397/"
-  },
-  {
-   "ioc": "hxxp://43[.]139[.]226[.]160:18084/?h=43[.]139[.]226[.]160&p=18084&t=tcp&a=l64&stage=true",
-   "type": "url",
-   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
-   "malware": "VShell",
-   "confidence": 100,
-   "date": "2026-12-05T08:27:20",
-   "tags": [
-    "China",
-    "elf",
-    "Vshell"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2074396/"
-  },
-  {
-   "ioc": "hxxp://182[.]16[.]98[.]89:2333/?h=182[.]16[.]98[.]89&p=2333&t=tcp&a=d64&stage=true",
-   "type": "url",
-   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
-   "malware": "VShell",
-   "confidence": 100,
-   "date": "2026-12-05T08:27:18",
-   "tags": [
-    "Hong Kong",
-    "macho",
-    "Vshell"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2074395/"
-  },
-  {
-   "ioc": "hxxp://182[.]16[.]98[.]94/?h=182[.]16[.]98[.]94&p=80&t=ws&a=l64&stage=true",
-   "type": "url",
-   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
-   "malware": "SNOWLIGHT",
-   "confidence": 100,
-   "date": "2026-12-05T08:27:15",
-   "tags": [
-    "elf",
-    "Hong Kong",
-    "SNOWLIGHT"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2074394/"
-  },
-  {
-   "ioc": "hxxp://182[.]16[.]98[.]82/?h=182[.]16[.]98[.]82&p=80&t=tcp&a=a64&stage=true",
-   "type": "url",
-   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
-   "malware": "VShell",
-   "confidence": 100,
-   "date": "2026-12-05T08:27:14",
-   "tags": [
-    "elf",
-    "Hong Kong",
-    "Vshell"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2074393/"
-  },
-  {
-   "ioc": "hxxp://114[.]116[.]227[.]169:8084/?h=114[.]116[.]227[.]169&p=8084&t=ws&a=w32&stage=true",
-   "type": "url",
-   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
-   "malware": "VShell",
-   "confidence": 100,
-   "date": "2026-12-05T08:24:52",
-   "tags": [
-    "pe",
-    "Vshell"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2074392/"
-  },
-  {
-   "ioc": "hxxp://114[.]116[.]227[.]169:8084/?h=114[.]116[.]227[.]169&p=8084&t=ws&a=w64&stage=true",
-   "type": "url",
-   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
-   "malware": "VShell",
-   "confidence": 100,
-   "date": "2026-12-05T08:24:49",
-   "tags": [
-    "pe",
-    "Vshell"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2074391/"
-  },
-  {
-   "ioc": "hxxp://114[.]116[.]227[.]169:8084/?h=114[.]116[.]227[.]169&p=8084&t=ws&a=d64&stage=true",
-   "type": "url",
-   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
-   "malware": "VShell",
-   "confidence": 100,
-   "date": "2026-12-05T08:24:44",
-   "tags": [
-    "macho",
-    "Vshell"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2074390/"
-  },
-  {
-   "ioc": "hxxp://114[.]116[.]227[.]169:8084/?h=114[.]116[.]227[.]169&p=8084&t=ws&a=m64&stage=true",
-   "type": "url",
-   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
-   "malware": "VShell",
-   "confidence": 100,
-   "date": "2026-12-05T08:24:39",
-   "tags": [
-    "macho",
-    "Vshell"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2074389/"
-  },
-  {
-   "ioc": "hxxp://114[.]116[.]227[.]169:8084/?h=114[.]116[.]227[.]169&p=8084&t=ws&a=a32&stage=true",
-   "type": "url",
-   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
-   "malware": "VShell",
-   "confidence": 100,
-   "date": "2026-12-05T08:24:35",
-   "tags": [
-    "elf",
-    "Vshell"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2074388/"
-  },
-  {
    "ioc": "hxxp://124[.]223[.]164[.]97:8081/?h=124[.]223[.]164[.]97&p=8081&t=ws&a=d64&stage=true",
    "type": "url",
    "threat": "Indicator that identifies a malware distribution server (payload delivery)",
@@ -14869,20 +14919,6 @@
     "Vshell"
    ],
    "link": "https://threatfox.abuse.ch/ioc/2074386/"
-  },
-  {
-   "ioc": "hxxp://114[.]116[.]227[.]169:8084/?h=114[.]116[.]227[.]169&p=8084&t=ws&a=a64&stage=true",
-   "type": "url",
-   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
-   "malware": "VShell",
-   "confidence": 100,
-   "date": "2026-12-05T08:24:29",
-   "tags": [
-    "China",
-    "elf",
-    "Vshell"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2074387/"
   },
   {
    "ioc": "hadescheats[.]cc",
@@ -17127,54 +17163,152 @@
     "RAR5"
    ],
    "link": "https://threatfox.abuse.ch/ioc/2073788/"
-  },
-  {
-   "ioc": "hxxps://pksecure[.]org/download/fetch/list1/27322/view/ddf1d0a0-8508-492b-a8d7-ab7f0cb1be86",
-   "type": "url",
-   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
-   "malware": "BadNews",
-   "confidence": 90,
-   "date": "2026-12-05T07:43:04",
-   "tags": [
-    "APT-C-09",
-    "BadNews",
-    "DroppingElephant",
-    "Patchwork",
-    "RAR5"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2073789/"
-  },
-  {
-   "ioc": "hxxps://privatel11ayer[.]com/eot/",
-   "type": "url",
-   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
-   "malware": "HijackLoader",
-   "confidence": 95,
-   "date": "2026-12-05T07:43:04",
-   "tags": [
-    "Electron",
-    "gskill",
-    "HijackLoader",
-    "supplychain"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2073810/"
-  },
-  {
-   "ioc": "kidscollage128[.]live",
-   "type": "domain",
-   "threat": "Indicator that identifies a botnet command&control server (C&C)",
-   "malware": "HijackLoader",
-   "confidence": 95,
-   "date": "2026-12-05T07:43:03",
-   "tags": [
-    "gskill",
-    "HijackLoader",
-    "supplychain"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2073811/"
   }
  ],
  "urlhaus": [
+  {
+   "ioc": "hxxp://212[.]54[.]86[.]171:35761/i",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "elf",
+    "mirai"
+   ],
+   "date": "2026-12-05T08:49:12",
+   "link": "https://urlhaus.abuse.ch/url/4093188/"
+  },
+  {
+   "ioc": "hxxp://115[.]62[.]189[.]159:40743/i",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "Mozi"
+   ],
+   "date": "2026-12-05T08:47:06",
+   "link": "https://urlhaus.abuse.ch/url/4093187/"
+  },
+  {
+   "ioc": "hxxp://187[.]142[.]20[.]38:43589/bin[.]sh",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "mirai"
+   ],
+   "date": "2026-12-05T08:47:06",
+   "link": "https://urlhaus.abuse.ch/url/4093186/"
+  },
+  {
+   "ioc": "hxxp://43[.]139[.]226[.]160:18084/?h=43[.]139[.]226[.]160&p=18084&t=tcp&a=l64&stage=true",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "China",
+    "elf",
+    "Snowlight",
+    "vshell"
+   ],
+   "date": "2026-12-05T08:44:14",
+   "link": "https://urlhaus.abuse.ch/url/4093185/"
+  },
+  {
+   "ioc": "hxxp://125[.]41[.]209[.]122:35186/Mozi[.]m",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "dakkatoni",
+    "Mozi"
+   ],
+   "date": "2026-12-05T08:44:08",
+   "link": "https://urlhaus.abuse.ch/url/4093184/"
+  },
+  {
+   "ioc": "hxxp://120[.]28[.]78[.]212:46396/Mozi[.]m",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "mirai"
+   ],
+   "date": "2026-12-05T08:44:06",
+   "link": "https://urlhaus.abuse.ch/url/4093183/"
+  },
+  {
+   "ioc": "hxxp://120[.]28[.]78[.]212:46396/bin[.]sh",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "mirai"
+   ],
+   "date": "2026-12-05T08:44:06",
+   "link": "https://urlhaus.abuse.ch/url/4093182/"
+  },
+  {
+   "ioc": "hxxp://123[.]13[.]33[.]187:42991/bin[.]sh",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "dakkatoni",
+    "Mozi"
+   ],
+   "date": "2026-12-05T08:44:06",
+   "link": "https://urlhaus.abuse.ch/url/4093181/"
+  },
+  {
+   "ioc": "hxxp://115[.]56[.]164[.]192:40100/Mozi[.]m",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "dakkatoni",
+    "Mozi"
+   ],
+   "date": "2026-12-05T08:44:06",
+   "link": "https://urlhaus.abuse.ch/url/4093180/"
+  },
+  {
+   "ioc": "hxxp://182[.]16[.]98[.]89:2333/?h=182[.]16[.]98[.]89&p=2333&t=tcp&a=d64&stage=true",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "Hong Kong",
+    "macho",
+    "vshell"
+   ],
+   "date": "2026-12-05T08:44:06",
+   "link": "https://urlhaus.abuse.ch/url/4093179/"
+  },
+  {
+   "ioc": "hxxp://123[.]13[.]33[.]187:42991/Mozi[.]m",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "dakkatoni",
+    "Mozi"
+   ],
+   "date": "2026-12-05T08:44:06",
+   "link": "https://urlhaus.abuse.ch/url/4093178/"
+  },
+  {
+   "ioc": "hxxp://115[.]56[.]164[.]192:40100/bin[.]sh",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "dakkatoni",
+    "Mozi"
+   ],
+   "date": "2026-12-05T08:44:05",
+   "link": "https://urlhaus.abuse.ch/url/4093177/"
+  },
   {
    "ioc": "hxxp://221[.]15[.]191[.]188:42607/i",
    "host_it": false,
@@ -17620,6 +17754,7 @@
    "tags": [
     "China",
     "elf",
+    "Snowlight",
     "vshell"
    ],
    "date": "2026-12-05T08:24:08",
@@ -18912,165 +19047,12 @@
    ],
    "date": "2026-12-05T08:06:34",
    "link": "https://urlhaus.abuse.ch/url/4093039/"
-  },
-  {
-   "ioc": "hxxp://119[.]42[.]148[.]190/?h=119[.]42[.]148[.]190&p=80&t=ws_&a=a32&stage=true",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "elf",
-    "mirai",
-    "vshell"
-   ],
-   "date": "2026-12-05T08:06:33",
-   "link": "https://urlhaus.abuse.ch/url/4093038/"
-  },
-  {
-   "ioc": "hxxp://27[.]37[.]100[.]247:58330/Mozi[.]m",
-   "host_it": false,
-   "status": "offline",
-   "threat": "malware_download",
-   "tags": [
-    "elf",
-    "mirai"
-   ],
-   "date": "2026-12-05T08:06:32",
-   "link": "https://urlhaus.abuse.ch/url/4093037/"
-  },
-  {
-   "ioc": "hxxp://36[.]89[.]252[.]178:49441/Mozi[.]m",
-   "host_it": false,
-   "status": "offline",
-   "threat": "malware_download",
-   "tags": [
-    "elf",
-    "mirai"
-   ],
-   "date": "2026-12-05T08:06:30",
-   "link": "https://urlhaus.abuse.ch/url/4093036/"
-  },
-  {
-   "ioc": "hxxps://skyhanni[.]st/load/skyhanni-mc26[.]2-3[.]10[.]jar",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "infostealer",
-    "minecraft",
-    "skyblock"
-   ],
-   "date": "2026-12-05T08:06:30",
-   "link": "https://urlhaus.abuse.ch/url/4093035/"
-  },
-  {
-   "ioc": "hxxp://drisneycdn[.]com:7768/mips",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "akataru ",
-    "KATARU",
-    "mips",
-    "mirai"
-   ],
-   "date": "2026-12-05T08:06:30",
-   "link": "https://urlhaus.abuse.ch/url/4093034/"
-  },
-  {
-   "ioc": "hxxp://176[.]74[.]105[.]203:47470/Mozi[.]m",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "dakkatoni",
-    "Mozi"
-   ],
-   "date": "2026-12-05T08:06:30",
-   "link": "https://urlhaus.abuse.ch/url/4093033/"
-  },
-  {
-   "ioc": "hxxp://121[.]181[.]38[.]96:35174/Mozi[.]m",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "elf",
-    "hajime",
-    "mirai"
-   ],
-   "date": "2026-12-05T08:06:29",
-   "link": "https://urlhaus.abuse.ch/url/4093032/"
-  },
-  {
-   "ioc": "hxxp://119[.]42[.]148[.]190:8081/?h=119[.]42[.]148[.]190&p=8081&t=ws_&a=a32&stage=true",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "elf",
-    "mirai",
-    "vshell"
-   ],
-   "date": "2026-12-05T08:06:28",
-   "link": "https://urlhaus.abuse.ch/url/4093031/"
-  },
-  {
-   "ioc": "hxxp://103[.]50[.]4[.]212:29707/Mozi[.]m",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "elf",
-    "hajime",
-    "mirai"
-   ],
-   "date": "2026-12-05T08:06:28",
-   "link": "https://urlhaus.abuse.ch/url/4093030/"
-  },
-  {
-   "ioc": "hxxp://182[.]117[.]69[.]141:43195/bin[.]sh",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "dakkatoni",
-    "Mozi"
-   ],
-   "date": "2026-12-05T08:06:28",
-   "link": "https://urlhaus.abuse.ch/url/4093029/"
-  },
-  {
-   "ioc": "hxxps://firmamentclient[.]com/dl/firmament-mod--3[.]0[.]2[.]jar",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "infostealer",
-    "minecraft",
-    "skyblock"
-   ],
-   "date": "2026-12-05T08:06:28",
-   "link": "https://urlhaus.abuse.ch/url/4093028/"
-  },
-  {
-   "ioc": "hxxp://213[.]47[.]243[.]57:48784/Mozi[.]m",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "elf",
-    "hajime",
-    "mirai"
-   ],
-   "date": "2026-12-05T08:06:27",
-   "link": "https://urlhaus.abuse.ch/url/4093027/"
   }
  ],
  "malware_top": [
   {
    "name": "Mirai",
-   "count": 438
+   "count": 437
   },
   {
    "name": "VShell",
@@ -19082,15 +19064,11 @@
   },
   {
    "name": "SalatStealer",
-   "count": 186
+   "count": 152
   },
   {
    "name": "Unknown Loader",
    "count": 68
-  },
-  {
-   "name": "Drifter",
-   "count": 37
   },
   {
    "name": "Remcos",
@@ -19109,15 +19087,19 @@
    "count": 31
   },
   {
+   "name": "Unknown Stealer",
+   "count": 29
+  },
+  {
    "name": "Cobalt Strike",
    "count": 29
   },
   {
-   "name": "Unknown Stealer",
+   "name": "Vidar",
    "count": 28
   },
   {
-   "name": "Vidar",
+   "name": "Drifter",
    "count": 28
   },
   {
@@ -19129,6 +19111,10 @@
    "count": 19
   },
   {
+   "name": "Hermes (Stealer)",
+   "count": 17
+  },
+  {
    "name": "AMOS",
    "count": 17
   },
@@ -19138,10 +19124,6 @@
   },
   {
    "name": "Mozi",
-   "count": 15
-  },
-  {
-   "name": "Hermes (Stealer)",
    "count": 15
   },
   {
@@ -19184,13 +19166,13 @@
    {
     "code": "US",
     "name": "United States",
-    "value": 54.38,
+    "value": 54.52,
     "rank": 1
    },
    {
     "code": "CY",
     "name": "Cyprus",
-    "value": 6.0,
+    "value": 5.99,
     "rank": 2
    },
    {
@@ -19202,25 +19184,25 @@
    {
     "code": "MY",
     "name": "Malaysia",
-    "value": 3.51,
+    "value": 3.5,
     "rank": 4
    },
    {
     "code": "IL",
     "name": "Israel",
-    "value": 3.45,
+    "value": 3.47,
     "rank": 5
    },
    {
     "code": "GB",
     "name": "United Kingdom",
-    "value": 2.72,
+    "value": 2.65,
     "rank": 6
    },
    {
     "code": "TR",
     "name": "Turkey",
-    "value": 2.21,
+    "value": 2.15,
     "rank": 7
    },
    {
@@ -19238,7 +19220,7 @@
    {
     "code": "FR",
     "name": "France",
-    "value": 1.7,
+    "value": 1.72,
     "rank": 10
    },
    {
@@ -19257,14 +19239,14 @@
   "it_1d": {
    "code": "IT",
    "name": "Italy",
-   "value": 0.17,
-   "rank": 40
+   "value": 0.18,
+   "rank": 41
   },
   "l7_7d": [
    {
     "code": "US",
     "name": "United States",
-    "value": 55.67,
+    "value": 55.65,
     "rank": 1
    },
    {
@@ -19282,7 +19264,7 @@
    {
     "code": "IL",
     "name": "Israel",
-    "value": 3.03,
+    "value": 3.04,
     "rank": 4
    },
    {
@@ -19300,7 +19282,7 @@
    {
     "code": "CY",
     "name": "Cyprus",
-    "value": 2.23,
+    "value": 2.24,
     "rank": 7
    },
    {
