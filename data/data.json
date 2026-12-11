@@ -1,6 +1,32 @@
 {
- "updated": "2026-12-11T08:01:13Z",
+ "updated": "2026-12-11T08:31:01Z",
  "news": [
+  {
+   "id": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/",
+   "title": "Microsoft confirms Windows Hello issues after December updates",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/",
+   "summary": "Microsoft is working to resolve a known issue that prevents some customers from signing in to their accounts using Windows Hello after installing the December KB5135566 security update. [...]",
+   "source": "BleepingComputer",
+   "lang": "en",
+   "type": "news",
+   "date": "2026-12-11T08:23:15Z",
+   "actors": [],
+   "threat": false,
+   "highlight": false
+  },
+  {
+   "id": "https://www.securityweek.com/hack-of-fbi-jobs-portal-compromised-personal-information-on-at-least-100000-people-lawmaker-says/",
+   "title": "Hack of FBI Jobs Portal Compromised Personal Information on at Least 100,000 People, Lawmaker Says",
+   "link": "https://www.securityweek.com/hack-of-fbi-jobs-portal-compromised-personal-information-on-at-least-100000-people-lawmaker-says/",
+   "summary": "The information of White House personnel, federal judges and congressional staff was compromised. The post Hack of FBI Jobs Portal Compromised Personal Information on at Least 100,000 People, Lawmaker Says appeared first on SecurityWeek .",
+   "source": "SecurityWeek",
+   "lang": "en",
+   "type": "news",
+   "date": "2026-12-11T08:15:39Z",
+   "actors": [],
+   "threat": false,
+   "highlight": false
+  },
   {
    "id": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html",
    "title": "Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates",
@@ -10413,32 +10439,6 @@
    "actors": [],
    "threat": false,
    "highlight": false
-  },
-  {
-   "id": "https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/",
-   "title": "UK Advances Targeted Ransomware Payment Ban",
-   "link": "https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/",
-   "summary": "Public sector organizations and critical infrastructure operators will be banned from paying ransoms, and larger firms must report attacks. The post UK Advances Targeted Ransomware Payment Ban appeared first on SecurityWeek .",
-   "source": "SecurityWeek",
-   "lang": "en",
-   "type": "news",
-   "date": "2026-12-04T10:42:06Z",
-   "actors": [],
-   "threat": true,
-   "highlight": false
-  },
-  {
-   "id": "https://www.acn.gov.it/portale/w/rilevate-vulnerabilita-in-prodotti-progress-telerik-3",
-   "title": "Rilevate vulnerabilità in prodotti Progress Telerik",
-   "link": "https://www.acn.gov.it/portale/w/rilevate-vulnerabilita-in-prodotti-progress-telerik-3",
-   "summary": "Rilevate 2 vulnerabilità, di cui una con gravità “alta” in Telerik UI for Blazor e DataSource. Tale vulnerabilità potrebbe consentire a un attaccante remoto non autenticato di compromettere la disponibilità del servizio sui sistemi interessati.",
-   "source": "CSIRT Italia (ACN)",
-   "lang": "it",
-   "type": "advisory",
-   "date": "2026-12-04T10:29:22Z",
-   "actors": [],
-   "threat": false,
-   "highlight": false
   }
  ],
  "ransomware": [
@@ -13621,9 +13621,19 @@
    "last": "2026-12-10T12:29:14"
   },
   {
-   "name": "Lazarus Group",
+   "name": "Sandworm",
    "type": "apt",
-   "country": "KP",
+   "country": "RU",
+   "watch": true,
+   "mentions": 0,
+   "claims": 0,
+   "claims_it": 0,
+   "last": ""
+  },
+  {
+   "name": "Scattered Spider",
+   "type": "criminal",
+   "country": "",
    "watch": true,
    "mentions": 0,
    "claims": 0,
@@ -13651,16 +13661,6 @@
    "last": ""
   },
   {
-   "name": "Sandworm",
-   "type": "apt",
-   "country": "RU",
-   "watch": true,
-   "mentions": 0,
-   "claims": 0,
-   "claims_it": 0,
-   "last": ""
-  },
-  {
    "name": "Killnet",
    "type": "hacktivist",
    "country": "RU",
@@ -13671,9 +13671,9 @@
    "last": ""
   },
   {
-   "name": "Scattered Spider",
-   "type": "criminal",
-   "country": "",
+   "name": "Lazarus Group",
+   "type": "apt",
+   "country": "KP",
    "watch": true,
    "mentions": 0,
    "claims": 0,
@@ -14277,17 +14277,521 @@
  "known_actors": 1543,
  "iocs": [
   {
-   "ioc": "hxxps://spoo[.]me/alore-bwdi",
+   "ioc": "l6jado4e[.]liliagjerstad[.]com",
+   "type": "domain",
+   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
+   "malware": "ClearFake",
+   "confidence": 100,
+   "date": "2026-12-11T08:29:15",
+   "tags": [
+    "ClearFake",
+    "mac-0x68dc",
+    "macOS"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2090529/"
+  },
+  {
+   "ioc": "liliagjerstad[.]com",
+   "type": "domain",
+   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
+   "malware": "ClearFake",
+   "confidence": 100,
+   "date": "2026-12-11T08:24:43",
+   "tags": [
+    "11December2026",
+    "ClearFake",
+    "Commandline",
+    "macOS"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2090528/"
+  },
+  {
+   "ioc": "38[.]45[.]123[.]12:80",
+   "type": "ip:port",
+   "threat": "Indicator that identifies a botnet command&control server (C&C)",
+   "malware": "Cobalt Strike",
+   "confidence": 100,
+   "date": "2026-12-11T08:24:29",
+   "tags": [
+    "CobaltStrike"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2090527/"
+  },
+  {
+   "ioc": "38[.]45[.]123[.]14:80",
+   "type": "ip:port",
+   "threat": "Indicator that identifies a botnet command&control server (C&C)",
+   "malware": "Cobalt Strike",
+   "confidence": 100,
+   "date": "2026-12-11T08:24:28",
+   "tags": [
+    "CobaltStrike"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2090526/"
+  },
+  {
+   "ioc": "38[.]45[.]123[.]10:80",
+   "type": "ip:port",
+   "threat": "Indicator that identifies a botnet command&control server (C&C)",
+   "malware": "Cobalt Strike",
+   "confidence": 100,
+   "date": "2026-12-11T08:24:28",
+   "tags": [
+    "CobaltStrike"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2090525/"
+  },
+  {
+   "ioc": "47[.]117[.]156[.]247:8080",
+   "type": "ip:port",
+   "threat": "Indicator that identifies a botnet command&control server (C&C)",
+   "malware": "Cobalt Strike",
+   "confidence": 100,
+   "date": "2026-12-11T08:24:27",
+   "tags": [
+    "CobaltStrike"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2090524/"
+  },
+  {
+   "ioc": "101[.]32[.]72[.]232:443",
+   "type": "ip:port",
+   "threat": "Indicator that identifies a botnet command&control server (C&C)",
+   "malware": "Unknown malware",
+   "confidence": 75,
+   "date": "2026-12-11T08:23:19",
+   "tags": [
+    "AOF",
+    "ARTEX",
+    "offensive-agency"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2090523/"
+  },
+  {
+   "ioc": "103[.]121[.]93[.]158:8787",
+   "type": "ip:port",
+   "threat": "Indicator that identifies a botnet command&control server (C&C)",
+   "malware": "Unknown malware",
+   "confidence": 75,
+   "date": "2026-12-11T08:23:08",
+   "tags": [
+    "AOF",
+    "ARTEX",
+    "offensive-agency"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2090522/"
+  },
+  {
+   "ioc": "103[.]231[.]56[.]138:8444",
+   "type": "ip:port",
+   "threat": "Indicator that identifies a botnet command&control server (C&C)",
+   "malware": "Unknown malware",
+   "confidence": 50,
+   "date": "2026-12-11T08:23:05",
+   "tags": [
+    "AOF",
+    "ARTEX",
+    "offensive-agency"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2090521/"
+  },
+  {
+   "ioc": "104[.]194[.]11[.]192:8899",
+   "type": "ip:port",
+   "threat": "Indicator that identifies a botnet command&control server (C&C)",
+   "malware": "Unknown malware",
+   "confidence": 75,
+   "date": "2026-12-11T08:22:59",
+   "tags": [
+    "AOF",
+    "ARTEX",
+    "offensive-agency"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2090520/"
+  },
+  {
+   "ioc": "142[.]86[.]98[.]166:443",
+   "type": "ip:port",
+   "threat": "Indicator that identifies a botnet command&control server (C&C)",
+   "malware": "Unknown malware",
+   "confidence": 50,
+   "date": "2026-12-11T08:22:25",
+   "tags": [
+    "AOF",
+    "ARTEX",
+    "offensive-agency"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2090519/"
+  },
+  {
+   "ioc": "150[.]109[.]179[.]105:8787",
+   "type": "ip:port",
+   "threat": "Indicator that identifies a botnet command&control server (C&C)",
+   "malware": "Unknown malware",
+   "confidence": 75,
+   "date": "2026-12-11T08:22:17",
+   "tags": [
+    "AOF",
+    "ARTEX",
+    "offensive-agency"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2090518/"
+  },
+  {
+   "ioc": "151[.]245[.]104[.]41:8787",
+   "type": "ip:port",
+   "threat": "Indicator that identifies a botnet command&control server (C&C)",
+   "malware": "Unknown malware",
+   "confidence": 50,
+   "date": "2026-12-11T08:22:16",
+   "tags": [
+    "AOF",
+    "ARTEX",
+    "offensive-agency"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2090517/"
+  },
+  {
+   "ioc": "154[.]206[.]75[.]98:8080",
+   "type": "ip:port",
+   "threat": "Indicator that identifies a botnet command&control server (C&C)",
+   "malware": "Unknown malware",
+   "confidence": 75,
+   "date": "2026-12-11T08:22:15",
+   "tags": [
+    "AOF",
+    "CyberStrikeAI",
+    "offensive-agency"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2090516/"
+  },
+  {
+   "ioc": "159[.]65[.]86[.]186:8787",
+   "type": "ip:port",
+   "threat": "Indicator that identifies a botnet command&control server (C&C)",
+   "malware": "Unknown malware",
+   "confidence": 75,
+   "date": "2026-12-11T08:22:10",
+   "tags": [
+    "AOF",
+    "ARTEX",
+    "offensive-agency"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2090515/"
+  },
+  {
+   "ioc": "161[.]120[.]222[.]178:443",
+   "type": "ip:port",
+   "threat": "Indicator that identifies a botnet command&control server (C&C)",
+   "malware": "Unknown malware",
+   "confidence": 75,
+   "date": "2026-12-11T08:22:08",
+   "tags": [
+    "AOF",
+    "ARTEX",
+    "offensive-agency"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2090514/"
+  },
+  {
+   "ioc": "185[.]255[.]113[.]121:9000",
+   "type": "ip:port",
+   "threat": "Indicator that identifies a botnet command&control server (C&C)",
+   "malware": "Unknown malware",
+   "confidence": 50,
+   "date": "2026-12-11T08:21:50",
+   "tags": [
+    "AOF",
+    "ARTEX",
+    "offensive-agency"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2090513/"
+  },
+  {
+   "ioc": "203[.]160[.]52[.]89:8080",
+   "type": "ip:port",
+   "threat": "Indicator that identifies a botnet command&control server (C&C)",
+   "malware": "Unknown malware",
+   "confidence": 75,
+   "date": "2026-12-11T08:21:33",
+   "tags": [
+    "AOF",
+    "CyberStrikeAI",
+    "offensive-agency"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2090512/"
+  },
+  {
+   "ioc": "209[.]50[.]229[.]58:8787",
+   "type": "ip:port",
+   "threat": "Indicator that identifies a botnet command&control server (C&C)",
+   "malware": "Unknown malware",
+   "confidence": 75,
+   "date": "2026-12-11T08:21:27",
+   "tags": [
+    "AOF",
+    "ARTEX",
+    "offensive-agency"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2090511/"
+  },
+  {
+   "ioc": "43[.]131[.]62[.]112:443",
+   "type": "ip:port",
+   "threat": "Indicator that identifies a botnet command&control server (C&C)",
+   "malware": "Unknown malware",
+   "confidence": 75,
+   "date": "2026-12-11T08:21:04",
+   "tags": [
+    "AOF",
+    "ARTEX",
+    "offensive-agency"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2090510/"
+  },
+  {
+   "ioc": "43[.]133[.]15[.]88:443",
+   "type": "ip:port",
+   "threat": "Indicator that identifies a botnet command&control server (C&C)",
+   "malware": "Unknown malware",
+   "confidence": 50,
+   "date": "2026-12-11T08:21:03",
+   "tags": [
+    "AOF",
+    "ARTEX",
+    "offensive-agency"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2090509/"
+  },
+  {
+   "ioc": "43[.]157[.]106[.]73:8787",
+   "type": "ip:port",
+   "threat": "Indicator that identifies a botnet command&control server (C&C)",
+   "malware": "Unknown malware",
+   "confidence": 50,
+   "date": "2026-12-11T08:20:54",
+   "tags": [
+    "AOF",
+    "ARTEX",
+    "offensive-agency"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2090508/"
+  },
+  {
+   "ioc": "43[.]157[.]110[.]114:443",
+   "type": "ip:port",
+   "threat": "Indicator that identifies a botnet command&control server (C&C)",
+   "malware": "Unknown malware",
+   "confidence": 75,
+   "date": "2026-12-11T08:20:54",
+   "tags": [
+    "AOF",
+    "ARTEX",
+    "offensive-agency"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2090507/"
+  },
+  {
+   "ioc": "43[.]157[.]138[.]115:443",
+   "type": "ip:port",
+   "threat": "Indicator that identifies a botnet command&control server (C&C)",
+   "malware": "Unknown malware",
+   "confidence": 75,
+   "date": "2026-12-11T08:20:53",
+   "tags": [
+    "AOF",
+    "ARTEX",
+    "offensive-agency"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2090506/"
+  },
+  {
+   "ioc": "43[.]166[.]13[.]195:443",
+   "type": "ip:port",
+   "threat": "Indicator that identifies a botnet command&control server (C&C)",
+   "malware": "Unknown malware",
+   "confidence": 75,
+   "date": "2026-12-11T08:20:49",
+   "tags": [
+    "AOF",
+    "ARTEX",
+    "offensive-agency"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2090505/"
+  },
+  {
+   "ioc": "43[.]172[.]45[.]57:443",
+   "type": "ip:port",
+   "threat": "Indicator that identifies a botnet command&control server (C&C)",
+   "malware": "Unknown malware",
+   "confidence": 50,
+   "date": "2026-12-11T08:20:44",
+   "tags": [
+    "AOF",
+    "ARTEX",
+    "offensive-agency"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2090504/"
+  },
+  {
+   "ioc": "43[.]173[.]22[.]73:443",
+   "type": "ip:port",
+   "threat": "Indicator that identifies a botnet command&control server (C&C)",
+   "malware": "Unknown malware",
+   "confidence": 75,
+   "date": "2026-12-11T08:20:43",
+   "tags": [
+    "AOF",
+    "ARTEX",
+    "offensive-agency"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2090503/"
+  },
+  {
+   "ioc": "58[.]249[.]194[.]22:9119",
+   "type": "ip:port",
+   "threat": "Indicator that identifies a botnet command&control server (C&C)",
+   "malware": "Unknown malware",
+   "confidence": 50,
+   "date": "2026-12-11T08:20:22",
+   "tags": [
+    "AOF",
+    "hermes-agent",
+    "offensive-agency"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2090502/"
+  },
+  {
+   "ioc": "94[.]191[.]74[.]178:8080",
+   "type": "ip:port",
+   "threat": "Indicator that identifies a botnet command&control server (C&C)",
+   "malware": "Unknown malware",
+   "confidence": 75,
+   "date": "2026-12-11T08:20:03",
+   "tags": [
+    "AOF",
+    "CyberStrikeAI",
+    "offensive-agency"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2090501/"
+  },
+  {
+   "ioc": "hxxp://42[.]85[.]10[.]122:37933/Mozi[.]a",
    "type": "url",
    "threat": "Indicator that identifies a malware distribution server (payload delivery)",
-   "malware": "Remus",
-   "confidence": 100,
-   "date": "2026-12-11T07:40:18",
+   "malware": "Mozi",
+   "confidence": 75,
+   "date": "2026-12-11T08:17:55",
    "tags": [
-    "alore",
-    "RemusStealer"
+    "botnet",
+    "http-alt",
+    "IoT",
+    "linux",
+    "Mozi"
    ],
-   "link": "https://threatfox.abuse.ch/ioc/2090490/"
+   "link": "https://threatfox.abuse.ch/ioc/2090500/"
+  },
+  {
+   "ioc": "5911c0f2128982bb151a751aa64dc0c8120a26a626bb399bf85b4075843d3541",
+   "type": "sha256_hash",
+   "threat": "Indicator that identifies a malware sample (payload)",
+   "malware": "RevStealer",
+   "confidence": 90,
+   "date": "2026-12-11T08:13:34",
+   "tags": [
+    "REF2859",
+    "RevStealer",
+    "SetupCenter"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2090499/"
+  },
+  {
+   "ioc": "36a10ecdef1591821d07b8e96eb4a12fcd1a1620ac8df33a82d003c8f1c94211",
+   "type": "sha256_hash",
+   "threat": "Indicator that identifies a malware sample (payload)",
+   "malware": "RevStealer",
+   "confidence": 90,
+   "date": "2026-12-11T08:13:32",
+   "tags": [
+    "REF2859",
+    "RevStealer",
+    "SetupCenter"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2090498/"
+  },
+  {
+   "ioc": "serve[.]clearmark[.]today",
+   "type": "domain",
+   "threat": "Indicator that identifies a botnet command&control server (C&C)",
+   "malware": "RevStealer",
+   "confidence": 100,
+   "date": "2026-12-11T08:13:29",
+   "tags": [
+    "REF2859",
+    "RevStealer",
+    "SetupCenter"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2090497/"
+  },
+  {
+   "ioc": "bengbengtogel[.]net",
+   "type": "domain",
+   "threat": "Indicator that identifies a botnet command&control server (C&C)",
+   "malware": "Vidar",
+   "confidence": 100,
+   "date": "2026-12-11T08:05:34",
+   "tags": [
+    "Vidar"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2090496/"
+  },
+  {
+   "ioc": "k9[.]bengbengtogel[.]net",
+   "type": "domain",
+   "threat": "Indicator that identifies a botnet command&control server (C&C)",
+   "malware": "Vidar",
+   "confidence": 100,
+   "date": "2026-12-11T08:05:34",
+   "tags": [
+    "Vidar"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2090495/"
+  },
+  {
+   "ioc": "x[.]mc108[.]cc",
+   "type": "domain",
+   "threat": "Indicator that identifies a botnet command&control server (C&C)",
+   "malware": "Vidar",
+   "confidence": 100,
+   "date": "2026-12-11T08:05:34",
+   "tags": [
+    "Vidar"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2090494/"
+  },
+  {
+   "ioc": "162[.]14[.]107[.]84:10986",
+   "type": "ip:port",
+   "threat": "Indicator that identifies a botnet command&control server (C&C)",
+   "malware": "VShell",
+   "confidence": 100,
+   "date": "2026-12-11T08:05:06",
+   "tags": [
+    "Vshell"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2090493/"
+  },
+  {
+   "ioc": "162[.]252[.]198[.]115:443",
+   "type": "ip:port",
+   "threat": "Indicator that identifies a botnet command&control server (C&C)",
+   "malware": "AsyncRAT",
+   "confidence": 100,
+   "date": "2026-12-11T08:05:06",
+   "tags": [
+    "asyncrat"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2090492/"
   },
   {
    "ioc": "hxxps://spoo[.]me/alore-m2-bwdi",
@@ -14301,6 +14805,19 @@
     "RemusStealer"
    ],
    "link": "https://threatfox.abuse.ch/ioc/2090491/"
+  },
+  {
+   "ioc": "hxxps://spoo[.]me/alore-bwdi",
+   "type": "url",
+   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
+   "malware": "Remus",
+   "confidence": 100,
+   "date": "2026-12-11T07:40:18",
+   "tags": [
+    "alore",
+    "RemusStealer"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2090490/"
   },
   {
    "ioc": "77[.]239[.]124[.]174:18129",
@@ -14339,7 +14856,7 @@
    "link": "https://threatfox.abuse.ch/ioc/2090489/"
   },
   {
-   "ioc": "e[.]met29[.]org",
+   "ioc": "belati188[.]org",
    "type": "domain",
    "threat": "Indicator that identifies a botnet command&control server (C&C)",
    "malware": "Vidar",
@@ -14348,7 +14865,7 @@
    "tags": [
     "Vidar"
    ],
-   "link": "https://threatfox.abuse.ch/ioc/2090486/"
+   "link": "https://threatfox.abuse.ch/ioc/2090488/"
   },
   {
    "ioc": "q5[.]belati188[.]org",
@@ -14363,7 +14880,7 @@
    "link": "https://threatfox.abuse.ch/ioc/2090487/"
   },
   {
-   "ioc": "belati188[.]org",
+   "ioc": "e[.]met29[.]org",
    "type": "domain",
    "threat": "Indicator that identifies a botnet command&control server (C&C)",
    "malware": "Vidar",
@@ -14372,19 +14889,7 @@
    "tags": [
     "Vidar"
    ],
-   "link": "https://threatfox.abuse.ch/ioc/2090488/"
-  },
-  {
-   "ioc": "202[.]61[.]86[.]41:8001",
-   "type": "ip:port",
-   "threat": "Indicator that identifies a botnet command&control server (C&C)",
-   "malware": "DCRat",
-   "confidence": 100,
-   "date": "2026-12-11T07:05:06",
-   "tags": [
-    "dcrat"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2090484/"
+   "link": "https://threatfox.abuse.ch/ioc/2090486/"
   },
   {
    "ioc": "103[.]217[.]252[.]45:7443",
@@ -14397,6 +14902,18 @@
     "Mythic"
    ],
    "link": "https://threatfox.abuse.ch/ioc/2090485/"
+  },
+  {
+   "ioc": "202[.]61[.]86[.]41:8001",
+   "type": "ip:port",
+   "threat": "Indicator that identifies a botnet command&control server (C&C)",
+   "malware": "DCRat",
+   "confidence": 100,
+   "date": "2026-12-11T07:05:06",
+   "tags": [
+    "dcrat"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2090484/"
   },
   {
    "ioc": "334de84dd669ff4ac7ed927171148d95d1fe0ecae84985116ae7e52d72587533",
@@ -14653,6 +15170,20 @@
    "link": "https://threatfox.abuse.ch/ioc/2090463/"
   },
   {
+   "ioc": "82[.]41[.]66[.]110:80",
+   "type": "ip:port",
+   "threat": "Indicator that identifies a botnet command&control server (C&C)",
+   "malware": "Unknown malware",
+   "confidence": 75,
+   "date": "2026-12-11T06:23:01",
+   "tags": [
+    "AOF",
+    "ARTEX",
+    "offensive-agency"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2090462/"
+  },
+  {
    "ioc": "google-proxy-66-249-93-203[.]google[.]com",
    "type": "domain",
    "threat": "Indicator that identifies a malware distribution server (payload delivery)",
@@ -14667,20 +15198,6 @@
     "wp-admin"
    ],
    "link": "https://threatfox.abuse.ch/ioc/2090461/"
-  },
-  {
-   "ioc": "82[.]41[.]66[.]110:80",
-   "type": "ip:port",
-   "threat": "Indicator that identifies a botnet command&control server (C&C)",
-   "malware": "Unknown malware",
-   "confidence": 75,
-   "date": "2026-12-11T06:23:01",
-   "tags": [
-    "AOF",
-    "ARTEX",
-    "offensive-agency"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2090462/"
   },
   {
    "ioc": "101[.]32[.]178[.]95:443",
@@ -14781,20 +15298,6 @@
    "link": "https://threatfox.abuse.ch/ioc/2090454/"
   },
   {
-   "ioc": "150[.]109[.]104[.]104:443",
-   "type": "ip:port",
-   "threat": "Indicator that identifies a botnet command&control server (C&C)",
-   "malware": "Unknown malware",
-   "confidence": 50,
-   "date": "2026-12-11T06:21:52",
-   "tags": [
-    "AOF",
-    "ARTEX",
-    "offensive-agency"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2090452/"
-  },
-  {
    "ioc": "149[.]88[.]78[.]23:8787",
    "type": "ip:port",
    "threat": "Indicator that identifies a botnet command&control server (C&C)",
@@ -14807,6 +15310,20 @@
     "offensive-agency"
    ],
    "link": "https://threatfox.abuse.ch/ioc/2090453/"
+  },
+  {
+   "ioc": "150[.]109[.]104[.]104:443",
+   "type": "ip:port",
+   "threat": "Indicator that identifies a botnet command&control server (C&C)",
+   "malware": "Unknown malware",
+   "confidence": 50,
+   "date": "2026-12-11T06:21:52",
+   "tags": [
+    "AOF",
+    "ARTEX",
+    "offensive-agency"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2090452/"
   },
   {
    "ioc": "154[.]201[.]83[.]114:8787",
@@ -14935,18 +15452,18 @@
    "link": "https://threatfox.abuse.ch/ioc/2090443/"
   },
   {
-   "ioc": "139[.]59[.]242[.]15:8787",
+   "ioc": "43[.]128[.]203[.]88:8787",
    "type": "ip:port",
    "threat": "Indicator that identifies a botnet command&control server (C&C)",
    "malware": "Unknown malware",
-   "confidence": 80,
+   "confidence": 50,
    "date": "2026-12-11T06:20:55",
    "tags": [
+    "AOF",
     "ARTEX",
-    "artex-console-teamserver",
-    "SG"
+    "offensive-agency"
    ],
-   "link": "https://threatfox.abuse.ch/ioc/2089141/"
+   "link": "https://threatfox.abuse.ch/ioc/2090442/"
   },
   {
    "ioc": "142[.]86[.]4[.]46:8787",
@@ -14963,74 +15480,18 @@
    "link": "https://threatfox.abuse.ch/ioc/2089142/"
   },
   {
-   "ioc": "43[.]128[.]203[.]88:8787",
+   "ioc": "139[.]59[.]242[.]15:8787",
    "type": "ip:port",
    "threat": "Indicator that identifies a botnet command&control server (C&C)",
    "malware": "Unknown malware",
-   "confidence": 50,
+   "confidence": 80,
    "date": "2026-12-11T06:20:55",
    "tags": [
-    "AOF",
-    "ARTEX",
-    "offensive-agency"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2090442/"
-  },
-  {
-   "ioc": "162[.]62[.]216[.]36:8787",
-   "type": "ip:port",
-   "threat": "Indicator that identifies a botnet command&control server (C&C)",
-   "malware": "Unknown malware",
-   "confidence": 80,
-   "date": "2026-12-11T06:20:54",
-   "tags": [
     "ARTEX",
     "artex-console-teamserver",
-    "DE"
+    "SG"
    ],
-   "link": "https://threatfox.abuse.ch/ioc/2089143/"
-  },
-  {
-   "ioc": "43[.]157[.]31[.]220:8787",
-   "type": "ip:port",
-   "threat": "Indicator that identifies a botnet command&control server (C&C)",
-   "malware": "Unknown malware",
-   "confidence": 80,
-   "date": "2026-12-11T06:20:54",
-   "tags": [
-    "ARTEX",
-    "artex-console-teamserver",
-    "DE"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2089144/"
-  },
-  {
-   "ioc": "43[.]173[.]22[.]88:8787",
-   "type": "ip:port",
-   "threat": "Indicator that identifies a botnet command&control server (C&C)",
-   "malware": "Unknown malware",
-   "confidence": 80,
-   "date": "2026-12-11T06:20:54",
-   "tags": [
-    "ARTEX",
-    "artex-console-teamserver",
-    "ID"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2089145/"
-  },
-  {
-   "ioc": "43[.]129[.]244[.]73:443",
-   "type": "ip:port",
-   "threat": "Indicator that identifies a botnet command&control server (C&C)",
-   "malware": "Unknown malware",
-   "confidence": 75,
-   "date": "2026-12-11T06:20:54",
-   "tags": [
-    "AOF",
-    "ARTEX",
-    "offensive-agency"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2090440/"
+   "link": "https://threatfox.abuse.ch/ioc/2089141/"
   },
   {
    "ioc": "43[.]128[.]40[.]134:443",
@@ -15047,32 +15508,60 @@
    "link": "https://threatfox.abuse.ch/ioc/2090441/"
   },
   {
-   "ioc": "43[.]166[.]80[.]115:8787",
+   "ioc": "43[.]129[.]244[.]73:443",
    "type": "ip:port",
    "threat": "Indicator that identifies a botnet command&control server (C&C)",
    "malware": "Unknown malware",
-   "confidence": 80,
-   "date": "2026-12-11T06:20:53",
+   "confidence": 75,
+   "date": "2026-12-11T06:20:54",
    "tags": [
+    "AOF",
     "ARTEX",
-    "artex-console-teamserver",
-    "BR"
+    "offensive-agency"
    ],
-   "link": "https://threatfox.abuse.ch/ioc/2089146/"
+   "link": "https://threatfox.abuse.ch/ioc/2090440/"
   },
   {
-   "ioc": "43[.]155[.]136[.]67:8787",
+   "ioc": "43[.]173[.]22[.]88:8787",
    "type": "ip:port",
    "threat": "Indicator that identifies a botnet command&control server (C&C)",
    "malware": "Unknown malware",
    "confidence": 80,
-   "date": "2026-12-11T06:20:53",
+   "date": "2026-12-11T06:20:54",
    "tags": [
     "ARTEX",
     "artex-console-teamserver",
-    "KR"
+    "ID"
    ],
-   "link": "https://threatfox.abuse.ch/ioc/2089147/"
+   "link": "https://threatfox.abuse.ch/ioc/2089145/"
+  },
+  {
+   "ioc": "43[.]157[.]31[.]220:8787",
+   "type": "ip:port",
+   "threat": "Indicator that identifies a botnet command&control server (C&C)",
+   "malware": "Unknown malware",
+   "confidence": 80,
+   "date": "2026-12-11T06:20:54",
+   "tags": [
+    "ARTEX",
+    "artex-console-teamserver",
+    "DE"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2089144/"
+  },
+  {
+   "ioc": "162[.]62[.]216[.]36:8787",
+   "type": "ip:port",
+   "threat": "Indicator that identifies a botnet command&control server (C&C)",
+   "malware": "Unknown malware",
+   "confidence": 80,
+   "date": "2026-12-11T06:20:54",
+   "tags": [
+    "ARTEX",
+    "artex-console-teamserver",
+    "DE"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2089143/"
   },
   {
    "ioc": "43[.]130[.]147[.]179:443",
@@ -15089,46 +15578,32 @@
    "link": "https://threatfox.abuse.ch/ioc/2090439/"
   },
   {
-   "ioc": "8[.]163[.]109[.]106:50050",
-   "type": "ip:port",
-   "threat": "Indicator that identifies a botnet command&control server (C&C)",
-   "malware": "Cobalt Strike",
-   "confidence": 80,
-   "date": "2026-12-11T06:20:52",
-   "tags": [
-    "CN",
-    "CobaltStrike",
-    "cobaltstrike-default-cert-teamserver"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2089148/"
-  },
-  {
-   "ioc": "47[.]92[.]140[.]229:3333",
+   "ioc": "43[.]155[.]136[.]67:8787",
    "type": "ip:port",
    "threat": "Indicator that identifies a botnet command&control server (C&C)",
    "malware": "Unknown malware",
    "confidence": 80,
-   "date": "2026-12-11T06:20:52",
+   "date": "2026-12-11T06:20:53",
    "tags": [
-    "CN",
-    "GoPhish",
-    "gophish-admin-teamserver"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2089149/"
-  },
-  {
-   "ioc": "43[.]133[.]92[.]22:443",
-   "type": "ip:port",
-   "threat": "Indicator that identifies a botnet command&control server (C&C)",
-   "malware": "Unknown malware",
-   "confidence": 75,
-   "date": "2026-12-11T06:20:52",
-   "tags": [
-    "AOF",
     "ARTEX",
-    "offensive-agency"
+    "artex-console-teamserver",
+    "KR"
    ],
-   "link": "https://threatfox.abuse.ch/ioc/2090437/"
+   "link": "https://threatfox.abuse.ch/ioc/2089147/"
+  },
+  {
+   "ioc": "43[.]166[.]80[.]115:8787",
+   "type": "ip:port",
+   "threat": "Indicator that identifies a botnet command&control server (C&C)",
+   "malware": "Unknown malware",
+   "confidence": 80,
+   "date": "2026-12-11T06:20:53",
+   "tags": [
+    "ARTEX",
+    "artex-console-teamserver",
+    "BR"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2089146/"
   },
   {
    "ioc": "43[.]133[.]249[.]5:443",
@@ -15145,32 +15620,46 @@
    "link": "https://threatfox.abuse.ch/ioc/2090438/"
   },
   {
-   "ioc": "43[.]173[.]2[.]112:8787",
+   "ioc": "43[.]133[.]92[.]22:443",
+   "type": "ip:port",
+   "threat": "Indicator that identifies a botnet command&control server (C&C)",
+   "malware": "Unknown malware",
+   "confidence": 75,
+   "date": "2026-12-11T06:20:52",
+   "tags": [
+    "AOF",
+    "ARTEX",
+    "offensive-agency"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2090437/"
+  },
+  {
+   "ioc": "47[.]92[.]140[.]229:3333",
    "type": "ip:port",
    "threat": "Indicator that identifies a botnet command&control server (C&C)",
    "malware": "Unknown malware",
    "confidence": 80,
-   "date": "2026-12-11T06:20:51",
-   "tags": [
-    "ARTEX",
-    "artex-console-teamserver",
-    "ID"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2089150/"
-  },
-  {
-   "ioc": "115[.]191[.]18[.]57:8084",
-   "type": "ip:port",
-   "threat": "Indicator that identifies a botnet command&control server (C&C)",
-   "malware": "VShell",
-   "confidence": 80,
-   "date": "2026-12-11T06:20:51",
+   "date": "2026-12-11T06:20:52",
    "tags": [
     "CN",
-    "Vshell",
-    "vshell-decoy-listener"
+    "GoPhish",
+    "gophish-admin-teamserver"
    ],
-   "link": "https://threatfox.abuse.ch/ioc/2089151/"
+   "link": "https://threatfox.abuse.ch/ioc/2089149/"
+  },
+  {
+   "ioc": "8[.]163[.]109[.]106:50050",
+   "type": "ip:port",
+   "threat": "Indicator that identifies a botnet command&control server (C&C)",
+   "malware": "Cobalt Strike",
+   "confidence": 80,
+   "date": "2026-12-11T06:20:52",
+   "tags": [
+    "CN",
+    "CobaltStrike",
+    "cobaltstrike-default-cert-teamserver"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2089148/"
   },
   {
    "ioc": "47[.]83[.]171[.]45:8084",
@@ -15187,18 +15676,32 @@
    "link": "https://threatfox.abuse.ch/ioc/2089152/"
   },
   {
-   "ioc": "118[.]25[.]103[.]25:3333",
+   "ioc": "115[.]191[.]18[.]57:8084",
+   "type": "ip:port",
+   "threat": "Indicator that identifies a botnet command&control server (C&C)",
+   "malware": "VShell",
+   "confidence": 80,
+   "date": "2026-12-11T06:20:51",
+   "tags": [
+    "CN",
+    "Vshell",
+    "vshell-decoy-listener"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2089151/"
+  },
+  {
+   "ioc": "43[.]173[.]2[.]112:8787",
    "type": "ip:port",
    "threat": "Indicator that identifies a botnet command&control server (C&C)",
    "malware": "Unknown malware",
    "confidence": 80,
-   "date": "2026-12-11T06:20:50",
+   "date": "2026-12-11T06:20:51",
    "tags": [
-    "CN",
-    "GoPhish",
-    "gophish-admin-teamserver"
+    "ARTEX",
+    "artex-console-teamserver",
+    "ID"
    ],
-   "link": "https://threatfox.abuse.ch/ioc/2089153/"
+   "link": "https://threatfox.abuse.ch/ioc/2089150/"
   },
   {
    "ioc": "47[.]254[.]2[.]24:8787",
@@ -15215,60 +15718,18 @@
    "link": "https://threatfox.abuse.ch/ioc/2089159/"
   },
   {
-   "ioc": "43[.]132[.]230[.]208:8787",
+   "ioc": "118[.]25[.]103[.]25:3333",
    "type": "ip:port",
    "threat": "Indicator that identifies a botnet command&control server (C&C)",
    "malware": "Unknown malware",
    "confidence": 80,
-   "date": "2026-12-11T06:20:49",
+   "date": "2026-12-11T06:20:50",
    "tags": [
-    "ARTEX",
-    "artex-console-teamserver",
-    "HK"
+    "CN",
+    "GoPhish",
+    "gophish-admin-teamserver"
    ],
-   "link": "https://threatfox.abuse.ch/ioc/2089158/"
-  },
-  {
-   "ioc": "43[.]173[.]15[.]134:8787",
-   "type": "ip:port",
-   "threat": "Indicator that identifies a botnet command&control server (C&C)",
-   "malware": "Unknown malware",
-   "confidence": 80,
-   "date": "2026-12-11T06:20:49",
-   "tags": [
-    "ARTEX",
-    "artex-console-teamserver",
-    "ID"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2089160/"
-  },
-  {
-   "ioc": "43[.]135[.]29[.]7:8787",
-   "type": "ip:port",
-   "threat": "Indicator that identifies a botnet command&control server (C&C)",
-   "malware": "Unknown malware",
-   "confidence": 80,
-   "date": "2026-12-11T06:20:49",
-   "tags": [
-    "ARTEX",
-    "artex-console-teamserver",
-    "HK"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2089161/"
-  },
-  {
-   "ioc": "43[.]153[.]104[.]145:8787",
-   "type": "ip:port",
-   "threat": "Indicator that identifies a botnet command&control server (C&C)",
-   "malware": "Unknown malware",
-   "confidence": 75,
-   "date": "2026-12-11T06:20:49",
-   "tags": [
-    "AOF",
-    "ARTEX",
-    "offensive-agency"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2090435/"
+   "link": "https://threatfox.abuse.ch/ioc/2089153/"
   },
   {
    "ioc": "43[.]152[.]235[.]31:443",
@@ -15285,60 +15746,60 @@
    "link": "https://threatfox.abuse.ch/ioc/2090436/"
   },
   {
-   "ioc": "47[.]94[.]178[.]217:8787",
-   "type": "ip:port",
-   "threat": "Indicator that identifies a botnet command&control server (C&C)",
-   "malware": "Unknown malware",
-   "confidence": 80,
-   "date": "2026-12-11T06:20:48",
-   "tags": [
-    "ARTEX",
-    "artex-console-gzip-teamserver",
-    "CN"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2089162/"
-  },
-  {
-   "ioc": "101[.]132[.]66[.]50:8080",
-   "type": "ip:port",
-   "threat": "Indicator that identifies a botnet command&control server (C&C)",
-   "malware": "Sliver",
-   "confidence": 80,
-   "date": "2026-12-11T06:20:48",
-   "tags": [
-    "CN",
-    "sliver",
-    "sliver-http-listener"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2089163/"
-  },
-  {
-   "ioc": "101[.]132[.]66[.]50:80",
-   "type": "ip:port",
-   "threat": "Indicator that identifies a botnet command&control server (C&C)",
-   "malware": "Sliver",
-   "confidence": 80,
-   "date": "2026-12-11T06:20:48",
-   "tags": [
-    "CN",
-    "sliver",
-    "sliver-http-listener"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2089164/"
-  },
-  {
-   "ioc": "43[.]155[.]137[.]40:443",
+   "ioc": "43[.]153[.]104[.]145:8787",
    "type": "ip:port",
    "threat": "Indicator that identifies a botnet command&control server (C&C)",
    "malware": "Unknown malware",
    "confidence": 75,
-   "date": "2026-12-11T06:20:48",
+   "date": "2026-12-11T06:20:49",
    "tags": [
     "AOF",
     "ARTEX",
     "offensive-agency"
    ],
-   "link": "https://threatfox.abuse.ch/ioc/2090433/"
+   "link": "https://threatfox.abuse.ch/ioc/2090435/"
+  },
+  {
+   "ioc": "43[.]135[.]29[.]7:8787",
+   "type": "ip:port",
+   "threat": "Indicator that identifies a botnet command&control server (C&C)",
+   "malware": "Unknown malware",
+   "confidence": 80,
+   "date": "2026-12-11T06:20:49",
+   "tags": [
+    "ARTEX",
+    "artex-console-teamserver",
+    "HK"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2089161/"
+  },
+  {
+   "ioc": "43[.]173[.]15[.]134:8787",
+   "type": "ip:port",
+   "threat": "Indicator that identifies a botnet command&control server (C&C)",
+   "malware": "Unknown malware",
+   "confidence": 80,
+   "date": "2026-12-11T06:20:49",
+   "tags": [
+    "ARTEX",
+    "artex-console-teamserver",
+    "ID"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2089160/"
+  },
+  {
+   "ioc": "43[.]132[.]230[.]208:8787",
+   "type": "ip:port",
+   "threat": "Indicator that identifies a botnet command&control server (C&C)",
+   "malware": "Unknown malware",
+   "confidence": 80,
+   "date": "2026-12-11T06:20:49",
+   "tags": [
+    "ARTEX",
+    "artex-console-teamserver",
+    "HK"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2089158/"
   },
   {
    "ioc": "43[.]153[.]65[.]77:443",
@@ -15355,32 +15816,60 @@
    "link": "https://threatfox.abuse.ch/ioc/2090434/"
   },
   {
-   "ioc": "43[.]128[.]144[.]83:8787",
+   "ioc": "43[.]155[.]137[.]40:443",
+   "type": "ip:port",
+   "threat": "Indicator that identifies a botnet command&control server (C&C)",
+   "malware": "Unknown malware",
+   "confidence": 75,
+   "date": "2026-12-11T06:20:48",
+   "tags": [
+    "AOF",
+    "ARTEX",
+    "offensive-agency"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2090433/"
+  },
+  {
+   "ioc": "101[.]132[.]66[.]50:80",
+   "type": "ip:port",
+   "threat": "Indicator that identifies a botnet command&control server (C&C)",
+   "malware": "Sliver",
+   "confidence": 80,
+   "date": "2026-12-11T06:20:48",
+   "tags": [
+    "CN",
+    "sliver",
+    "sliver-http-listener"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2089164/"
+  },
+  {
+   "ioc": "101[.]132[.]66[.]50:8080",
+   "type": "ip:port",
+   "threat": "Indicator that identifies a botnet command&control server (C&C)",
+   "malware": "Sliver",
+   "confidence": 80,
+   "date": "2026-12-11T06:20:48",
+   "tags": [
+    "CN",
+    "sliver",
+    "sliver-http-listener"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2089163/"
+  },
+  {
+   "ioc": "47[.]94[.]178[.]217:8787",
    "type": "ip:port",
    "threat": "Indicator that identifies a botnet command&control server (C&C)",
    "malware": "Unknown malware",
    "confidence": 80,
-   "date": "2026-12-11T06:20:47",
+   "date": "2026-12-11T06:20:48",
    "tags": [
     "ARTEX",
-    "artex-console-teamserver",
-    "KR"
+    "artex-console-gzip-teamserver",
+    "CN"
    ],
-   "link": "https://threatfox.abuse.ch/ioc/2089165/"
-  },
-  {
-   "ioc": "47[.]76[.]135[.]149:443",
-   "type": "ip:port",
-   "threat": "Indicator that identifies a botnet command&control server (C&C)",
-   "malware": "VShell",
-   "confidence": 80,
-   "date": "2026-12-11T06:20:47",
-   "tags": [
-    "HK",
-    "Vshell",
-    "vshell-decoy-listener"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2089166/"
+   "link": "https://threatfox.abuse.ch/ioc/2089162/"
   },
   {
    "ioc": "123[.]57[.]190[.]245:8083",
@@ -15397,32 +15886,32 @@
    "link": "https://threatfox.abuse.ch/ioc/2089167/"
   },
   {
-   "ioc": "139[.]224[.]186[.]1:8084",
+   "ioc": "47[.]76[.]135[.]149:443",
    "type": "ip:port",
    "threat": "Indicator that identifies a botnet command&control server (C&C)",
    "malware": "VShell",
    "confidence": 80,
-   "date": "2026-12-11T06:20:46",
+   "date": "2026-12-11T06:20:47",
    "tags": [
-    "CN",
+    "HK",
     "Vshell",
     "vshell-decoy-listener"
    ],
-   "link": "https://threatfox.abuse.ch/ioc/2089168/"
+   "link": "https://threatfox.abuse.ch/ioc/2089166/"
   },
   {
-   "ioc": "43[.]152[.]237[.]132:8787",
+   "ioc": "43[.]128[.]144[.]83:8787",
    "type": "ip:port",
    "threat": "Indicator that identifies a botnet command&control server (C&C)",
    "malware": "Unknown malware",
    "confidence": 80,
-   "date": "2026-12-11T06:20:46",
+   "date": "2026-12-11T06:20:47",
    "tags": [
     "ARTEX",
     "artex-console-teamserver",
-    "TH"
+    "KR"
    ],
-   "link": "https://threatfox.abuse.ch/ioc/2089169/"
+   "link": "https://threatfox.abuse.ch/ioc/2089165/"
   },
   {
    "ioc": "43[.]155[.]35[.]169:8787",
@@ -15439,32 +15928,32 @@
    "link": "https://threatfox.abuse.ch/ioc/2090432/"
   },
   {
-   "ioc": "8[.]218[.]181[.]136:8787",
+   "ioc": "43[.]152[.]237[.]132:8787",
    "type": "ip:port",
    "threat": "Indicator that identifies a botnet command&control server (C&C)",
    "malware": "Unknown malware",
    "confidence": 80,
-   "date": "2026-12-11T06:20:45",
+   "date": "2026-12-11T06:20:46",
    "tags": [
     "ARTEX",
     "artex-console-teamserver",
-    "HK"
+    "TH"
    ],
-   "link": "https://threatfox.abuse.ch/ioc/2089170/"
+   "link": "https://threatfox.abuse.ch/ioc/2089169/"
   },
   {
-   "ioc": "43[.]153[.]5[.]64:8787",
+   "ioc": "139[.]224[.]186[.]1:8084",
    "type": "ip:port",
    "threat": "Indicator that identifies a botnet command&control server (C&C)",
-   "malware": "Unknown malware",
+   "malware": "VShell",
    "confidence": 80,
-   "date": "2026-12-11T06:20:45",
+   "date": "2026-12-11T06:20:46",
    "tags": [
-    "ARTEX",
-    "artex-console-teamserver",
-    "US"
+    "CN",
+    "Vshell",
+    "vshell-decoy-listener"
    ],
-   "link": "https://threatfox.abuse.ch/ioc/2089171/"
+   "link": "https://threatfox.abuse.ch/ioc/2089168/"
   },
   {
    "ioc": "43[.]157[.]133[.]163:443",
@@ -15481,74 +15970,32 @@
    "link": "https://threatfox.abuse.ch/ioc/2090431/"
   },
   {
-   "ioc": "150[.]109[.]97[.]222:8787",
+   "ioc": "43[.]153[.]5[.]64:8787",
    "type": "ip:port",
    "threat": "Indicator that identifies a botnet command&control server (C&C)",
    "malware": "Unknown malware",
    "confidence": 80,
-   "date": "2026-12-11T06:20:44",
+   "date": "2026-12-11T06:20:45",
+   "tags": [
+    "ARTEX",
+    "artex-console-teamserver",
+    "US"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2089171/"
+  },
+  {
+   "ioc": "8[.]218[.]181[.]136:8787",
+   "type": "ip:port",
+   "threat": "Indicator that identifies a botnet command&control server (C&C)",
+   "malware": "Unknown malware",
+   "confidence": 80,
+   "date": "2026-12-11T06:20:45",
    "tags": [
     "ARTEX",
     "artex-console-teamserver",
     "HK"
    ],
-   "link": "https://threatfox.abuse.ch/ioc/2089172/"
-  },
-  {
-   "ioc": "43[.]166[.]26[.]82:8787",
-   "type": "ip:port",
-   "threat": "Indicator that identifies a botnet command&control server (C&C)",
-   "malware": "Unknown malware",
-   "confidence": 80,
-   "date": "2026-12-11T06:20:44",
-   "tags": [
-    "ARTEX",
-    "artex-console-teamserver",
-    "KR"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2089173/"
-  },
-  {
-   "ioc": "43[.]106[.]67[.]230:8787",
-   "type": "ip:port",
-   "threat": "Indicator that identifies a botnet command&control server (C&C)",
-   "malware": "Unknown malware",
-   "confidence": 80,
-   "date": "2026-12-11T06:20:44",
-   "tags": [
-    "ARTEX",
-    "artex-console-teamserver",
-    "SG"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2089174/"
-  },
-  {
-   "ioc": "43[.]157[.]175[.]232:443",
-   "type": "ip:port",
-   "threat": "Indicator that identifies a botnet command&control server (C&C)",
-   "malware": "Unknown malware",
-   "confidence": 75,
-   "date": "2026-12-11T06:20:44",
-   "tags": [
-    "AOF",
-    "ARTEX",
-    "offensive-agency"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2090428/"
-  },
-  {
-   "ioc": "43[.]157[.]175[.]232:8787",
-   "type": "ip:port",
-   "threat": "Indicator that identifies a botnet command&control server (C&C)",
-   "malware": "Unknown malware",
-   "confidence": 75,
-   "date": "2026-12-11T06:20:44",
-   "tags": [
-    "AOF",
-    "ARTEX",
-    "offensive-agency"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2090429/"
+   "link": "https://threatfox.abuse.ch/ioc/2089170/"
   },
   {
    "ioc": "43[.]157[.]163[.]118:443",
@@ -15565,32 +16012,74 @@
    "link": "https://threatfox.abuse.ch/ioc/2090430/"
   },
   {
-   "ioc": "106[.]15[.]170[.]52:8787",
+   "ioc": "43[.]157[.]175[.]232:8787",
+   "type": "ip:port",
+   "threat": "Indicator that identifies a botnet command&control server (C&C)",
+   "malware": "Unknown malware",
+   "confidence": 75,
+   "date": "2026-12-11T06:20:44",
+   "tags": [
+    "AOF",
+    "ARTEX",
+    "offensive-agency"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2090429/"
+  },
+  {
+   "ioc": "43[.]157[.]175[.]232:443",
+   "type": "ip:port",
+   "threat": "Indicator that identifies a botnet command&control server (C&C)",
+   "malware": "Unknown malware",
+   "confidence": 75,
+   "date": "2026-12-11T06:20:44",
+   "tags": [
+    "AOF",
+    "ARTEX",
+    "offensive-agency"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2090428/"
+  },
+  {
+   "ioc": "43[.]106[.]67[.]230:8787",
    "type": "ip:port",
    "threat": "Indicator that identifies a botnet command&control server (C&C)",
    "malware": "Unknown malware",
    "confidence": 80,
-   "date": "2026-12-11T06:20:43",
+   "date": "2026-12-11T06:20:44",
    "tags": [
     "ARTEX",
     "artex-console-teamserver",
-    "CN"
+    "SG"
    ],
-   "link": "https://threatfox.abuse.ch/ioc/2089175/"
+   "link": "https://threatfox.abuse.ch/ioc/2089174/"
   },
   {
-   "ioc": "49[.]232[.]230[.]9:8084",
+   "ioc": "43[.]166[.]26[.]82:8787",
    "type": "ip:port",
    "threat": "Indicator that identifies a botnet command&control server (C&C)",
-   "malware": "VShell",
+   "malware": "Unknown malware",
    "confidence": 80,
-   "date": "2026-12-11T06:20:43",
+   "date": "2026-12-11T06:20:44",
    "tags": [
-    "CN",
-    "Vshell",
-    "vshell-decoy-listener"
+    "ARTEX",
+    "artex-console-teamserver",
+    "KR"
    ],
-   "link": "https://threatfox.abuse.ch/ioc/2089176/"
+   "link": "https://threatfox.abuse.ch/ioc/2089173/"
+  },
+  {
+   "ioc": "150[.]109[.]97[.]222:8787",
+   "type": "ip:port",
+   "threat": "Indicator that identifies a botnet command&control server (C&C)",
+   "malware": "Unknown malware",
+   "confidence": 80,
+   "date": "2026-12-11T06:20:44",
+   "tags": [
+    "ARTEX",
+    "artex-console-teamserver",
+    "HK"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2089172/"
   },
   {
    "ioc": "43[.]157[.]189[.]64:443",
@@ -15607,32 +16096,32 @@
    "link": "https://threatfox.abuse.ch/ioc/2090427/"
   },
   {
-   "ioc": "43[.]167[.]89[.]206:8787",
-   "type": "ip:port",
-   "threat": "Indicator that identifies a botnet command&control server (C&C)",
-   "malware": "Unknown malware",
-   "confidence": 80,
-   "date": "2026-12-11T06:20:42",
-   "tags": [
-    "ARTEX",
-    "artex-console-teamserver",
-    "JP"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2089177/"
-  },
-  {
-   "ioc": "120[.]48[.]79[.]168:80",
+   "ioc": "49[.]232[.]230[.]9:8084",
    "type": "ip:port",
    "threat": "Indicator that identifies a botnet command&control server (C&C)",
    "malware": "VShell",
    "confidence": 80,
-   "date": "2026-12-11T06:20:42",
+   "date": "2026-12-11T06:20:43",
    "tags": [
     "CN",
     "Vshell",
     "vshell-decoy-listener"
    ],
-   "link": "https://threatfox.abuse.ch/ioc/2089178/"
+   "link": "https://threatfox.abuse.ch/ioc/2089176/"
+  },
+  {
+   "ioc": "106[.]15[.]170[.]52:8787",
+   "type": "ip:port",
+   "threat": "Indicator that identifies a botnet command&control server (C&C)",
+   "malware": "Unknown malware",
+   "confidence": 80,
+   "date": "2026-12-11T06:20:43",
+   "tags": [
+    "ARTEX",
+    "artex-console-teamserver",
+    "CN"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2089175/"
   },
   {
    "ioc": "43[.]157[.]190[.]202:443",
@@ -15649,6 +16138,34 @@
    "link": "https://threatfox.abuse.ch/ioc/2090426/"
   },
   {
+   "ioc": "120[.]48[.]79[.]168:80",
+   "type": "ip:port",
+   "threat": "Indicator that identifies a botnet command&control server (C&C)",
+   "malware": "VShell",
+   "confidence": 80,
+   "date": "2026-12-11T06:20:42",
+   "tags": [
+    "CN",
+    "Vshell",
+    "vshell-decoy-listener"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2089178/"
+  },
+  {
+   "ioc": "43[.]167[.]89[.]206:8787",
+   "type": "ip:port",
+   "threat": "Indicator that identifies a botnet command&control server (C&C)",
+   "malware": "Unknown malware",
+   "confidence": 80,
+   "date": "2026-12-11T06:20:42",
+   "tags": [
+    "ARTEX",
+    "artex-console-teamserver",
+    "JP"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2089177/"
+  },
+  {
    "ioc": "43[.]173[.]254[.]168:8787",
    "type": "ip:port",
    "threat": "Indicator that identifies a botnet command&control server (C&C)",
@@ -15661,34 +16178,6 @@
     "TH"
    ],
    "link": "https://threatfox.abuse.ch/ioc/2089179/"
-  },
-  {
-   "ioc": "8[.]218[.]171[.]195:8787",
-   "type": "ip:port",
-   "threat": "Indicator that identifies a botnet command&control server (C&C)",
-   "malware": "Unknown malware",
-   "confidence": 80,
-   "date": "2026-12-11T06:20:40",
-   "tags": [
-    "ARTEX",
-    "artex-console-teamserver",
-    "HK"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2089180/"
-  },
-  {
-   "ioc": "118[.]31[.]21[.]161:8084",
-   "type": "ip:port",
-   "threat": "Indicator that identifies a botnet command&control server (C&C)",
-   "malware": "VShell",
-   "confidence": 80,
-   "date": "2026-12-11T06:20:40",
-   "tags": [
-    "CN",
-    "Vshell",
-    "vshell-decoy-listener"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2089181/"
   },
   {
    "ioc": "124[.]156[.]215[.]154:8787",
@@ -15705,18 +16194,32 @@
    "link": "https://threatfox.abuse.ch/ioc/2089182/"
   },
   {
-   "ioc": "112[.]74[.]45[.]245:4782",
+   "ioc": "118[.]31[.]21[.]161:8084",
    "type": "ip:port",
    "threat": "Indicator that identifies a botnet command&control server (C&C)",
-   "malware": "Quasar RAT",
+   "malware": "VShell",
    "confidence": 80,
-   "date": "2026-12-11T06:20:39",
+   "date": "2026-12-11T06:20:40",
    "tags": [
     "CN",
-    "quasar",
-    "quasar-default-cert-listener"
+    "Vshell",
+    "vshell-decoy-listener"
    ],
-   "link": "https://threatfox.abuse.ch/ioc/2089194/"
+   "link": "https://threatfox.abuse.ch/ioc/2089181/"
+  },
+  {
+   "ioc": "8[.]218[.]171[.]195:8787",
+   "type": "ip:port",
+   "threat": "Indicator that identifies a botnet command&control server (C&C)",
+   "malware": "Unknown malware",
+   "confidence": 80,
+   "date": "2026-12-11T06:20:40",
+   "tags": [
+    "ARTEX",
+    "artex-console-teamserver",
+    "HK"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2089180/"
   },
   {
    "ioc": "8[.]211[.]181[.]202:8082",
@@ -15733,6 +16236,20 @@
    "link": "https://threatfox.abuse.ch/ioc/2089195/"
   },
   {
+   "ioc": "112[.]74[.]45[.]245:4782",
+   "type": "ip:port",
+   "threat": "Indicator that identifies a botnet command&control server (C&C)",
+   "malware": "Quasar RAT",
+   "confidence": 80,
+   "date": "2026-12-11T06:20:39",
+   "tags": [
+    "CN",
+    "quasar",
+    "quasar-default-cert-listener"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2089194/"
+  },
+  {
    "ioc": "43[.]166[.]79[.]66:8787",
    "type": "ip:port",
    "threat": "Indicator that identifies a botnet command&control server (C&C)",
@@ -15745,34 +16262,6 @@
     "offensive-agency"
    ],
    "link": "https://threatfox.abuse.ch/ioc/2090425/"
-  },
-  {
-   "ioc": "43[.]157[.]110[.]114:8787",
-   "type": "ip:port",
-   "threat": "Indicator that identifies a botnet command&control server (C&C)",
-   "malware": "Unknown malware",
-   "confidence": 80,
-   "date": "2026-12-11T06:20:37",
-   "tags": [
-    "ARTEX",
-    "artex-console-teamserver",
-    "DE"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2089196/"
-  },
-  {
-   "ioc": "61[.]184[.]12[.]133:8787",
-   "type": "ip:port",
-   "threat": "Indicator that identifies a botnet command&control server (C&C)",
-   "malware": "Unknown malware",
-   "confidence": 80,
-   "date": "2026-12-11T06:20:37",
-   "tags": [
-    "ARTEX",
-    "artex-console-teamserver",
-    "CN"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2089197/"
   },
   {
    "ioc": "43[.]167[.]41[.]227:443",
@@ -15789,32 +16278,32 @@
    "link": "https://threatfox.abuse.ch/ioc/2090424/"
   },
   {
-   "ioc": "119[.]29[.]150[.]116:8085",
+   "ioc": "61[.]184[.]12[.]133:8787",
    "type": "ip:port",
    "threat": "Indicator that identifies a botnet command&control server (C&C)",
-   "malware": "VShell",
+   "malware": "Unknown malware",
    "confidence": 80,
-   "date": "2026-12-11T06:20:36",
+   "date": "2026-12-11T06:20:37",
    "tags": [
-    "CN",
-    "Vshell",
-    "vshell-decoy-listener"
+    "ARTEX",
+    "artex-console-teamserver",
+    "CN"
    ],
-   "link": "https://threatfox.abuse.ch/ioc/2089198/"
+   "link": "https://threatfox.abuse.ch/ioc/2089197/"
   },
   {
-   "ioc": "47[.]237[.]163[.]54:80",
+   "ioc": "43[.]157[.]110[.]114:8787",
    "type": "ip:port",
    "threat": "Indicator that identifies a botnet command&control server (C&C)",
-   "malware": "Sliver",
+   "malware": "Unknown malware",
    "confidence": 80,
-   "date": "2026-12-11T06:20:36",
+   "date": "2026-12-11T06:20:37",
    "tags": [
-    "SG",
-    "sliver",
-    "sliver-http-listener"
+    "ARTEX",
+    "artex-console-teamserver",
+    "DE"
    ],
-   "link": "https://threatfox.abuse.ch/ioc/2089199/"
+   "link": "https://threatfox.abuse.ch/ioc/2089196/"
   },
   {
    "ioc": "43[.]173[.]48[.]53:8080",
@@ -15831,6 +16320,34 @@
    "link": "https://threatfox.abuse.ch/ioc/2090423/"
   },
   {
+   "ioc": "47[.]237[.]163[.]54:80",
+   "type": "ip:port",
+   "threat": "Indicator that identifies a botnet command&control server (C&C)",
+   "malware": "Sliver",
+   "confidence": 80,
+   "date": "2026-12-11T06:20:36",
+   "tags": [
+    "SG",
+    "sliver",
+    "sliver-http-listener"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2089199/"
+  },
+  {
+   "ioc": "119[.]29[.]150[.]116:8085",
+   "type": "ip:port",
+   "threat": "Indicator that identifies a botnet command&control server (C&C)",
+   "malware": "VShell",
+   "confidence": 80,
+   "date": "2026-12-11T06:20:36",
+   "tags": [
+    "CN",
+    "Vshell",
+    "vshell-decoy-listener"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2089198/"
+  },
+  {
    "ioc": "43[.]173[.]20[.]231:8787",
    "type": "ip:port",
    "threat": "Indicator that identifies a botnet command&control server (C&C)",
@@ -15843,20 +16360,6 @@
     "ID"
    ],
    "link": "https://threatfox.abuse.ch/ioc/2089200/"
-  },
-  {
-   "ioc": "162[.]62[.]213[.]75:8787",
-   "type": "ip:port",
-   "threat": "Indicator that identifies a botnet command&control server (C&C)",
-   "malware": "Unknown malware",
-   "confidence": 80,
-   "date": "2026-12-11T06:20:33",
-   "tags": [
-    "ARTEX",
-    "artex-console-teamserver",
-    "DE"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2089201/"
   },
   {
    "ioc": "43[.]173[.]22[.]174:40056",
@@ -15873,6 +16376,20 @@
    "link": "https://threatfox.abuse.ch/ioc/2089202/"
   },
   {
+   "ioc": "162[.]62[.]213[.]75:8787",
+   "type": "ip:port",
+   "threat": "Indicator that identifies a botnet command&control server (C&C)",
+   "malware": "Unknown malware",
+   "confidence": 80,
+   "date": "2026-12-11T06:20:33",
+   "tags": [
+    "ARTEX",
+    "artex-console-teamserver",
+    "DE"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2089201/"
+  },
+  {
    "ioc": "43[.]128[.]217[.]217:8787",
    "type": "ip:port",
    "threat": "Indicator that identifies a botnet command&control server (C&C)",
@@ -15885,34 +16402,6 @@
     "TH"
    ],
    "link": "https://threatfox.abuse.ch/ioc/2089203/"
-  },
-  {
-   "ioc": "43[.]154[.]188[.]123:8787",
-   "type": "ip:port",
-   "threat": "Indicator that identifies a botnet command&control server (C&C)",
-   "malware": "Unknown malware",
-   "confidence": 80,
-   "date": "2026-12-11T06:20:31",
-   "tags": [
-    "ARTEX",
-    "artex-console-teamserver",
-    "HK"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2089205/"
-  },
-  {
-   "ioc": "43[.]129[.]30[.]229:8787",
-   "type": "ip:port",
-   "threat": "Indicator that identifies a botnet command&control server (C&C)",
-   "malware": "Unknown malware",
-   "confidence": 80,
-   "date": "2026-12-11T06:20:31",
-   "tags": [
-    "ARTEX",
-    "artex-console-teamserver",
-    "HK"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2089206/"
   },
   {
    "ioc": "43[.]240[.]223[.]126:3790",
@@ -15929,18 +16418,32 @@
    "link": "https://threatfox.abuse.ch/ioc/2089209/"
   },
   {
-   "ioc": "43[.]166[.]209[.]80:8787",
+   "ioc": "43[.]129[.]30[.]229:8787",
    "type": "ip:port",
    "threat": "Indicator that identifies a botnet command&control server (C&C)",
    "malware": "Unknown malware",
    "confidence": 80,
-   "date": "2026-12-11T06:20:30",
+   "date": "2026-12-11T06:20:31",
    "tags": [
     "ARTEX",
     "artex-console-teamserver",
-    "US"
+    "HK"
    ],
-   "link": "https://threatfox.abuse.ch/ioc/2089210/"
+   "link": "https://threatfox.abuse.ch/ioc/2089206/"
+  },
+  {
+   "ioc": "43[.]154[.]188[.]123:8787",
+   "type": "ip:port",
+   "threat": "Indicator that identifies a botnet command&control server (C&C)",
+   "malware": "Unknown malware",
+   "confidence": 80,
+   "date": "2026-12-11T06:20:31",
+   "tags": [
+    "ARTEX",
+    "artex-console-teamserver",
+    "HK"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2089205/"
   },
   {
    "ioc": "43[.]130[.]16[.]206:8787",
@@ -15957,32 +16460,18 @@
    "link": "https://threatfox.abuse.ch/ioc/2089211/"
   },
   {
-   "ioc": "1[.]117[.]228[.]117:8787",
+   "ioc": "43[.]166[.]209[.]80:8787",
    "type": "ip:port",
    "threat": "Indicator that identifies a botnet command&control server (C&C)",
    "malware": "Unknown malware",
    "confidence": 80,
-   "date": "2026-12-11T06:20:29",
+   "date": "2026-12-11T06:20:30",
    "tags": [
     "ARTEX",
     "artex-console-teamserver",
-    "CN"
+    "US"
    ],
-   "link": "https://threatfox.abuse.ch/ioc/2089212/"
-  },
-  {
-   "ioc": "8[.]211[.]194[.]92:80",
-   "type": "ip:port",
-   "threat": "Indicator that identifies a botnet command&control server (C&C)",
-   "malware": "Sliver",
-   "confidence": 80,
-   "date": "2026-12-11T06:20:29",
-   "tags": [
-    "GB",
-    "sliver",
-    "sliver-http-listener"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2089213/"
+   "link": "https://threatfox.abuse.ch/ioc/2089210/"
   },
   {
    "ioc": "45[.]77[.]248[.]100:443",
@@ -15999,18 +16488,32 @@
    "link": "https://threatfox.abuse.ch/ioc/2090421/"
   },
   {
-   "ioc": "114[.]55[.]151[.]60:443",
+   "ioc": "8[.]211[.]194[.]92:80",
    "type": "ip:port",
    "threat": "Indicator that identifies a botnet command&control server (C&C)",
    "malware": "Sliver",
    "confidence": 80,
-   "date": "2026-12-11T06:20:28",
+   "date": "2026-12-11T06:20:29",
    "tags": [
-    "CN",
+    "GB",
     "sliver",
-    "sliver-https-listener"
+    "sliver-http-listener"
    ],
-   "link": "https://threatfox.abuse.ch/ioc/2089214/"
+   "link": "https://threatfox.abuse.ch/ioc/2089213/"
+  },
+  {
+   "ioc": "1[.]117[.]228[.]117:8787",
+   "type": "ip:port",
+   "threat": "Indicator that identifies a botnet command&control server (C&C)",
+   "malware": "Unknown malware",
+   "confidence": 80,
+   "date": "2026-12-11T06:20:29",
+   "tags": [
+    "ARTEX",
+    "artex-console-teamserver",
+    "CN"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2089212/"
   },
   {
    "ioc": "43[.]167[.]38[.]127:8787",
@@ -16027,18 +16530,18 @@
    "link": "https://threatfox.abuse.ch/ioc/2089218/"
   },
   {
-   "ioc": "43[.]166[.]7[.]74:8085",
+   "ioc": "114[.]55[.]151[.]60:443",
    "type": "ip:port",
    "threat": "Indicator that identifies a botnet command&control server (C&C)",
-   "malware": "VShell",
+   "malware": "Sliver",
    "confidence": 80,
-   "date": "2026-12-11T06:20:27",
+   "date": "2026-12-11T06:20:28",
    "tags": [
-    "KR",
-    "Vshell",
-    "vshell-decoy-listener"
+    "CN",
+    "sliver",
+    "sliver-https-listener"
    ],
-   "link": "https://threatfox.abuse.ch/ioc/2089219/"
+   "link": "https://threatfox.abuse.ch/ioc/2089214/"
   },
   {
    "ioc": "45[.]77[.]247[.]158:443",
@@ -16053,6 +16556,20 @@
     "vshell-decoy-listener"
    ],
    "link": "https://threatfox.abuse.ch/ioc/2089222/"
+  },
+  {
+   "ioc": "43[.]166[.]7[.]74:8085",
+   "type": "ip:port",
+   "threat": "Indicator that identifies a botnet command&control server (C&C)",
+   "malware": "VShell",
+   "confidence": 80,
+   "date": "2026-12-11T06:20:27",
+   "tags": [
+    "KR",
+    "Vshell",
+    "vshell-decoy-listener"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2089219/"
   },
   {
    "ioc": "43[.]153[.]183[.]20:8787",
@@ -16139,19 +16656,6 @@
    "link": "https://threatfox.abuse.ch/ioc/2090416/"
   },
   {
-   "ioc": "hxxp://123[.]14[.]236[.]48:39111/bin[.]sh",
-   "type": "url",
-   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
-   "malware": "Mozi",
-   "confidence": 75,
-   "date": "2026-12-11T06:19:29",
-   "tags": [
-    "elf",
-    "IoT"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2090414/"
-  },
-  {
    "ioc": "hxxp://36[.]255[.]33[.]212:59861/Mozi[.]m",
    "type": "url",
    "threat": "Indicator that identifies a malware distribution server (payload delivery)",
@@ -16166,18 +16670,17 @@
    "link": "https://threatfox.abuse.ch/ioc/2090415/"
   },
   {
-   "ioc": "hxxp://83[.]219[.]1[.]198:35032/Mozi[.]m",
+   "ioc": "hxxp://123[.]14[.]236[.]48:39111/bin[.]sh",
    "type": "url",
    "threat": "Indicator that identifies a malware distribution server (payload delivery)",
    "malware": "Mozi",
    "confidence": 75,
-   "date": "2026-12-11T06:19:28",
+   "date": "2026-12-11T06:19:29",
    "tags": [
     "elf",
-    "IoT",
-    "Mozi"
+    "IoT"
    ],
-   "link": "https://threatfox.abuse.ch/ioc/2090412/"
+   "link": "https://threatfox.abuse.ch/ioc/2090414/"
   },
   {
    "ioc": "hxxp://223[.]123[.]34[.]183:41595/Mozi[.]m",
@@ -16194,17 +16697,18 @@
    "link": "https://threatfox.abuse.ch/ioc/2090413/"
   },
   {
-   "ioc": "hxxp://182[.]113[.]26[.]204:44364/i",
+   "ioc": "hxxp://83[.]219[.]1[.]198:35032/Mozi[.]m",
    "type": "url",
    "threat": "Indicator that identifies a malware distribution server (payload delivery)",
    "malware": "Mozi",
    "confidence": 75,
-   "date": "2026-12-11T06:19:27",
+   "date": "2026-12-11T06:19:28",
    "tags": [
     "elf",
-    "IoT"
+    "IoT",
+    "Mozi"
    ],
-   "link": "https://threatfox.abuse.ch/ioc/2090410/"
+   "link": "https://threatfox.abuse.ch/ioc/2090412/"
   },
   {
    "ioc": "hxxp://123[.]14[.]236[.]48:39111/i",
@@ -16218,6 +16722,19 @@
     "IoT"
    ],
    "link": "https://threatfox.abuse.ch/ioc/2090411/"
+  },
+  {
+   "ioc": "hxxp://182[.]113[.]26[.]204:44364/i",
+   "type": "url",
+   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
+   "malware": "Mozi",
+   "confidence": 75,
+   "date": "2026-12-11T06:19:27",
+   "tags": [
+    "elf",
+    "IoT"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2090410/"
   },
   {
    "ioc": "43[.]139[.]129[.]19:8787",
@@ -16262,16 +16779,21 @@
    "link": "https://threatfox.abuse.ch/ioc/2089227/"
   },
   {
-   "ioc": "147[.]50[.]253[.]135:7007",
-   "type": "ip:port",
-   "threat": "Indicator that identifies a botnet command&control server (C&C)",
-   "malware": "XWorm",
-   "confidence": 100,
+   "ioc": "hxxp://38[.]76[.]197[.]25:11903/decoy[.]xlsx",
+   "type": "url",
+   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
+   "malware": "Unknown Loader",
+   "confidence": 90,
    "date": "2026-12-11T06:18:45",
    "tags": [
-    "XWorm"
+    "Blackfish",
+    "Darkfibr3",
+    "Dropper",
+    "LNK",
+    "powershell",
+    "shrike"
    ],
-   "link": "https://threatfox.abuse.ch/ioc/2088917/"
+   "link": "https://threatfox.abuse.ch/ioc/2088919/"
   },
   {
    "ioc": "45[.]146[.]90[.]223:8086",
@@ -16291,38 +16813,16 @@
    "link": "https://threatfox.abuse.ch/ioc/2088918/"
   },
   {
-   "ioc": "hxxp://38[.]76[.]197[.]25:11903/decoy[.]xlsx",
-   "type": "url",
-   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
-   "malware": "Unknown Loader",
-   "confidence": 90,
+   "ioc": "147[.]50[.]253[.]135:7007",
+   "type": "ip:port",
+   "threat": "Indicator that identifies a botnet command&control server (C&C)",
+   "malware": "XWorm",
+   "confidence": 100,
    "date": "2026-12-11T06:18:45",
    "tags": [
-    "Blackfish",
-    "Darkfibr3",
-    "Dropper",
-    "LNK",
-    "powershell",
-    "shrike"
+    "XWorm"
    ],
-   "link": "https://threatfox.abuse.ch/ioc/2088919/"
-  },
-  {
-   "ioc": "hxxp://38[.]76[.]197[.]25:11903/update_check[.]ps1",
-   "type": "url",
-   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
-   "malware": "Unknown Loader",
-   "confidence": 90,
-   "date": "2026-12-11T06:18:44",
-   "tags": [
-    "Blackfish",
-    "Darkfibr3",
-    "Dropper",
-    "LNK",
-    "powershell",
-    "shrike"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2088920/"
+   "link": "https://threatfox.abuse.ch/ioc/2088917/"
   },
   {
    "ioc": "hxxp://45[.]86[.]68[.]64/debug?m=",
@@ -16342,21 +16842,21 @@
    "link": "https://threatfox.abuse.ch/ioc/2088921/"
   },
   {
-   "ioc": "hxxp://2[.]57[.]122[.]129:9099/p[.]ps1",
+   "ioc": "hxxp://38[.]76[.]197[.]25:11903/update_check[.]ps1",
    "type": "url",
    "threat": "Indicator that identifies a malware distribution server (payload delivery)",
    "malware": "Unknown Loader",
-   "confidence": 85,
-   "date": "2026-12-11T06:18:43",
+   "confidence": 90,
+   "date": "2026-12-11T06:18:44",
    "tags": [
     "Blackfish",
-    "cryptominer",
     "Darkfibr3",
-    "HTA",
-    "shrike",
-    "xmrig"
+    "Dropper",
+    "LNK",
+    "powershell",
+    "shrike"
    ],
-   "link": "https://threatfox.abuse.ch/ioc/2088922/"
+   "link": "https://threatfox.abuse.ch/ioc/2088920/"
   },
   {
    "ioc": "hxxp://2[.]57[.]122[.]129:9099/p/spawned",
@@ -16376,12 +16876,12 @@
    "link": "https://threatfox.abuse.ch/ioc/2088923/"
   },
   {
-   "ioc": "hxxp://2[.]57[.]122[.]129:2087/mark",
+   "ioc": "hxxp://2[.]57[.]122[.]129:9099/p[.]ps1",
    "type": "url",
    "threat": "Indicator that identifies a malware distribution server (payload delivery)",
    "malware": "Unknown Loader",
    "confidence": 85,
-   "date": "2026-12-11T06:18:42",
+   "date": "2026-12-11T06:18:43",
    "tags": [
     "Blackfish",
     "cryptominer",
@@ -16390,24 +16890,7 @@
     "shrike",
     "xmrig"
    ],
-   "link": "https://threatfox.abuse.ch/ioc/2088924/"
-  },
-  {
-   "ioc": "hxxp://2[.]57[.]122[.]129:2096/mark",
-   "type": "url",
-   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
-   "malware": "Unknown Loader",
-   "confidence": 85,
-   "date": "2026-12-11T06:18:42",
-   "tags": [
-    "Blackfish",
-    "cryptominer",
-    "Darkfibr3",
-    "HTA",
-    "shrike",
-    "xmrig"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2088925/"
+   "link": "https://threatfox.abuse.ch/ioc/2088922/"
   },
   {
    "ioc": "hxxp://2[.]57[.]122[.]129:8881/mark",
@@ -16427,12 +16910,12 @@
    "link": "https://threatfox.abuse.ch/ioc/2088926/"
   },
   {
-   "ioc": "hxxp://2[.]57[.]122[.]129:5050/mark",
+   "ioc": "hxxp://2[.]57[.]122[.]129:2096/mark",
    "type": "url",
    "threat": "Indicator that identifies a malware distribution server (payload delivery)",
    "malware": "Unknown Loader",
    "confidence": 85,
-   "date": "2026-12-11T06:18:41",
+   "date": "2026-12-11T06:18:42",
    "tags": [
     "Blackfish",
     "cryptominer",
@@ -16441,7 +16924,24 @@
     "shrike",
     "xmrig"
    ],
-   "link": "https://threatfox.abuse.ch/ioc/2088927/"
+   "link": "https://threatfox.abuse.ch/ioc/2088925/"
+  },
+  {
+   "ioc": "hxxp://2[.]57[.]122[.]129:2087/mark",
+   "type": "url",
+   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
+   "malware": "Unknown Loader",
+   "confidence": 85,
+   "date": "2026-12-11T06:18:42",
+   "tags": [
+    "Blackfish",
+    "cryptominer",
+    "Darkfibr3",
+    "HTA",
+    "shrike",
+    "xmrig"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2088924/"
   },
   {
    "ioc": "hxxp://2[.]57[.]122[.]129:7070/mark",
@@ -16461,6 +16961,23 @@
    "link": "https://threatfox.abuse.ch/ioc/2088928/"
   },
   {
+   "ioc": "hxxp://2[.]57[.]122[.]129:5050/mark",
+   "type": "url",
+   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
+   "malware": "Unknown Loader",
+   "confidence": 85,
+   "date": "2026-12-11T06:18:41",
+   "tags": [
+    "Blackfish",
+    "cryptominer",
+    "Darkfibr3",
+    "HTA",
+    "shrike",
+    "xmrig"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2088927/"
+  },
+  {
    "ioc": "2[.]57[.]122[.]129:2082",
    "type": "ip:port",
    "threat": "Indicator that identifies a botnet command&control server (C&C)",
@@ -16476,23 +16993,6 @@
     "xmrig"
    ],
    "link": "https://threatfox.abuse.ch/ioc/2088931/"
-  },
-  {
-   "ioc": "2[.]57[.]122[.]129:8080",
-   "type": "ip:port",
-   "threat": "Indicator that identifies a botnet command&control server (C&C)",
-   "malware": "Unknown Loader",
-   "confidence": 85,
-   "date": "2026-12-11T06:18:39",
-   "tags": [
-    "Blackfish",
-    "cryptominer",
-    "Darkfibr3",
-    "shrike",
-    "stratum",
-    "xmrig"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2088929/"
   },
   {
    "ioc": "2[.]57[.]122[.]129:2052",
@@ -16512,6 +17012,23 @@
    "link": "https://threatfox.abuse.ch/ioc/2088930/"
   },
   {
+   "ioc": "2[.]57[.]122[.]129:8080",
+   "type": "ip:port",
+   "threat": "Indicator that identifies a botnet command&control server (C&C)",
+   "malware": "Unknown Loader",
+   "confidence": 85,
+   "date": "2026-12-11T06:18:39",
+   "tags": [
+    "Blackfish",
+    "cryptominer",
+    "Darkfibr3",
+    "shrike",
+    "stratum",
+    "xmrig"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2088929/"
+  },
+  {
    "ioc": "2[.]57[.]122[.]129:2086",
    "type": "ip:port",
    "threat": "Indicator that identifies a botnet command&control server (C&C)",
@@ -16529,21 +17046,16 @@
    "link": "https://threatfox.abuse.ch/ioc/2088932/"
   },
   {
-   "ioc": "2[.]57[.]122[.]129:2095",
+   "ioc": "82[.]24[.]200[.]88:7004",
    "type": "ip:port",
    "threat": "Indicator that identifies a botnet command&control server (C&C)",
-   "malware": "Unknown Loader",
-   "confidence": 85,
+   "malware": "XWorm",
+   "confidence": 100,
    "date": "2026-12-11T06:18:36",
    "tags": [
-    "Blackfish",
-    "cryptominer",
-    "Darkfibr3",
-    "shrike",
-    "stratum",
-    "xmrig"
+    "XWorm"
    ],
-   "link": "https://threatfox.abuse.ch/ioc/2088933/"
+   "link": "https://threatfox.abuse.ch/ioc/2088939/"
   },
   {
    "ioc": "2[.]57[.]122[.]129:8880",
@@ -16561,509 +17073,34 @@
     "xmrig"
    ],
    "link": "https://threatfox.abuse.ch/ioc/2088934/"
-  },
-  {
-   "ioc": "82[.]24[.]200[.]88:7004",
-   "type": "ip:port",
-   "threat": "Indicator that identifies a botnet command&control server (C&C)",
-   "malware": "XWorm",
-   "confidence": 100,
-   "date": "2026-12-11T06:18:36",
-   "tags": [
-    "XWorm"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2088939/"
-  },
-  {
-   "ioc": "1d58810392796f5bf33fb84a5dcedaceb442ef6f0cf53cc67209b1068ea49b25",
-   "type": "sha256_hash",
-   "threat": "Indicator that identifies a malware sample (payload)",
-   "malware": "APT3 Keylogger",
-   "confidence": 100,
-   "date": "2026-12-11T06:18:35",
-   "tags": [
-    "Clipper",
-    "Keylogger"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2088938/"
-  },
-  {
-   "ioc": "proxy2[.]plexmex1bcd[.]tech",
-   "type": "domain",
-   "threat": "Indicator that identifies a botnet command&control server (C&C)",
-   "malware": "Unknown malware",
-   "confidence": 100,
-   "date": "2026-12-11T06:18:34",
-   "tags": [
-    "blockchain-C2",
-    "etherhiding",
-    "python-bot",
-    "shrike"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2088942/"
-  },
-  {
-   "ioc": "b9e643a8e78d2ce745fbe73eb505c8a0cc49842803077809b2267817979d10b0",
-   "type": "sha256_hash",
-   "threat": "Indicator that identifies a malware sample (payload)",
-   "malware": "Unknown malware",
-   "confidence": 75,
-   "date": "2026-12-11T06:18:34",
-   "tags": [
-    "cowrie",
-    "honeypot",
-    "ssh"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2088943/"
-  },
-  {
-   "ioc": "180[.]157[.]47[.]122:51207",
-   "type": "ip:port",
-   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
-   "malware": "Mirai",
-   "confidence": 50,
-   "date": "2026-12-11T06:18:33",
-   "tags": [
-    "Dropper",
-    "Mirai"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2088964/"
-  },
-  {
-   "ioc": "110[.]42[.]59[.]136:8787",
-   "type": "ip:port",
-   "threat": "Indicator that identifies a botnet command&control server (C&C)",
-   "malware": "Unknown malware",
-   "confidence": 100,
-   "date": "2026-12-11T06:18:33",
-   "tags": [
-    "AOF",
-    "ARTEX"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2089132/"
-  },
-  {
-   "ioc": "94[.]249[.]178[.]235:8788",
-   "type": "ip:port",
-   "threat": "Indicator that identifies a botnet command&control server (C&C)",
-   "malware": "Unknown malware",
-   "confidence": 100,
-   "date": "2026-12-11T06:18:32",
-   "tags": [
-    "AOF",
-    "ARTEX"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2089133/"
-  },
-  {
-   "ioc": "94[.]249[.]178[.]237:8788",
-   "type": "ip:port",
-   "threat": "Indicator that identifies a botnet command&control server (C&C)",
-   "malware": "Unknown malware",
-   "confidence": 100,
-   "date": "2026-12-11T06:18:32",
-   "tags": [
-    "AOF",
-    "ARTEX"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2089134/"
-  },
-  {
-   "ioc": "94[.]249[.]189[.]134:8788",
-   "type": "ip:port",
-   "threat": "Indicator that identifies a botnet command&control server (C&C)",
-   "malware": "Unknown malware",
-   "confidence": 100,
-   "date": "2026-12-11T06:18:31",
-   "tags": [
-    "AOF",
-    "ARTEX"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2089135/"
-  },
-  {
-   "ioc": "94[.]249[.]189[.]161:8788",
-   "type": "ip:port",
-   "threat": "Indicator that identifies a botnet command&control server (C&C)",
-   "malware": "Unknown malware",
-   "confidence": 100,
-   "date": "2026-12-11T06:18:31",
-   "tags": [
-    "AOF",
-    "ARTEX"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2089136/"
-  },
-  {
-   "ioc": "94[.]249[.]189[.]83:8788",
-   "type": "ip:port",
-   "threat": "Indicator that identifies a botnet command&control server (C&C)",
-   "malware": "Unknown malware",
-   "confidence": 100,
-   "date": "2026-12-11T06:18:31",
-   "tags": [
-    "AOF",
-    "ARTEX"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2089137/"
-  },
-  {
-   "ioc": "124[.]156[.]117[.]242:8787",
-   "type": "ip:port",
-   "threat": "Indicator that identifies a botnet command&control server (C&C)",
-   "malware": "Unknown malware",
-   "confidence": 100,
-   "date": "2026-12-11T06:18:30",
-   "tags": [
-    "AntiFox",
-    "AOF"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2089138/"
-  },
-  {
-   "ioc": "124[.]156[.]245[.]152:443",
-   "type": "ip:port",
-   "threat": "Indicator that identifies a botnet command&control server (C&C)",
-   "malware": "Unknown malware",
-   "confidence": 100,
-   "date": "2026-12-11T06:18:30",
-   "tags": [
-    "AntiFox",
-    "AOF"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2089139/"
-  },
-  {
-   "ioc": "185[.]48[.]181[.]146:3333",
-   "type": "ip:port",
-   "threat": "Indicator that identifies a botnet command&control server (C&C)",
-   "malware": "Unknown malware",
-   "confidence": 100,
-   "date": "2026-12-11T06:18:29",
-   "tags": [
-    "GoPhish"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2089140/"
-  },
-  {
-   "ioc": "hxxp://202[.]141[.]230[.]214:33960/Mozi[.]m",
-   "type": "url",
-   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
-   "malware": "Mozi",
-   "confidence": 75,
-   "date": "2026-12-11T06:18:26",
-   "tags": [
-    "botnet",
-    "http-alt",
-    "IoT",
-    "linux",
-    "Mozi"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2089204/"
-  },
-  {
-   "ioc": "hxxp://61[.]52[.]182[.]69:49366/i",
-   "type": "url",
-   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
-   "malware": "Mirai",
-   "confidence": 90,
-   "date": "2026-12-11T06:18:24",
-   "tags": [],
-   "link": "https://threatfox.abuse.ch/ioc/2089229/"
-  },
-  {
-   "ioc": "hxxp://115[.]62[.]179[.]245:39716/i",
-   "type": "url",
-   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
-   "malware": "Mirai",
-   "confidence": 90,
-   "date": "2026-12-11T06:18:24",
-   "tags": [],
-   "link": "https://threatfox.abuse.ch/ioc/2089230/"
-  },
-  {
-   "ioc": "hxxp://95[.]137[.]252[.]101:43167/i",
-   "type": "url",
-   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
-   "malware": "Mirai",
-   "confidence": 90,
-   "date": "2026-12-11T06:18:24",
-   "tags": [],
-   "link": "https://threatfox.abuse.ch/ioc/2089231/"
-  },
-  {
-   "ioc": "hxxp://95[.]137[.]235[.]151:51807/i",
-   "type": "url",
-   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
-   "malware": "Mirai",
-   "confidence": 90,
-   "date": "2026-12-11T06:18:23",
-   "tags": [],
-   "link": "https://threatfox.abuse.ch/ioc/2089232/"
-  },
-  {
-   "ioc": "hxxp://174[.]105[.]154[.]212:55690/i",
-   "type": "url",
-   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
-   "malware": "Mirai",
-   "confidence": 90,
-   "date": "2026-12-11T06:18:23",
-   "tags": [],
-   "link": "https://threatfox.abuse.ch/ioc/2089233/"
-  },
-  {
-   "ioc": "hxxp://185[.]236[.]25[.]206/twget[.]sh",
-   "type": "url",
-   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
-   "malware": "Unknown malware",
-   "confidence": 90,
-   "date": "2026-12-11T06:18:23",
-   "tags": [],
-   "link": "https://threatfox.abuse.ch/ioc/2089244/"
-  },
-  {
-   "ioc": "hxxp://80[.]94[.]92[.]69/loader[.]sh",
-   "type": "url",
-   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
-   "malware": "Mirai",
-   "confidence": 90,
-   "date": "2026-12-11T06:18:21",
-   "tags": [],
-   "link": "https://threatfox.abuse.ch/ioc/2089245/"
-  },
-  {
-   "ioc": "subwayman82[.]duckdns[.]org",
-   "type": "domain",
-   "threat": "Indicator that identifies a botnet command&control server (C&C)",
-   "malware": "Remcos",
-   "confidence": 75,
-   "date": "2026-12-11T06:18:21",
-   "tags": [
-    "Donut",
-    "RAT",
-    "RemcosRAT",
-    "Ukraine"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2089250/"
-  },
-  {
-   "ioc": "36[.]255[.]97[.]206:8020",
-   "type": "ip:port",
-   "threat": "Indicator that identifies a botnet command&control server (C&C)",
-   "malware": "Remcos",
-   "confidence": 50,
-   "date": "2026-12-11T06:18:20",
-   "tags": [
-    "Donut",
-    "RemcosRAT"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2089261/"
-  },
-  {
-   "ioc": "122[.]10[.]18[.]194:8888",
-   "type": "ip:port",
-   "threat": "Indicator that identifies a botnet command&control server (C&C)",
-   "malware": "Unknown malware",
-   "confidence": 50,
-   "date": "2026-12-11T06:18:20",
-   "tags": [
-    "134548",
-    "c2",
-    "DarkSword",
-    "fofa"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2089294/"
-  },
-  {
-   "ioc": "122[.]10[.]18[.]205:8888",
-   "type": "ip:port",
-   "threat": "Indicator that identifies a botnet command&control server (C&C)",
-   "malware": "Unknown malware",
-   "confidence": 50,
-   "date": "2026-12-11T06:18:19",
-   "tags": [
-    "134548",
-    "c2",
-    "DarkSword",
-    "fofa"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2089295/"
-  },
-  {
-   "ioc": "134[.]122[.]169[.]87:8888",
-   "type": "ip:port",
-   "threat": "Indicator that identifies a botnet command&control server (C&C)",
-   "malware": "Unknown malware",
-   "confidence": 50,
-   "date": "2026-12-11T06:18:19",
-   "tags": [
-    "152194",
-    "c2",
-    "DarkSword",
-    "fofa"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2089296/"
-  },
-  {
-   "ioc": "177[.]2[.]190[.]78:8888",
-   "type": "ip:port",
-   "threat": "Indicator that identifies a botnet command&control server (C&C)",
-   "malware": "Unknown malware",
-   "confidence": 50,
-   "date": "2026-12-11T06:18:18",
-   "tags": [
-    "137535",
-    "c2",
-    "DarkSword",
-    "fofa"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2089298/"
-  },
-  {
-   "ioc": "182[.]103[.]206[.]219:4782",
-   "type": "ip:port",
-   "threat": "Indicator that identifies a botnet command&control server (C&C)",
-   "malware": "Quasar RAT",
-   "confidence": 50,
-   "date": "2026-12-11T06:18:18",
-   "tags": [
-    "4134",
-    "c2",
-    "fofa",
-    "QuasarRAT"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2089300/"
-  },
-  {
-   "ioc": "43[.]172[.]67[.]223:8787",
-   "type": "ip:port",
-   "threat": "Indicator that identifies a botnet command&control server (C&C)",
-   "malware": "Unknown malware",
-   "confidence": 80,
-   "date": "2026-12-11T06:18:17",
-   "tags": [
-    "ARTEX",
-    "artex-console-teamserver",
-    "US"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2089215/"
-  },
-  {
-   "ioc": "202[.]162[.]109[.]36:8888",
-   "type": "ip:port",
-   "threat": "Indicator that identifies a botnet command&control server (C&C)",
-   "malware": "Unknown malware",
-   "confidence": 50,
-   "date": "2026-12-11T06:18:15",
-   "tags": [
-    "152194",
-    "c2",
-    "DarkSword",
-    "fofa"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2089302/"
-  },
-  {
-   "ioc": "202[.]61[.]151[.]91:8888",
-   "type": "ip:port",
-   "threat": "Indicator that identifies a botnet command&control server (C&C)",
-   "malware": "Unknown malware",
-   "confidence": 50,
-   "date": "2026-12-11T06:18:15",
-   "tags": [
-    "152194",
-    "c2",
-    "DarkSword",
-    "fofa"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2089303/"
-  },
-  {
-   "ioc": "hxxp://112[.]248[.]103[.]196:54555/i",
-   "type": "url",
-   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
-   "malware": "Mirai",
-   "confidence": 90,
-   "date": "2026-12-11T06:18:14",
-   "tags": [],
-   "link": "https://threatfox.abuse.ch/ioc/2089328/"
-  },
-  {
-   "ioc": "hxxp://130[.]94[.]95[.]62:8080/sp8[.]ps1",
-   "type": "url",
-   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
-   "malware": "Sliver",
-   "confidence": 100,
-   "date": "2026-12-11T06:18:14",
-   "tags": [
-    "gvisor-masquerade",
-    "shrike",
-    "sliver",
-    "staging"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2089609/"
-  },
-  {
-   "ioc": "hxxp://46[.]19[.]140[.]50:9998/beacon[.]enc",
-   "type": "url",
-   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
-   "malware": "Cobalt Strike",
-   "confidence": 100,
-   "date": "2026-12-11T06:18:13",
-   "tags": [
-    "CobaltStrike",
-    "Loader",
-    "shrike"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2089607/"
-  },
-  {
-   "ioc": "td-pool-01[.]f1push-eino[.]workers[.]dev",
-   "type": "domain",
-   "threat": "Indicator that identifies a botnet command&control server (C&C)",
-   "malware": "Unknown malware",
-   "confidence": 100,
-   "date": "2026-12-11T06:18:12",
-   "tags": [
-    "cloudflare-workers",
-    "rust-rat",
-    "shrike",
-    "td-rat"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2089608/"
-  },
-  {
-   "ioc": "hxxp://130[.]94[.]95[.]62:8080/svc[.]exe",
-   "type": "url",
-   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
-   "malware": "Sliver",
-   "confidence": 100,
-   "date": "2026-12-11T06:18:11",
-   "tags": [
-    "gvisor-masquerade",
-    "shrike",
-    "sliver",
-    "staging"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2089610/"
-  },
-  {
-   "ioc": "hxxp://130[.]94[.]95[.]62:8080/svc2[.]exe",
-   "type": "url",
-   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
-   "malware": "Sliver",
-   "confidence": 100,
-   "date": "2026-12-11T06:18:11",
-   "tags": [
-    "gvisor-masquerade",
-    "shrike",
-    "sliver",
-    "staging"
-   ],
-   "link": "https://threatfox.abuse.ch/ioc/2089611/"
   }
  ],
  "urlhaus": [
+  {
+   "ioc": "hxxp://115[.]48[.]142[.]23:32987/bin[.]sh",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "32-bit",
+    "elf",
+    "mips",
+    "Mozi"
+   ],
+   "date": "2026-12-11T08:05:20",
+   "link": "https://urlhaus.abuse.ch/url/4184789/"
+  },
+  {
+   "ioc": "hxxp://123[.]10[.]239[.]190:47318/bin[.]sh",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "Mozi"
+   ],
+   "date": "2026-12-11T08:02:06",
+   "link": "https://urlhaus.abuse.ch/url/4184788/"
+  },
   {
    "ioc": "hxxp://125[.]43[.]229[.]230:38338/bin[.]sh",
    "host_it": false,
@@ -18802,24 +18839,6 @@
    "tags": [],
    "date": "2026-12-11T06:39:21",
    "link": "https://urlhaus.abuse.ch/url/4184640/"
-  },
-  {
-   "ioc": "hxxp://156[.]234[.]168[.]243:8000/agent_linux_i21339_fast[.]elf",
-   "host_it": false,
-   "status": "offline",
-   "threat": "malware_download",
-   "tags": [],
-   "date": "2026-12-11T06:39:20",
-   "link": "https://urlhaus.abuse.ch/url/4184639/"
-  },
-  {
-   "ioc": "hxxp://38[.]60[.]91[.]248:8099/dl443[.]ps1",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [],
-   "date": "2026-12-11T06:39:20",
-   "link": "https://urlhaus.abuse.ch/url/4184638/"
   }
  ],
  "malware_top": [
@@ -18828,48 +18847,48 @@
    "count": 171
   },
   {
-   "name": "Mirai",
+   "name": "Vidar",
    "count": 51
   },
   {
-   "name": "Vidar",
-   "count": 49
+   "name": "Mirai",
+   "count": 50
+  },
+  {
+   "name": "Cobalt Strike",
+   "count": 47
   },
   {
    "name": "Unknown Loader",
    "count": 44
   },
   {
-   "name": "Cobalt Strike",
-   "count": 43
-  },
-  {
    "name": "VShell",
-   "count": 31
+   "count": 32
   },
   {
    "name": "Sliver",
    "count": 30
   },
   {
+   "name": "ClearFake",
+   "count": 27
+  },
+  {
    "name": "Remcos",
    "count": 25
   },
   {
-   "name": "ClearFake",
-   "count": 25
+   "name": "Mozi",
+   "count": 21
   },
   {
-   "name": "Mozi",
-   "count": 20
+   "name": "AsyncRAT",
+   "count": 19
   },
   {
    "name": "SmartLoader",
    "count": 19
-  },
-  {
-   "name": "AsyncRAT",
-   "count": 18
   },
   {
    "name": "NjRAT",
@@ -19108,6 +19127,7 @@
   "NoName057(16)"
  ],
  "errors": [
+  "Cyble: cyble.com: risposta 200 senza notizie (text/html; inizia con: '<!DOCTYPE html> <html lang=\"en\"> <head> <meta charset=\"utf8\"> <meta name=\"vi')",
   "Telegram NoName057(16): nessun canale pubblico raggiungibile tra: noname05716engversion, noname05716engver, noname05716eng, nnm057_16, noname05716 (aggiorna gli username in config.json)"
  ]
 }
