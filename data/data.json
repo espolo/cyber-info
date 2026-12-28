@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T22:01:17Z",
+ "updated": "2026-12-28T22:31:00Z",
  "news": [
   {
    "id": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
@@ -13890,9 +13890,9 @@
    "last": "2026-12-25T10:01:01Z"
   },
   {
-   "name": "APT28",
-   "type": "apt",
-   "country": "RU",
+   "name": "akira",
+   "type": "ransomware",
+   "country": "",
    "watch": true,
    "mentions": 0,
    "claims": 0,
@@ -13910,6 +13910,16 @@
    "last": ""
   },
   {
+   "name": "APT28",
+   "type": "apt",
+   "country": "RU",
+   "watch": true,
+   "mentions": 0,
+   "claims": 0,
+   "claims_it": 0,
+   "last": ""
+  },
+  {
    "name": "Killnet",
    "type": "hacktivist",
    "country": "RU",
@@ -13920,8 +13930,8 @@
    "last": ""
   },
   {
-   "name": "NoName057(16)",
-   "type": "hacktivist",
+   "name": "Sandworm",
+   "type": "apt",
    "country": "RU",
    "watch": true,
    "mentions": 0,
@@ -13930,18 +13940,8 @@
    "last": ""
   },
   {
-   "name": "akira",
-   "type": "ransomware",
-   "country": "",
-   "watch": true,
-   "mentions": 0,
-   "claims": 0,
-   "claims_it": 0,
-   "last": ""
-  },
-  {
-   "name": "Sandworm",
-   "type": "apt",
+   "name": "NoName057(16)",
+   "type": "hacktivist",
    "country": "RU",
    "watch": true,
    "mentions": 0,
@@ -14512,6 +14512,173 @@
  },
  "known_actors": 1572,
  "iocs": [
+  {
+   "ioc": "www[.]xitel[.]at",
+   "type": "domain",
+   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
+   "malware": "ClearFake",
+   "confidence": 90,
+   "date": "2026-12-28T22:24:32",
+   "tags": [
+    "compromised",
+    "etherhide"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2129340/"
+  },
+  {
+   "ioc": "33c50378fcd8aec97db8eb971d7a37c6595829304e659c827a8649d00f765a6a",
+   "type": "sha256_hash",
+   "threat": "Indicator that identifies a malware sample (payload)",
+   "malware": "Unknown Stealer",
+   "confidence": 100,
+   "date": "2026-12-28T22:23:18",
+   "tags": [
+    "DonutSMP",
+    "etherhiding",
+    "infostealer",
+    "jar",
+    "minecraft",
+    "SilentNet"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2129339/"
+  },
+  {
+   "ioc": "hxxp://185[.]226[.]93[.]147:1001/arm7",
+   "type": "url",
+   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
+   "malware": "Mirai",
+   "confidence": 75,
+   "date": "2026-12-28T22:21:18",
+   "tags": [
+    "http"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2129338/"
+  },
+  {
+   "ioc": "hxxp://185[.]226[.]93[.]147:1001/armv7l",
+   "type": "url",
+   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
+   "malware": "Mirai",
+   "confidence": 75,
+   "date": "2026-12-28T22:20:35",
+   "tags": [
+    "http"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2129337/"
+  },
+  {
+   "ioc": "hxxp://182[.]116[.]93[.]187:52807/Mozi[.]6",
+   "type": "url",
+   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
+   "malware": "Mozi",
+   "confidence": 75,
+   "date": "2026-12-28T22:20:08",
+   "tags": [
+    "telnet"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2129336/"
+  },
+  {
+   "ioc": "hxxp://182[.]116[.]93[.]187:52807/Mozi[.]m",
+   "type": "url",
+   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
+   "malware": "Mozi",
+   "confidence": 75,
+   "date": "2026-12-28T22:19:54",
+   "tags": [
+    "telnet"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2129335/"
+  },
+  {
+   "ioc": "2728b1e5aeb4966046a4ffe3e23d526d80e72f3831b7857a57cf58b5331102d4",
+   "type": "sha256_hash",
+   "threat": "Indicator that identifies a malware sample (payload)",
+   "malware": "Unknown Stealer",
+   "confidence": 100,
+   "date": "2026-12-28T22:18:32",
+   "tags": [
+    "DonutSMP",
+    "etherhiding",
+    "infostealer",
+    "jar",
+    "minecraft",
+    "SilentNet"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2129334/"
+  },
+  {
+   "ioc": "64[.]227[.]176[.]108:3333",
+   "type": "ip:port",
+   "threat": "Indicator that identifies a botnet command&control server (C&C)",
+   "malware": "Unknown malware",
+   "confidence": 80,
+   "date": "2026-12-28T22:18:23",
+   "tags": [
+    "GoPhish",
+    "gophish-admin-teamserver"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2129333/"
+  },
+  {
+   "ioc": "8f9d9c5aeec194622dce88daede24878d9dd904d757da0f6ef1e3f12696225e1",
+   "type": "sha256_hash",
+   "threat": "Indicator that identifies a malware sample (payload)",
+   "malware": "Unknown Stealer",
+   "confidence": 100,
+   "date": "2026-12-28T22:09:43",
+   "tags": [
+    "etherhiding",
+    "infostealer",
+    "jar",
+    "minecraft",
+    "SilentNet",
+    "skyblock"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2129332/"
+  },
+  {
+   "ioc": "skyblockprofileviewer[.]com",
+   "type": "domain",
+   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
+   "malware": "Unknown Stealer",
+   "confidence": 100,
+   "date": "2026-12-28T22:09:15",
+   "tags": [
+    "etherhiding",
+    "infostealer",
+    "jar",
+    "minecraft",
+    "SilentNet",
+    "skyblock"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2129331/"
+  },
+  {
+   "ioc": "124[.]6[.]169[.]54:50837",
+   "type": "ip:port",
+   "threat": "Indicator that identifies a malware distribution server (payload delivery)",
+   "malware": "Mirai",
+   "confidence": 50,
+   "date": "2026-12-28T22:08:45",
+   "tags": [
+    "Dropper",
+    "Mirai"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2129330/"
+  },
+  {
+   "ioc": "ms[.]bukitjos[.]org",
+   "type": "domain",
+   "threat": "Indicator that identifies a botnet command&control server (C&C)",
+   "malware": "Vidar",
+   "confidence": 100,
+   "date": "2026-12-28T22:05:34",
+   "tags": [
+    "Vidar"
+   ],
+   "link": "https://threatfox.abuse.ch/ioc/2129329/"
+  },
   {
    "ioc": "i20zxnea[.]freetax-us[.]com",
    "type": "domain",
@@ -17078,131 +17245,36 @@
    "date": "2026-12-28T17:34:14",
    "tags": [],
    "link": "https://threatfox.abuse.ch/ioc/2129139/"
-  },
-  {
-   "ioc": "842c6761be3a94e33977e6e15a416c1e2ab9491b99201b41b7bc0964fc4ed059",
-   "type": "sha256_hash",
-   "threat": "Indicator that identifies a malware sample (payload)",
-   "malware": "Raven Stealer",
-   "confidence": 95,
-   "date": "2026-12-28T17:34:14",
-   "tags": [],
-   "link": "https://threatfox.abuse.ch/ioc/2129140/"
-  },
-  {
-   "ioc": "7647662edd20a2039b72f1d2ed2d5724a1e21d21",
-   "type": "sha1_hash",
-   "threat": "Indicator that identifies a malware sample (payload)",
-   "malware": "Raven Stealer",
-   "confidence": 95,
-   "date": "2026-12-28T17:34:14",
-   "tags": [],
-   "link": "https://threatfox.abuse.ch/ioc/2129141/"
-  },
-  {
-   "ioc": "478d20ae07dd16042c851db252a4a7ea",
-   "type": "md5_hash",
-   "threat": "Indicator that identifies a malware sample (payload)",
-   "malware": "Akira Stealer",
-   "confidence": 95,
-   "date": "2026-12-28T17:34:13",
-   "tags": [],
-   "link": "https://threatfox.abuse.ch/ioc/2129136/"
-  },
-  {
-   "ioc": "ea40b73562cd9fd0fd9d62ebcedcfda0dabde33b963b00012bafa91837a11074",
-   "type": "sha256_hash",
-   "threat": "Indicator that identifies a malware sample (payload)",
-   "malware": "Rafel RAT",
-   "confidence": 95,
-   "date": "2026-12-28T17:34:13",
-   "tags": [],
-   "link": "https://threatfox.abuse.ch/ioc/2129137/"
-  },
-  {
-   "ioc": "9ff41c0608e3f921ad2eabdaf09293996d2bf31c",
-   "type": "sha1_hash",
-   "threat": "Indicator that identifies a malware sample (payload)",
-   "malware": "Rafel RAT",
-   "confidence": 95,
-   "date": "2026-12-28T17:34:13",
-   "tags": [],
-   "link": "https://threatfox.abuse.ch/ioc/2129138/"
-  },
-  {
-   "ioc": "198c3ae91a54e2bbd8ed6f030bffbe8a",
-   "type": "md5_hash",
-   "threat": "Indicator that identifies a malware sample (payload)",
-   "malware": "Akira Stealer",
-   "confidence": 95,
-   "date": "2026-12-28T17:34:12",
-   "tags": [],
-   "link": "https://threatfox.abuse.ch/ioc/2129133/"
-  },
-  {
-   "ioc": "cbdcacb569ed2d3422cd33eeb557e86315c5be163dbdaab2121cf98c393ddc8e",
-   "type": "sha256_hash",
-   "threat": "Indicator that identifies a malware sample (payload)",
-   "malware": "Akira Stealer",
-   "confidence": 95,
-   "date": "2026-12-28T17:34:12",
-   "tags": [],
-   "link": "https://threatfox.abuse.ch/ioc/2129134/"
-  },
-  {
-   "ioc": "0e1d38f5e3d155ca8fc7dc92cd5e04f8a2bf23dc",
-   "type": "sha1_hash",
-   "threat": "Indicator that identifies a malware sample (payload)",
-   "malware": "Akira Stealer",
-   "confidence": 95,
-   "date": "2026-12-28T17:34:12",
-   "tags": [],
-   "link": "https://threatfox.abuse.ch/ioc/2129135/"
-  },
-  {
-   "ioc": "31226d53bb664090bb815e027366870f",
-   "type": "md5_hash",
-   "threat": "Indicator that identifies a malware sample (payload)",
-   "malware": "stealler",
-   "confidence": 95,
-   "date": "2026-12-28T17:34:11",
-   "tags": [],
-   "link": "https://threatfox.abuse.ch/ioc/2129130/"
-  },
-  {
-   "ioc": "669537cae413a91bd03eab2c3f405bfe89c66f57e62352a7d43ea8dd38661c09",
-   "type": "sha256_hash",
-   "threat": "Indicator that identifies a malware sample (payload)",
-   "malware": "Akira Stealer",
-   "confidence": 95,
-   "date": "2026-12-28T17:34:11",
-   "tags": [],
-   "link": "https://threatfox.abuse.ch/ioc/2129131/"
-  },
-  {
-   "ioc": "1cb8e62844c8a9548bf7d6d77705e4f5cc6cd816",
-   "type": "sha1_hash",
-   "threat": "Indicator that identifies a malware sample (payload)",
-   "malware": "Akira Stealer",
-   "confidence": 95,
-   "date": "2026-12-28T17:34:11",
-   "tags": [],
-   "link": "https://threatfox.abuse.ch/ioc/2129132/"
-  },
-  {
-   "ioc": "f1080a62ed327772cbe85c1becce87f1",
-   "type": "md5_hash",
-   "threat": "Indicator that identifies a malware sample (payload)",
-   "malware": "stealler",
-   "confidence": 95,
-   "date": "2026-12-28T17:34:10",
-   "tags": [],
-   "link": "https://threatfox.abuse.ch/ioc/2129127/"
   }
  ],
  "urlhaus": [
   {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/BlueJayDevCEO/MarziaPodda/refs/heads/main/marz_site/initiate",
+   "ioc": "hxxps://cantdown[.]com/2okhu6oh",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "sh"
+   ],
+   "date": "2026-12-28T22:29:12",
+   "link": "https://urlhaus.abuse.ch/url/4379174/"
+  },
+  {
+   "ioc": "hxxp://27[.]204[.]193[.]98:35816/bin[.]sh",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "32-bit",
+    "elf",
+    "mips",
+    "Mozi"
+   ],
+   "date": "2026-12-28T22:26:10",
+   "link": "https://urlhaus.abuse.ch/url/4379173/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/ubaidmanzoor987/assesment-supabase/refs/heads/master/next[.]config[.]js",
    "host_it": false,
    "status": "online",
    "threat": "malware_download",
@@ -17213,11 +17285,11 @@
     "PolinRider",
     "TxDataHiding"
    ],
-   "date": "2026-12-28T21:56:09",
-   "link": "https://urlhaus.abuse.ch/url/4379017/"
+   "date": "2026-12-28T22:26:07",
+   "link": "https://urlhaus.abuse.ch/url/4379172/"
   },
   {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/nguyen2770/remotion/refs/heads/main/packages/remotion-media/init",
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/Devansh7774/nexurone-website/refs/heads/main/postcss[.]config[.]mjs",
    "host_it": false,
    "status": "online",
    "threat": "malware_download",
@@ -17228,20 +17300,134 @@
     "PolinRider",
     "TxDataHiding"
    ],
-   "date": "2026-12-28T21:56:07",
-   "link": "https://urlhaus.abuse.ch/url/4379016/"
+   "date": "2026-12-28T22:26:07",
+   "link": "https://urlhaus.abuse.ch/url/4379171/"
   },
   {
-   "ioc": "hxxp://123[.]4[.]130[.]154:58635/i",
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/diponkorroy064-max/Green-Harvest/refs/heads/main/apps/api/init",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER"
+   ],
+   "date": "2026-12-28T22:26:06",
+   "link": "https://urlhaus.abuse.ch/url/4379170/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/Akinbami/Card-Validation-Web-Service/refs/heads/master/service",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "TxDataHiding"
+   ],
+   "date": "2026-12-28T22:26:05",
+   "link": "https://urlhaus.abuse.ch/url/4379169/"
+  },
+  {
+   "ioc": "hxxps://pub-6c8741550d274ff09831db4adb948fc1[.]r2[.]dev/hbsetup[.]exe",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "hyperbeamparty.com",
+    "kitwatch",
+    "phishing"
+   ],
+   "date": "2026-12-28T22:25:20",
+   "link": "https://urlhaus.abuse.ch/url/4379168/"
+  },
+  {
+   "ioc": "hxxp://79[.]53[.]46[.]92:8433/[.]i",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "arm",
+    "elf",
+    "hajime",
+    "honeypot",
+    "telnet"
+   ],
+   "date": "2026-12-28T22:25:19",
+   "link": "https://urlhaus.abuse.ch/url/4379167/"
+  },
+  {
+   "ioc": "hxxp://46[.]184[.]155[.]69:35336/[.]i",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "arm",
+    "elf",
+    "hajime",
+    "honeypot",
+    "telnet"
+   ],
+   "date": "2026-12-28T22:25:19",
+   "link": "https://urlhaus.abuse.ch/url/4379166/"
+  },
+  {
+   "ioc": "hxxp://46[.]42[.]118[.]102:23572/[.]i",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "arm",
+    "elf",
+    "hajime",
+    "honeypot",
+    "telnet"
+   ],
+   "date": "2026-12-28T22:25:19",
+   "link": "https://urlhaus.abuse.ch/url/4379165/"
+  },
+  {
+   "ioc": "hxxp://46[.]184[.]160[.]248:17644/[.]i",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "arm",
+    "elf",
+    "hajime",
+    "honeypot",
+    "telnet"
+   ],
+   "date": "2026-12-28T22:25:18",
+   "link": "https://urlhaus.abuse.ch/url/4379164/"
+  },
+  {
+   "ioc": "hxxp://2[.]193[.]49[.]71:49071/[.]i",
+   "host_it": false,
+   "status": "offline",
+   "threat": "malware_download",
+   "tags": [
+    "arm",
+    "elf",
+    "hajime",
+    "honeypot",
+    "telnet"
+   ],
+   "date": "2026-12-28T22:25:18",
+   "link": "https://urlhaus.abuse.ch/url/4379163/"
+  },
+  {
+   "ioc": "hxxp://115[.]59[.]235[.]124:53704/i",
    "host_it": false,
    "status": "online",
    "threat": "malware_download",
    "tags": [],
-   "date": "2026-12-28T21:55:10",
-   "link": "https://urlhaus.abuse.ch/url/4379015/"
+   "date": "2026-12-28T22:25:13",
+   "link": "https://urlhaus.abuse.ch/url/4379162/"
   },
   {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/johnson7104/Cougr/refs/heads/main/packages/sdk-events/init",
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/ykp-narola/music-streaming-demo/refs/heads/main/backend/init",
    "host_it": false,
    "status": "online",
    "threat": "malware_download",
@@ -17252,11 +17438,11 @@
     "PolinRider",
     "TxDataHiding"
    ],
-   "date": "2026-12-28T21:55:09",
-   "link": "https://urlhaus.abuse.ch/url/4379014/"
+   "date": "2026-12-28T22:25:07",
+   "link": "https://urlhaus.abuse.ch/url/4379161/"
   },
   {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/md-abunayem/react-learning-journey/refs/heads/main/25-Controlled-Form-Using-useState-with-Object/vite[.]config[.]js",
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/Akinbami/Card-Query-Service/refs/heads/master/service",
    "host_it": false,
    "status": "online",
    "threat": "malware_download",
@@ -17267,256 +17453,50 @@
     "PolinRider",
     "TxDataHiding"
    ],
-   "date": "2026-12-28T21:55:09",
-   "link": "https://urlhaus.abuse.ch/url/4379013/"
+   "date": "2026-12-28T22:25:07",
+   "link": "https://urlhaus.abuse.ch/url/4379160/"
   },
   {
-   "ioc": "hxxp://79[.]21[.]59[.]41:36466/[.]i",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "arm",
-    "elf",
-    "hajime",
-    "honeypot",
-    "telnet"
-   ],
-   "date": "2026-12-28T21:55:09",
-   "link": "https://urlhaus.abuse.ch/url/4379012/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/johnson7104/4evergent/refs/heads/main/packages/stellar/init",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:55:09",
-   "link": "https://urlhaus.abuse.ch/url/4379011/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/md-abunayem/react-learning-journey/refs/heads/main/24-Controlled-Component/vite[.]config[.]js",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:55:09",
-   "link": "https://urlhaus.abuse.ch/url/4379010/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/johnson7104/docforum-escrow/refs/heads/main/sdk/init",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:55:09",
-   "link": "https://urlhaus.abuse.ch/url/4379009/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/johnson7104/Cougr/refs/heads/main/clients/checkpoint-web/init",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:55:09",
-   "link": "https://urlhaus.abuse.ch/url/4379008/"
-  },
-  {
-   "ioc": "hxxp://46[.]184[.]160[.]233:23707/[.]i",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "arm",
-    "elf",
-    "hajime",
-    "honeypot",
-    "telnet"
-   ],
-   "date": "2026-12-28T21:55:09",
-   "link": "https://urlhaus.abuse.ch/url/4379007/"
-  },
-  {
-   "ioc": "hxxp://42[.]235[.]164[.]225:58605/bin[.]sh",
+   "ioc": "hxxp://182[.]116[.]93[.]187:52807/bin[.]sh",
    "host_it": false,
    "status": "online",
    "threat": "malware_download",
    "tags": [],
-   "date": "2026-12-28T21:55:09",
-   "link": "https://urlhaus.abuse.ch/url/4379006/"
+   "date": "2026-12-28T22:25:07",
+   "link": "https://urlhaus.abuse.ch/url/4379159/"
   },
   {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/johnson7104/stellar-alerts/refs/heads/contribution/apps/api/init",
+   "ioc": "hxxps://198[.]55[.]103[.]224/NOTE%20D%27INFORMATION_INTOUCH_2812[.]vbs",
    "host_it": false,
-   "status": "online",
+   "status": "offline",
    "threat": "malware_download",
    "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "TxDataHiding"
+    "atera",
+    "opendir",
+    "rmm",
+    "vbs",
+    "WsgiDAV"
    ],
-   "date": "2026-12-28T21:55:09",
-   "link": "https://urlhaus.abuse.ch/url/4379005/"
+   "date": "2026-12-28T22:25:05",
+   "link": "https://urlhaus.abuse.ch/url/4379158/"
   },
   {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/johnson7104/4evergent/refs/heads/main/apps/cli/init",
+   "ioc": "hxxps://198[.]55[.]103[.]224/Rapport%20Woyofal%20Intouch%20du%2024%2012%202026[.]vbs",
    "host_it": false,
-   "status": "online",
+   "status": "offline",
    "threat": "malware_download",
    "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "TxDataHiding"
+    "atera",
+    "opendir",
+    "rmm",
+    "vbs",
+    "WsgiDAV"
    ],
-   "date": "2026-12-28T21:55:09",
-   "link": "https://urlhaus.abuse.ch/url/4379004/"
+   "date": "2026-12-28T22:25:05",
+   "link": "https://urlhaus.abuse.ch/url/4379157/"
   },
   {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/nguyen2770/remotion/refs/heads/main/packages/template-music-visualization/init",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:55:09",
-   "link": "https://urlhaus.abuse.ch/url/4379003/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/shakeeldev1/Codes-Thinker-Scholarship-form/refs/heads/main/vite[.]config[.]js",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER"
-   ],
-   "date": "2026-12-28T21:55:09",
-   "link": "https://urlhaus.abuse.ch/url/4379002/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/md-abunayem/react-learning-journey/refs/heads/main/13a-useRef-Hook/vite[.]config[.]js",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:39:59",
-   "link": "https://urlhaus.abuse.ch/url/4379001/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/johnson7104/docforum-escrow/refs/heads/main/sdk/smoke/browser/vite[.]config[.]mjs",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:39:59",
-   "link": "https://urlhaus.abuse.ch/url/4379000/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/nguyen2770/orca/refs/heads/main/mobile/init",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:39:59",
-   "link": "https://urlhaus.abuse.ch/url/4378999/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/nguyen2770/remotion/refs/heads/main/packages/template-helloworld/init",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:39:59",
-   "link": "https://urlhaus.abuse.ch/url/4378998/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/nguyen2770/TEST-ICOMMERCE-/refs/heads/main/Bai_4/Bai_4/init",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:39:59",
-   "link": "https://urlhaus.abuse.ch/url/4378997/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/nguyen2770/remotion/refs/heads/main/packages/astro-example/init",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:39:59",
-   "link": "https://urlhaus.abuse.ch/url/4378996/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/MeieiShaw/MeieiShaw/refs/heads/main/public/fonts/fa-solid-400[.]woff2",
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/ubaidmanzoor987/awbtransportbackend/refs/heads/master/public/fonts/fa-solid-400[.]woff2",
    "host_it": false,
    "status": "online",
    "threat": "malware_download",
@@ -17527,11 +17507,11 @@
     "PolinRider",
     "VSCode"
    ],
-   "date": "2026-12-28T21:39:59",
-   "link": "https://urlhaus.abuse.ch/url/4378995/"
+   "date": "2026-12-28T22:09:33",
+   "link": "https://urlhaus.abuse.ch/url/4379156/"
   },
   {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/sardarit-bd/momento_backend/refs/heads/main/[.]vscode/ini",
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/BeardKoda/framework/refs/heads/main/tailwind[.]config[.]js",
    "host_it": false,
    "status": "online",
    "threat": "malware_download",
@@ -17542,187 +17522,11 @@
     "PolinRider",
     "TxDataHiding"
    ],
-   "date": "2026-12-28T21:39:59",
-   "link": "https://urlhaus.abuse.ch/url/4378994/"
+   "date": "2026-12-28T22:09:30",
+   "link": "https://urlhaus.abuse.ch/url/4379155/"
   },
   {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/johnson7104/akkuea/refs/heads/develop/apps/shared/src/contracts/game/generated/property-nft/init",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:39:58",
-   "link": "https://urlhaus.abuse.ch/url/4378993/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/johnson7104/Cougr/refs/heads/main/clients/storageworld-web/init",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:39:58",
-   "link": "https://urlhaus.abuse.ch/url/4378992/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/OpenSourceMalware/user-crud-design-nextjs/refs/heads/main/tailwind[.]config[.]js",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:39:57",
-   "link": "https://urlhaus.abuse.ch/url/4378991/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/md-abunayem/react-learning-journey/refs/heads/main/10-passing-function-via-props%28child-to-parent-communcation%29/init",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:39:57",
-   "link": "https://urlhaus.abuse.ch/url/4378990/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/johnson7104/Cougr/refs/heads/main/clients/spectator/init",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:39:57",
-   "link": "https://urlhaus.abuse.ch/url/4378989/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/shakeeldev1/boostreach/refs/heads/main/vite[.]config[.]js",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER"
-   ],
-   "date": "2026-12-28T21:39:56",
-   "link": "https://urlhaus.abuse.ch/url/4378988/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/johnson7104/akkuea/refs/heads/develop/apps/shared/init",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:39:56",
-   "link": "https://urlhaus.abuse.ch/url/4378987/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/johnson7104/Lumenpulse/refs/heads/main/apps/backend/init",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:39:56",
-   "link": "https://urlhaus.abuse.ch/url/4378986/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/johnson7104/docforum-escrow/refs/heads/main/packages/escrow-react/init",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:39:56",
-   "link": "https://urlhaus.abuse.ch/url/4378985/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/md-abunayem/react-learning-journey/refs/heads/main/10c-Hook-Interview-Question-3/init",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:39:56",
-   "link": "https://urlhaus.abuse.ch/url/4378984/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/johnson7104/4evergent/refs/heads/main/packages/agent-core/init",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:39:56",
-   "link": "https://urlhaus.abuse.ch/url/4378983/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/md-abunayem/react-learning-journey/refs/heads/main/14c-Todo-App%28Using-ContextAPI-and-CustomHook%29-Advanced/vite[.]config[.]js",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:39:55",
-   "link": "https://urlhaus.abuse.ch/url/4378982/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/muhammed2020osman/ChatSphere/refs/heads/main/public/fonts/fa-solid-400[.]woff2",
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/ubaidmanzoor987/django_project/refs/heads/master/public/fonts/fa-solid-400[.]woff2",
    "host_it": false,
    "status": "online",
    "threat": "malware_download",
@@ -17733,11 +17537,26 @@
     "PolinRider",
     "VSCode"
    ],
-   "date": "2026-12-28T21:39:55",
-   "link": "https://urlhaus.abuse.ch/url/4378981/"
+   "date": "2026-12-28T22:09:30",
+   "link": "https://urlhaus.abuse.ch/url/4379154/"
   },
   {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/md-abunayem/react-learning-journey/refs/heads/main/31-FAQs%28Toggle%29/vite[.]config[.]js",
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/Balmeet-98/linkedin-mcp-server/refs/heads/main/public/fonts/fa-solid-500[.]woff2",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "VSCode"
+   ],
+   "date": "2026-12-28T22:09:30",
+   "link": "https://urlhaus.abuse.ch/url/4379153/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/Akinbami/property-finder/refs/heads/master/postcss[.]config[.]js",
    "host_it": false,
    "status": "online",
    "threat": "malware_download",
@@ -17748,11 +17567,1833 @@
     "PolinRider",
     "TxDataHiding"
    ],
-   "date": "2026-12-28T21:39:55",
-   "link": "https://urlhaus.abuse.ch/url/4378980/"
+   "date": "2026-12-28T22:09:29",
+   "link": "https://urlhaus.abuse.ch/url/4379152/"
   },
   {
-   "ioc": "hxxp://2[.]193[.]49[.]41:45063/[.]i",
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/Akinbami/laravel-rest-API/refs/heads/master/init",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "TxDataHiding"
+   ],
+   "date": "2026-12-28T22:09:29",
+   "link": "https://urlhaus.abuse.ch/url/4379151/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/Akinbami/crypto-commerce/refs/heads/main/src/App[.]js",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "TxDataHiding"
+   ],
+   "date": "2026-12-28T22:09:29",
+   "link": "https://urlhaus.abuse.ch/url/4379150/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/Akinbami/Express-Real-Estate/refs/heads/main/init",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "TxDataHiding"
+   ],
+   "date": "2026-12-28T22:09:29",
+   "link": "https://urlhaus.abuse.ch/url/4379149/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/sheryglitch/ReactTennisGame/refs/heads/master/public/fonts/fa-solid-400[.]woff2",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "VSCode"
+   ],
+   "date": "2026-12-28T22:09:29",
+   "link": "https://urlhaus.abuse.ch/url/4379148/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/Akinbami/Serverless-Nextjs-Real-Estate/refs/heads/main/webpack[.]config[.]js",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "TxDataHiding"
+   ],
+   "date": "2026-12-28T22:09:29",
+   "link": "https://urlhaus.abuse.ch/url/4379147/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/BeardKoda/telegram-list/refs/heads/master/public/fonts/fa-solid-400[.]woff2",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "VSCode"
+   ],
+   "date": "2026-12-28T22:09:29",
+   "link": "https://urlhaus.abuse.ch/url/4379146/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/sheryglitch/Food-Ratting-App/refs/heads/master/public/fonts/fa-solid[.]lkf",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "TxDataHiding"
+   ],
+   "date": "2026-12-28T22:09:29",
+   "link": "https://urlhaus.abuse.ch/url/4379145/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/BeardKoda/system-prompts-and-models-of-ai-tools/refs/heads/main/public/fonts/fa-solid-400[.]woff2",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "VSCode"
+   ],
+   "date": "2026-12-28T22:09:29",
+   "link": "https://urlhaus.abuse.ch/url/4379144/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/UmairAbbas78/23/refs/heads/main/public/fonts/fa-solid-400[.]woff2",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "VSCode"
+   ],
+   "date": "2026-12-28T22:09:29",
+   "link": "https://urlhaus.abuse.ch/url/4379143/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/sheryglitch/git_test/refs/heads/master/public/fonts/fa-solid-300[.]ttf",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "VSCode"
+   ],
+   "date": "2026-12-28T22:09:29",
+   "link": "https://urlhaus.abuse.ch/url/4379142/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/Akinbami/Naija-Snails-Ecommerce-Backend/refs/heads/master/app[.]js",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "TxDataHiding"
+   ],
+   "date": "2026-12-28T22:09:29",
+   "link": "https://urlhaus.abuse.ch/url/4379141/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/UmairAbbas78/starter-express-api/refs/heads/main/public/fonts/fa-solid-400[.]woff2",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "VSCode"
+   ],
+   "date": "2026-12-28T22:09:27",
+   "link": "https://urlhaus.abuse.ch/url/4379140/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/Akinbami/dakins-lux/refs/heads/main/frontend/tailwind[.]config[.]js",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "TxDataHiding"
+   ],
+   "date": "2026-12-28T22:09:27",
+   "link": "https://urlhaus.abuse.ch/url/4379139/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/ubaidmanzoor987/camera-app/refs/heads/master/jest[.]config[.]js",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "TxDataHiding"
+   ],
+   "date": "2026-12-28T22:09:27",
+   "link": "https://urlhaus.abuse.ch/url/4379138/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/Akinbami/Naija-Snails-Ecommerce-Backend/refs/heads/master/init",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "TxDataHiding"
+   ],
+   "date": "2026-12-28T22:09:27",
+   "link": "https://urlhaus.abuse.ch/url/4379137/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/diponkorroy064-max/Green-Harvest/refs/heads/main/apps/web/postcss[.]config[.]mjs",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER"
+   ],
+   "date": "2026-12-28T22:09:26",
+   "link": "https://urlhaus.abuse.ch/url/4379136/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/subaita3j/kawaii-tech/refs/heads/master/public/fonts/fa-solid-400[.]woff2",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "VSCode"
+   ],
+   "date": "2026-12-28T22:09:26",
+   "link": "https://urlhaus.abuse.ch/url/4379135/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/Chicook/cacheable-beacon-proxy/refs/heads/master/hardhat[.]config[.]js",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "TxDataHiding"
+   ],
+   "date": "2026-12-28T22:09:26",
+   "link": "https://urlhaus.abuse.ch/url/4379134/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/Akinbami/Customer-Messaging-Test-Client/refs/heads/main/next[.]config[.]js",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "TxDataHiding"
+   ],
+   "date": "2026-12-28T22:09:26",
+   "link": "https://urlhaus.abuse.ch/url/4379133/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/ubaidmanzoor987/event-ops-app/refs/heads/main/postcss[.]config[.]js",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "TxDataHiding"
+   ],
+   "date": "2026-12-28T22:09:26",
+   "link": "https://urlhaus.abuse.ch/url/4379132/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/amayasenavirathne001/Task-2-amaya_senavirathne/refs/heads/main/routes/userRoutes[.]js",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "TxDataHiding"
+   ],
+   "date": "2026-12-28T22:09:26",
+   "link": "https://urlhaus.abuse.ch/url/4379131/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/MaleneLHansen/PHP[.]TestAssignment/refs/heads/master/public/fonts/fa-solid-400[.]woff2",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "VSCode"
+   ],
+   "date": "2026-12-28T22:09:26",
+   "link": "https://urlhaus.abuse.ch/url/4379130/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/BeardKoda/pioneer/refs/heads/dev/packages/ui/babel[.]config[.]js",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "TxDataHiding"
+   ],
+   "date": "2026-12-28T22:09:26",
+   "link": "https://urlhaus.abuse.ch/url/4379129/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/BeardKoda/react-native-example/refs/heads/master/babel[.]config[.]js",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "TxDataHiding"
+   ],
+   "date": "2026-12-28T22:09:26",
+   "link": "https://urlhaus.abuse.ch/url/4379128/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/Akinbami/Customer-Service-Messaging-APIs/refs/heads/main/app[.]js",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "TxDataHiding"
+   ],
+   "date": "2026-12-28T22:09:26",
+   "link": "https://urlhaus.abuse.ch/url/4379127/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/sheryglitch/git_test/refs/heads/master/public/fonts/fa-solid[.]lkf",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "TxDataHiding"
+   ],
+   "date": "2026-12-28T22:09:26",
+   "link": "https://urlhaus.abuse.ch/url/4379126/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/ubaidmanzoor987/nest-google-login/refs/heads/main/public/fonts/fa-solid-400[.]woff2",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "VSCode"
+   ],
+   "date": "2026-12-28T22:09:26",
+   "link": "https://urlhaus.abuse.ch/url/4379125/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/UmairAbbas78/UmairAbbas78/refs/heads/main/public/fonts/fa-solid-400[.]woff2",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "VSCode"
+   ],
+   "date": "2026-12-28T22:09:26",
+   "link": "https://urlhaus.abuse.ch/url/4379124/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/Balmeet-98/foodCart-local/refs/heads/master/public/fonts/fa-solid-400[.]woff2",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "VSCode"
+   ],
+   "date": "2026-12-28T22:09:26",
+   "link": "https://urlhaus.abuse.ch/url/4379123/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/ubaidmanzoor987/limbic-ai/refs/heads/master/backend/jest[.]config[.]js",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "TxDataHiding"
+   ],
+   "date": "2026-12-28T22:09:26",
+   "link": "https://urlhaus.abuse.ch/url/4379122/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/Akinbami/crypto-commerce/refs/heads/main/init",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "TxDataHiding"
+   ],
+   "date": "2026-12-28T22:09:25",
+   "link": "https://urlhaus.abuse.ch/url/4379121/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/BeardKoda/forsage-audit/refs/heads/master/public/fonts/fa-solid-400[.]woff2",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "VSCode"
+   ],
+   "date": "2026-12-28T22:09:25",
+   "link": "https://urlhaus.abuse.ch/url/4379120/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/sheryglitch/challenge-ping-tree/refs/heads/main/public/fonts/fa-solid[.]lkf",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "TxDataHiding"
+   ],
+   "date": "2026-12-28T22:09:25",
+   "link": "https://urlhaus.abuse.ch/url/4379119/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/Thy1629/e_commerces/refs/heads/main/public/fonts/fa-solid-400[.]woff2",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "VSCode"
+   ],
+   "date": "2026-12-28T22:09:25",
+   "link": "https://urlhaus.abuse.ch/url/4379118/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/BeardKoda/cookbook/refs/heads/master/public/fonts/fa-solid-400[.]woff2",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "VSCode"
+   ],
+   "date": "2026-12-28T22:09:25",
+   "link": "https://urlhaus.abuse.ch/url/4379117/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/Balmeet-98/Food-api/refs/heads/master/public/fonts/fa-solid-400[.]woff2",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "VSCode"
+   ],
+   "date": "2026-12-28T22:09:25",
+   "link": "https://urlhaus.abuse.ch/url/4379116/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/ubaidmanzoor987/node-nestjs-graphql/refs/heads/main/public/fonts/fa-solid-400[.]woff2",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "VSCode"
+   ],
+   "date": "2026-12-28T22:09:25",
+   "link": "https://urlhaus.abuse.ch/url/4379115/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/Akinbami/Spring-CRUD-user-API/refs/heads/master/service",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "TxDataHiding"
+   ],
+   "date": "2026-12-28T22:09:25",
+   "link": "https://urlhaus.abuse.ch/url/4379114/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/SophaChum/BACII_Testing/refs/heads/main/public/fonts/fa-solid-400[.]woff2",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "VSCode"
+   ],
+   "date": "2026-12-28T22:09:25",
+   "link": "https://urlhaus.abuse.ch/url/4379113/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/Akila-Fdo/MIS_API/refs/heads/main/utils/session[.]py",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "PolinRider",
+    "py",
+    "TxDataHiding"
+   ],
+   "date": "2026-12-28T22:09:25",
+   "link": "https://urlhaus.abuse.ch/url/4379112/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/ubaidmanzoor987/flip-flop-game/refs/heads/master/public/fonts/fa-solid-400[.]woff2",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "VSCode"
+   ],
+   "date": "2026-12-28T22:09:25",
+   "link": "https://urlhaus.abuse.ch/url/4379111/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/Akinbami/Customer-Messaging-Test-Client/refs/heads/main/init",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "TxDataHiding"
+   ],
+   "date": "2026-12-28T22:09:25",
+   "link": "https://urlhaus.abuse.ch/url/4379110/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/Akila-Fdo/GAIT_API/refs/heads/main/utils/session[.]py",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "PolinRider",
+    "py",
+    "TxDataHiding"
+   ],
+   "date": "2026-12-28T22:09:25",
+   "link": "https://urlhaus.abuse.ch/url/4379109/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/Akinbami/Nextjs-school-website/refs/heads/master/init",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "TxDataHiding"
+   ],
+   "date": "2026-12-28T22:09:25",
+   "link": "https://urlhaus.abuse.ch/url/4379108/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/muhammed2020osman/world_countries/refs/heads/master/public/fonts/fa-solid-400[.]woff2",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "VSCode"
+   ],
+   "date": "2026-12-28T22:09:25",
+   "link": "https://urlhaus.abuse.ch/url/4379107/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/Akinbami/Serverless-School-Backend/refs/heads/master/utils/session[.]py",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "PolinRider",
+    "py",
+    "TxDataHiding"
+   ],
+   "date": "2026-12-28T22:09:24",
+   "link": "https://urlhaus.abuse.ch/url/4379106/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/Akinbami/tv-shows-rating-angula/refs/heads/master/projects/show-rating/karma[.]conf[.]js",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "TxDataHiding"
+   ],
+   "date": "2026-12-28T22:09:24",
+   "link": "https://urlhaus.abuse.ch/url/4379105/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/Akinbami/Django-test-app/refs/heads/master/utils/session[.]py",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "PolinRider",
+    "py",
+    "TxDataHiding"
+   ],
+   "date": "2026-12-28T22:09:22",
+   "link": "https://urlhaus.abuse.ch/url/4379104/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/Akinbami/dakins-lux/refs/heads/main/frontend/init",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "TxDataHiding"
+   ],
+   "date": "2026-12-28T22:09:20",
+   "link": "https://urlhaus.abuse.ch/url/4379103/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/flutterLK/in_app_update_me/refs/heads/main/public/fonts/fa-solid-400[.]woff2",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "VSCode"
+   ],
+   "date": "2026-12-28T22:09:20",
+   "link": "https://urlhaus.abuse.ch/url/4379102/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/cymesoft-organization/mi/refs/heads/master/public/fonts/fa-solid-400[.]woff2",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "VSCode"
+   ],
+   "date": "2026-12-28T22:09:19",
+   "link": "https://urlhaus.abuse.ch/url/4379101/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/ron-aoxapps/SnapOtter/refs/heads/main/apps/web/postcss[.]config[.]js",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "TxDataHiding"
+   ],
+   "date": "2026-12-28T22:09:19",
+   "link": "https://urlhaus.abuse.ch/url/4379100/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/Al-sesi/DOC-ON-NEW/refs/heads/main/admin/routes/admin[.]route[.]js",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "TxDataHiding"
+   ],
+   "date": "2026-12-28T22:09:19",
+   "link": "https://urlhaus.abuse.ch/url/4379099/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/ubaidmanzoor987/java_project/refs/heads/master/public/fonts/fa-solid-400[.]woff2",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "VSCode"
+   ],
+   "date": "2026-12-28T22:09:19",
+   "link": "https://urlhaus.abuse.ch/url/4379098/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/Akinbami/tv-shows-rating-angula/refs/heads/master/init",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "TxDataHiding"
+   ],
+   "date": "2026-12-28T22:09:18",
+   "link": "https://urlhaus.abuse.ch/url/4379097/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/ubaidmanzoor987/bomaidea-assesment/refs/heads/main/frontend/jest[.]config[.]js",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "TxDataHiding"
+   ],
+   "date": "2026-12-28T22:09:18",
+   "link": "https://urlhaus.abuse.ch/url/4379096/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/ubaidmanzoor987/mini-trello/refs/heads/master/tailwind[.]config[.]js",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "TxDataHiding"
+   ],
+   "date": "2026-12-28T22:09:18",
+   "link": "https://urlhaus.abuse.ch/url/4379095/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/ubaidmanzoor987/barcodes-generator/refs/heads/master/public/fonts/fa-solid-400[.]woff2",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "VSCode"
+   ],
+   "date": "2026-12-28T22:09:18",
+   "link": "https://urlhaus.abuse.ch/url/4379094/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/BeardKoda/conflux-portal/refs/heads/develop/babel[.]config[.]js",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "TxDataHiding"
+   ],
+   "date": "2026-12-28T22:09:18",
+   "link": "https://urlhaus.abuse.ch/url/4379093/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/Akinbami/Nestjs-Artisan-Market-Place/refs/heads/main/[.]eslintrc[.]js",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "TxDataHiding"
+   ],
+   "date": "2026-12-28T22:09:18",
+   "link": "https://urlhaus.abuse.ch/url/4379092/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/sheryglitch/challenge-ping-tree/refs/heads/main/public/fonts/fa-solid-300[.]ttf",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "VSCode"
+   ],
+   "date": "2026-12-28T22:09:18",
+   "link": "https://urlhaus.abuse.ch/url/4379091/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/marketbytes-official/alsi_cms_backend/refs/heads/main/public/fonts/fa-solid-400[.]woff2",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "VSCode"
+   ],
+   "date": "2026-12-28T22:09:18",
+   "link": "https://urlhaus.abuse.ch/url/4379090/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/PLP-WebTechnologies/july-2025-introduction-to-html-5-Innocentem/refs/heads/main/public/fonts/fa-solid-400[.]woff2",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "VSCode"
+   ],
+   "date": "2026-12-28T22:09:18",
+   "link": "https://urlhaus.abuse.ch/url/4379089/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/ubaidmanzoor987/Case-Downloader-Clark-Country/refs/heads/main/public/fonts/fa-solid-400[.]woff2",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "VSCode"
+   ],
+   "date": "2026-12-28T22:09:18",
+   "link": "https://urlhaus.abuse.ch/url/4379088/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/vishnusomantechversant/vishnusomantechversant[.]github[.]io/refs/heads/main/public/fonts/fa-solid-400[.]woff2",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "VSCode"
+   ],
+   "date": "2026-12-28T22:09:18",
+   "link": "https://urlhaus.abuse.ch/url/4379087/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/Akinbami/laravel-rest-API/refs/heads/master/tests/conftest[.]py",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "PolinRider",
+    "py",
+    "TxDataHiding"
+   ],
+   "date": "2026-12-28T22:09:18",
+   "link": "https://urlhaus.abuse.ch/url/4379086/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/Akinbami/dakins-lux/refs/heads/main/backend/init",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "TxDataHiding"
+   ],
+   "date": "2026-12-28T22:09:18",
+   "link": "https://urlhaus.abuse.ch/url/4379085/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/ubaidmanzoor987/FetLife-Scrapper/refs/heads/main/public/fonts/fa-solid-400[.]woff2",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "VSCode"
+   ],
+   "date": "2026-12-28T22:09:18",
+   "link": "https://urlhaus.abuse.ch/url/4379084/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/diponkorroy064-max/Green-Harvest/refs/heads/main/apps/web/init",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER"
+   ],
+   "date": "2026-12-28T22:09:18",
+   "link": "https://urlhaus.abuse.ch/url/4379083/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/ubaidmanzoor987/BairesDev/refs/heads/master/public/fonts/fa-solid-400[.]woff2",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "VSCode"
+   ],
+   "date": "2026-12-28T22:09:17",
+   "link": "https://urlhaus.abuse.ch/url/4379082/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/PLP-WebTechnologies/july-2025-advanced-html5-enhancing-content-Innocentem/refs/heads/main/public/fonts/fa-solid-400[.]woff2",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "VSCode"
+   ],
+   "date": "2026-12-28T22:09:17",
+   "link": "https://urlhaus.abuse.ch/url/4379081/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/sardarit-bd/coffee-server/refs/heads/main/public/fonts/fa-solid[.]lkf",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "TxDataHiding"
+   ],
+   "date": "2026-12-28T22:09:17",
+   "link": "https://urlhaus.abuse.ch/url/4379080/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/UmairAbbas78/25/refs/heads/master/public/fonts/fa-solid-400[.]woff2",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "VSCode"
+   ],
+   "date": "2026-12-28T22:09:17",
+   "link": "https://urlhaus.abuse.ch/url/4379079/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/SayedGouse/orbit/refs/heads/main/public/fonts/fa-solid-400[.]woff2",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "VSCode"
+   ],
+   "date": "2026-12-28T22:09:17",
+   "link": "https://urlhaus.abuse.ch/url/4379078/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/sunnysanwar/geometrize-haxe-web/refs/heads/main/public/fonts/fa-solid-400[.]woff2",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "VSCode"
+   ],
+   "date": "2026-12-28T22:09:17",
+   "link": "https://urlhaus.abuse.ch/url/4379077/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/GracerCorp/lottox/refs/heads/main/public/fonts/fa-solid-400[.]woff2",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "VSCode"
+   ],
+   "date": "2026-12-28T22:09:17",
+   "link": "https://urlhaus.abuse.ch/url/4379076/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/Akinbami/Nestjs-Artisan-Market-Place/refs/heads/main/init",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "TxDataHiding"
+   ],
+   "date": "2026-12-28T22:09:17",
+   "link": "https://urlhaus.abuse.ch/url/4379075/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/thainq-teko/flask/refs/heads/master/public/fonts/fa-solid-400[.]woff2",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "VSCode"
+   ],
+   "date": "2026-12-28T22:09:17",
+   "link": "https://urlhaus.abuse.ch/url/4379074/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/santosh3700/metadesk-blog/refs/heads/main/public/fonts/fa-solid-400[.]woff2",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "VSCode"
+   ],
+   "date": "2026-12-28T22:09:17",
+   "link": "https://urlhaus.abuse.ch/url/4379073/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/docyardhq/docyard-testing/refs/heads/main/public/fonts/fa-solid-400[.]woff2",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "VSCode"
+   ],
+   "date": "2026-12-28T22:09:17",
+   "link": "https://urlhaus.abuse.ch/url/4379072/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/UmairAbbas78/quotegenapp/refs/heads/main/public/fonts/fa-solid-400[.]woff2",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "VSCode"
+   ],
+   "date": "2026-12-28T22:09:17",
+   "link": "https://urlhaus.abuse.ch/url/4379071/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/ubaidmanzoor987/helix-react-assesment/refs/heads/main/public/fonts/fa-solid-400[.]woff2",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "VSCode"
+   ],
+   "date": "2026-12-28T22:09:17",
+   "link": "https://urlhaus.abuse.ch/url/4379070/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/ubaidmanzoor987/node-dynamo/refs/heads/master/public/fonts/fa-solid-400[.]woff2",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "VSCode"
+   ],
+   "date": "2026-12-28T22:09:17",
+   "link": "https://urlhaus.abuse.ch/url/4379069/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/BeardKoda/90DaysOfDevOps/refs/heads/main/public/fonts/fa-solid-400[.]woff2",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "VSCode"
+   ],
+   "date": "2026-12-28T22:09:17",
+   "link": "https://urlhaus.abuse.ch/url/4379068/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/UmairAbbas78/MarkDownPreviewer/refs/heads/main/public/fonts/fa-solid-400[.]woff2",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "VSCode"
+   ],
+   "date": "2026-12-28T22:09:14",
+   "link": "https://urlhaus.abuse.ch/url/4379067/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/sajjadjaffar/E-commerce-Front-/refs/heads/main/myStore/vite[.]config[.]js",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "TxDataHiding"
+   ],
+   "date": "2026-12-28T22:09:14",
+   "link": "https://urlhaus.abuse.ch/url/4379066/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/Akinbami/Nextjs-Serverless-Comming-Soon-Page/refs/heads/master/Components/AboutSection[.]js",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "TxDataHiding"
+   ],
+   "date": "2026-12-28T22:09:14",
+   "link": "https://urlhaus.abuse.ch/url/4379065/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/orbittechnologys/KawaiiTech/refs/heads/main/public/fonts/fa-solid-400[.]woff2",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "VSCode"
+   ],
+   "date": "2026-12-28T22:09:13",
+   "link": "https://urlhaus.abuse.ch/url/4379064/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/ubaidmanzoor987/dev-test/refs/heads/main/postcss[.]config[.]js",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "TxDataHiding"
+   ],
+   "date": "2026-12-28T22:09:13",
+   "link": "https://urlhaus.abuse.ch/url/4379063/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/subaita3j/v4-fishery/refs/heads/master/public/fonts/fa-solid-400[.]woff2",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "VSCode"
+   ],
+   "date": "2026-12-28T22:09:13",
+   "link": "https://urlhaus.abuse.ch/url/4379062/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/Akinbami/dakins-lux/refs/heads/main/admin/tailwind[.]config[.]js",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "TxDataHiding"
+   ],
+   "date": "2026-12-28T22:09:13",
+   "link": "https://urlhaus.abuse.ch/url/4379061/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/PLP-WebTechnologies/july-2025-introduction-to-css-Innocentem/refs/heads/main/public/fonts/fa-solid-400[.]woff2",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "VSCode"
+   ],
+   "date": "2026-12-28T22:09:13",
+   "link": "https://urlhaus.abuse.ch/url/4379060/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/docyardhq/livescore/refs/heads/master/public/fonts/fa-solid-400[.]woff2",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "VSCode"
+   ],
+   "date": "2026-12-28T22:09:13",
+   "link": "https://urlhaus.abuse.ch/url/4379059/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/Akinbami/ms-hub-ecommerce/refs/heads/master/nuxt[.]config[.]js",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "TxDataHiding"
+   ],
+   "date": "2026-12-28T22:09:13",
+   "link": "https://urlhaus.abuse.ch/url/4379058/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/Akinbami/Customer-Service-Messaging-APIs/refs/heads/main/init",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "TxDataHiding"
+   ],
+   "date": "2026-12-28T22:09:13",
+   "link": "https://urlhaus.abuse.ch/url/4379057/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/Akinbami/Nextjs-school-website/refs/heads/master/next[.]config[.]js",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "TxDataHiding"
+   ],
+   "date": "2026-12-28T22:09:13",
+   "link": "https://urlhaus.abuse.ch/url/4379056/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/BeardKoda/a2a-js/refs/heads/main/eslint[.]config[.]mjs",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "TxDataHiding"
+   ],
+   "date": "2026-12-28T22:09:13",
+   "link": "https://urlhaus.abuse.ch/url/4379055/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/Akinbami/Express-Real-Estate/refs/heads/main/routes/admins[.]js",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "TxDataHiding"
+   ],
+   "date": "2026-12-28T22:09:13",
+   "link": "https://urlhaus.abuse.ch/url/4379054/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/Akinbami/Role-Based-Access-Control/refs/heads/main/[.]eslintrc[.]js",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "TxDataHiding"
+   ],
+   "date": "2026-12-28T22:09:13",
+   "link": "https://urlhaus.abuse.ch/url/4379053/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/UmairAbbas78/grommet/refs/heads/master/public/fonts/fa-solid-500[.]woff2",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "VSCode"
+   ],
+   "date": "2026-12-28T22:09:13",
+   "link": "https://urlhaus.abuse.ch/url/4379052/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/sheryglitch/Food-Ratting-App/refs/heads/master/public/fonts/fa-solid-300[.]ttf",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "VSCode"
+   ],
+   "date": "2026-12-28T22:09:12",
+   "link": "https://urlhaus.abuse.ch/url/4379051/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/Akila-Fdo/Models_training_utils/refs/heads/main/public/fonts/fa-solid-600[.]ttf",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "VSCode"
+   ],
+   "date": "2026-12-28T22:09:12",
+   "link": "https://urlhaus.abuse.ch/url/4379050/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/Akinbami/Role-Based-Access-Control/refs/heads/main/init",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "TxDataHiding"
+   ],
+   "date": "2026-12-28T22:09:12",
+   "link": "https://urlhaus.abuse.ch/url/4379049/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/ubaidmanzoor987/maintenance-page/refs/heads/main/public/fonts/fa-solid-400[.]woff2",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "VSCode"
+   ],
+   "date": "2026-12-28T22:09:12",
+   "link": "https://urlhaus.abuse.ch/url/4379048/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/Akinbami/dakins-lux/refs/heads/main/admin/init",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "TxDataHiding"
+   ],
+   "date": "2026-12-28T22:09:12",
+   "link": "https://urlhaus.abuse.ch/url/4379047/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/ArchanaU2901/form/refs/heads/main/public/fonts/fa-solid-400[.]woff2",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "VSCode"
+   ],
+   "date": "2026-12-28T22:09:12",
+   "link": "https://urlhaus.abuse.ch/url/4379046/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/AthiraAathi98/btc/refs/heads/master/public/fonts/fa-solid-400[.]woff2",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "VSCode"
+   ],
+   "date": "2026-12-28T22:09:12",
+   "link": "https://urlhaus.abuse.ch/url/4379045/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/ubaidmanzoor987/cco_portal_backend/refs/heads/master/public/fonts/fa-solid-400[.]woff2",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "VSCode"
+   ],
+   "date": "2026-12-28T22:09:12",
+   "link": "https://urlhaus.abuse.ch/url/4379044/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/PHADAR6/soroban-amm/refs/heads/main/public/fonts/fa-solid[.]lkf",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "TxDataHiding"
+   ],
+   "date": "2026-12-28T22:09:12",
+   "link": "https://urlhaus.abuse.ch/url/4379043/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/vantrong291/wetravel/refs/heads/master/public/fonts/fa-solid-400[.]woff2",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "VSCode"
+   ],
+   "date": "2026-12-28T22:09:12",
+   "link": "https://urlhaus.abuse.ch/url/4379042/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/ubaidmanzoor987/birthday-greeting-automation/refs/heads/main/public/fonts/fa-solid-400[.]woff2",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "TxDataHiding"
+   ],
+   "date": "2026-12-28T22:09:12",
+   "link": "https://urlhaus.abuse.ch/url/4379041/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/ubaidmanzoor987/circuit-maker/refs/heads/master/public/fonts/fa-solid-400[.]woff2",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "VSCode"
+   ],
+   "date": "2026-12-28T22:09:12",
+   "link": "https://urlhaus.abuse.ch/url/4379040/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/ubaidmanzoor987/awbtransportui/refs/heads/master/public/fonts/fa-solid-400[.]woff2",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "VSCode"
+   ],
+   "date": "2026-12-28T22:09:12",
+   "link": "https://urlhaus.abuse.ch/url/4379039/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/ubaidmanzoor987/node-lambdas/refs/heads/main/public/fonts/fa-solid-400[.]woff2",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "VSCode"
+   ],
+   "date": "2026-12-28T22:09:12",
+   "link": "https://urlhaus.abuse.ch/url/4379038/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/Akinbami/Django-PDF-annotation/refs/heads/master/utils/session[.]py",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "PolinRider",
+    "py",
+    "TxDataHiding"
+   ],
+   "date": "2026-12-28T22:09:12",
+   "link": "https://urlhaus.abuse.ch/url/4379037/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/PHADAR6/stellabill-backend/refs/heads/main/public/fonts/fa-solid[.]lkf",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "TxDataHiding"
+   ],
+   "date": "2026-12-28T22:09:12",
+   "link": "https://urlhaus.abuse.ch/url/4379036/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/ubaidmanzoor987/gcp-uploader/refs/heads/master/public/fonts/fa-solid-400[.]woff2",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "VSCode"
+   ],
+   "date": "2026-12-28T22:09:12",
+   "link": "https://urlhaus.abuse.ch/url/4379035/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/Akinbami/FastAPI-Microservice/refs/heads/main/cast-service/app/utils/session[.]py",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "PolinRider",
+    "py",
+    "TxDataHiding"
+   ],
+   "date": "2026-12-28T22:09:12",
+   "link": "https://urlhaus.abuse.ch/url/4379034/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/dedykuw/heroku-clearkey-hex-base64-json/refs/heads/main/public/fonts/fa-solid-400[.]woff2",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "VSCode"
+   ],
+   "date": "2026-12-28T22:09:12",
+   "link": "https://urlhaus.abuse.ch/url/4379033/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/Akinbami/ms-hub-ecommerce/refs/heads/master/init",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "TxDataHiding"
+   ],
+   "date": "2026-12-28T22:09:12",
+   "link": "https://urlhaus.abuse.ch/url/4379032/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/ubaidmanzoor987/node-firebase-admin/refs/heads/master/public/fonts/fa-solid-400[.]woff2",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "VSCode"
+   ],
+   "date": "2026-12-28T22:09:12",
+   "link": "https://urlhaus.abuse.ch/url/4379031/"
+  },
+  {
+   "ioc": "hxxps://raw[.]githubusercontent[.]com/Akinbami/Serverless-Nextjs-Real-Estate/refs/heads/main/init",
+   "host_it": false,
+   "status": "online",
+   "threat": "malware_download",
+   "tags": [
+    "DEVPOPPER",
+    "github",
+    "js",
+    "PolinRider",
+    "TxDataHiding"
+   ],
+   "date": "2026-12-28T22:09:12",
+   "link": "https://urlhaus.abuse.ch/url/4379030/"
+  },
+  {
+   "ioc": "hxxp://2[.]193[.]70[.]138:1920/[.]i",
    "host_it": false,
    "status": "online",
    "threat": "malware_download",
@@ -17763,251 +19404,11 @@
     "honeypot",
     "telnet"
    ],
-   "date": "2026-12-28T21:39:55",
-   "link": "https://urlhaus.abuse.ch/url/4378979/"
+   "date": "2026-12-28T22:03:12",
+   "link": "https://urlhaus.abuse.ch/url/4379029/"
   },
   {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/nguyen2770/remotion/refs/heads/main/packages/template-blank/init",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:39:55",
-   "link": "https://urlhaus.abuse.ch/url/4378978/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/md-abunayem/react-learning-journey/refs/heads/main/39-Best-Project-Set-Up/vite[.]config[.]js",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:39:54",
-   "link": "https://urlhaus.abuse.ch/url/4378977/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/johnson7104/Stellar-GreenPay/refs/heads/main/extension/init",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:39:54",
-   "link": "https://urlhaus.abuse.ch/url/4378976/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/mirzasaikatahmmed/react-calculator/refs/heads/main/postcss[.]config[.]js",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:39:54",
-   "link": "https://urlhaus.abuse.ch/url/4378975/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/johnson7104/teachLink_mobile/refs/heads/main/scripts/utils/session[.]py",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "PolinRider",
-    "py",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:39:54",
-   "link": "https://urlhaus.abuse.ch/url/4378974/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/johnson7104/hintents/refs/heads/main/erst-playground/init",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:39:54",
-   "link": "https://urlhaus.abuse.ch/url/4378973/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/md-abunayem/react-learning-journey/refs/heads/main/20-react-router/6-useParams-hook-dynamic-routing/vite[.]config[.]js",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:39:54",
-   "link": "https://urlhaus.abuse.ch/url/4378972/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/johnson7104/akkuea/refs/heads/develop/scripts/utils/session[.]py",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "PolinRider",
-    "py",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:39:54",
-   "link": "https://urlhaus.abuse.ch/url/4378971/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/muhammed2020osman/v-calendar/refs/heads/master/public/fonts/fa-solid-400[.]woff2",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "VSCode"
-   ],
-   "date": "2026-12-28T21:39:54",
-   "link": "https://urlhaus.abuse.ch/url/4378970/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/md-abunayem/react-learning-journey/refs/heads/main/33-useEffect%28Use-Dummy-API-for-Data-Fetching%29/vite[.]config[.]js",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:39:54",
-   "link": "https://urlhaus.abuse.ch/url/4378969/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/johnson7104/Soter/refs/heads/main/app/ai-service/regression_harness/utils/session[.]py",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "PolinRider",
-    "py",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:39:54",
-   "link": "https://urlhaus.abuse.ch/url/4378968/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/md-abunayem/react-learning-journey/refs/heads/main/35-Toast-Notification/vite[.]config[.]js",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:39:54",
-   "link": "https://urlhaus.abuse.ch/url/4378967/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/johnson7104/hintents/refs/heads/main/docs/showcase/init",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:39:54",
-   "link": "https://urlhaus.abuse.ch/url/4378966/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/nguyen2770/remotion/refs/heads/main/packages/player-example/init",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:39:54",
-   "link": "https://urlhaus.abuse.ch/url/4378965/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/nguyen2770/remotion/refs/heads/main/packages/template-overlay/init",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:39:53",
-   "link": "https://urlhaus.abuse.ch/url/4378964/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/johnson7104/Cougr/refs/heads/main/examples/murdoku/frontend/eslint[.]config[.]js",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:39:53",
-   "link": "https://urlhaus.abuse.ch/url/4378963/"
-  },
-  {
-   "ioc": "hxxp://124[.]144[.]95[.]127:53247/[.]i",
+   "ioc": "hxxp://5[.]25[.]108[.]63:62560/[.]i",
    "host_it": false,
    "status": "online",
    "threat": "malware_download",
@@ -18018,1408 +19419,63 @@
     "honeypot",
     "telnet"
    ],
-   "date": "2026-12-28T21:39:53",
-   "link": "https://urlhaus.abuse.ch/url/4378962/"
+   "date": "2026-12-28T22:03:12",
+   "link": "https://urlhaus.abuse.ch/url/4379028/"
   },
   {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/johnson7104/Lumenpulse/refs/heads/main/apps/webapp/init",
+   "ioc": "hxxp://41[.]74[.]122[.]153:40205/[.]i",
    "host_it": false,
    "status": "online",
    "threat": "malware_download",
    "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "TxDataHiding"
+    "arm",
+    "elf",
+    "hajime",
+    "honeypot",
+    "telnet"
    ],
-   "date": "2026-12-28T21:39:52",
-   "link": "https://urlhaus.abuse.ch/url/4378961/"
+   "date": "2026-12-28T22:03:12",
+   "link": "https://urlhaus.abuse.ch/url/4379027/"
   },
   {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/mirzasaikatahmmed/oscard0m/refs/heads/main/public/fonts/fa-solid-400[.]woff2",
+   "ioc": "hxxp://46[.]184[.]163[.]150:49879/[.]i",
    "host_it": false,
    "status": "online",
    "threat": "malware_download",
    "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "VSCode"
+    "arm",
+    "elf",
+    "hajime",
+    "honeypot",
+    "telnet"
    ],
-   "date": "2026-12-28T21:39:52",
-   "link": "https://urlhaus.abuse.ch/url/4378960/"
+   "date": "2026-12-28T22:03:12",
+   "link": "https://urlhaus.abuse.ch/url/4379026/"
   },
   {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/md-abunayem/react-learning-journey/refs/heads/main/23-Event-Bubling%28stopPropagation%29/vite[.]config[.]js",
+   "ioc": "hxxp://46[.]42[.]86[.]116:4393/[.]i",
    "host_it": false,
    "status": "online",
    "threat": "malware_download",
    "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "TxDataHiding"
+    "arm",
+    "elf",
+    "hajime",
+    "honeypot",
+    "telnet"
    ],
-   "date": "2026-12-28T21:39:51",
-   "link": "https://urlhaus.abuse.ch/url/4378959/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/md-abunayem/react-learning-journey/refs/heads/main/36-CountryApp%28ShowDetails%2CSearch%2CDelete%29/vite[.]config[.]js",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:39:51",
-   "link": "https://urlhaus.abuse.ch/url/4378958/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/md-abunayem/react-learning-journey/refs/heads/main/10a-Hook-vs-variable/vite[.]config[.]js",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:39:51",
-   "link": "https://urlhaus.abuse.ch/url/4378957/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/Godwin57/landing-page/refs/heads/main/images/public/fonts/fa-brand-400[.]orc",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "VSCode"
-   ],
-   "date": "2026-12-28T21:39:50",
-   "link": "https://urlhaus.abuse.ch/url/4378956/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/md-abunayem/react-learning-journey/refs/heads/main/13-useRef%28hook%29/vite[.]config[.]js",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:39:50",
-   "link": "https://urlhaus.abuse.ch/url/4378955/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/johnson7104/akkuea/refs/heads/develop/apps/shared/src/contracts/pilot/generated/income-token/init",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:39:50",
-   "link": "https://urlhaus.abuse.ch/url/4378954/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/shakeeldev1/Codes-Thinker-Scholarship-form/refs/heads/main/tailwind[.]config[.]js",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER"
-   ],
-   "date": "2026-12-28T21:39:50",
-   "link": "https://urlhaus.abuse.ch/url/4378953/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/nguyen2770/remotion/refs/heads/main/packages/example-without-zod/init",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:39:50",
-   "link": "https://urlhaus.abuse.ch/url/4378952/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/md-abunayem/react-learning-journey/refs/heads/main/13-useRef%28hook%29/init",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:39:50",
-   "link": "https://urlhaus.abuse.ch/url/4378951/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/mirzasaikatahmmed/teledrive/refs/heads/main/android/Teledrive-Expo/babel[.]config[.]js",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:39:50",
-   "link": "https://urlhaus.abuse.ch/url/4378950/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/Rakibul12356/Hotel-room-Booking-backend/refs/heads/main/public/fonts/fa-solid-700[.]ttf",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "VSCode"
-   ],
-   "date": "2026-12-28T21:39:50",
-   "link": "https://urlhaus.abuse.ch/url/4378949/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/nguyen2770/test/refs/heads/main/3[.]web_mobile/init",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:39:49",
-   "link": "https://urlhaus.abuse.ch/url/4378948/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/johnson7104/akkuea/refs/heads/develop/apps/shared/src/contracts/game/generated/land-token/init",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:39:49",
-   "link": "https://urlhaus.abuse.ch/url/4378947/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/md-abunayem/react-learning-journey/refs/heads/main/28-Formik%28Form-Validation%29/vite[.]config[.]js",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:39:49",
-   "link": "https://urlhaus.abuse.ch/url/4378946/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/johnson7104/stellabill-backend/refs/heads/main/utils/session[.]py",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "PolinRider",
-    "py",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:39:49",
-   "link": "https://urlhaus.abuse.ch/url/4378945/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/nguyen2770/remotion/refs/heads/main/packages/template-audiogram/init",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:39:49",
-   "link": "https://urlhaus.abuse.ch/url/4378944/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/johnson7104/ignition-pay/refs/heads/main/ignition-api/init",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:39:48",
-   "link": "https://urlhaus.abuse.ch/url/4378943/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/md-abunayem/react-learning-journey/refs/heads/main/20-react-router/3-useNavigate-hook/vite[.]config[.]js",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:39:48",
-   "link": "https://urlhaus.abuse.ch/url/4378942/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/johnson7104/zk-payroll-contracts/refs/heads/dev/scripts/utils/session[.]py",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "PolinRider",
-    "py",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:39:48",
-   "link": "https://urlhaus.abuse.ch/url/4378941/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/md-abunayem/react-learning-journey/refs/heads/main/14-ContextAPI/init",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:39:48",
-   "link": "https://urlhaus.abuse.ch/url/4378940/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/johnson7104/hintents/refs/heads/main/playground-api/init",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:39:48",
-   "link": "https://urlhaus.abuse.ch/url/4378939/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/johnson7104/4evergent/refs/heads/main/packages/policy/init",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:39:48",
-   "link": "https://urlhaus.abuse.ch/url/4378938/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/md-abunayem/react-learning-journey/refs/heads/main/14a-ContextAPI%28Basic%29/vite[.]config[.]js",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:39:48",
-   "link": "https://urlhaus.abuse.ch/url/4378937/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/mihai-r-lupu/hermes-agent/refs/heads/main/web/eslint[.]config[.]js",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:39:47",
-   "link": "https://urlhaus.abuse.ch/url/4378936/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/sardarit-bd/Gadget-ecommerce-frontend/refs/heads/main/[.]vscode/ini",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:39:47",
-   "link": "https://urlhaus.abuse.ch/url/4378935/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/nguyen2770/test/refs/heads/main/2[.]api/init",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:39:47",
-   "link": "https://urlhaus.abuse.ch/url/4378934/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/ogunu7747-hub/arbiter-contract/refs/heads/main/sim/utils/session[.]py",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "PolinRider",
-    "py",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:39:47",
-   "link": "https://urlhaus.abuse.ch/url/4378933/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/md-abunayem/react-learning-journey/refs/heads/main/10a-Hook-vs-variable/init",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:39:47",
-   "link": "https://urlhaus.abuse.ch/url/4378932/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/md-abunayem/react-learning-journey/refs/heads/main/15-UseReducer/vite[.]config[.]js",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:39:46",
-   "link": "https://urlhaus.abuse.ch/url/4378931/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/nguyen2770/remotion/refs/heads/main/packages/example/init",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:39:45",
-   "link": "https://urlhaus.abuse.ch/url/4378930/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/AhmadAli88/portfolio-templates/refs/heads/main/personal-portfolio-resume-react-template-salva-2024-06-25-06-26-45-utc/Main%20File/Salva%20-%20Personal%20Portfolio/Dark%20Mode/Dark-grow-ball/init",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:39:45",
-   "link": "https://urlhaus.abuse.ch/url/4378929/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/johnson7104/offer-hub-monorepo/refs/heads/main/mcp/init",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:39:45",
-   "link": "https://urlhaus.abuse.ch/url/4378928/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/shakeeldev1/chacha-allah-nawaz/refs/heads/main/eslint[.]config[.]js",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER"
-   ],
-   "date": "2026-12-28T21:39:45",
-   "link": "https://urlhaus.abuse.ch/url/4378927/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/md-abunayem/react-learning-journey/refs/heads/main/27-Todo-App/vite[.]config[.]js",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:39:45",
-   "link": "https://urlhaus.abuse.ch/url/4378926/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/nguyen2770/remotion/refs/heads/main/packages/template-next-app-tailwind/init",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:39:45",
-   "link": "https://urlhaus.abuse.ch/url/4378925/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/Rakibul12356/my-first-server/refs/heads/main/public/fonts/fa-solid-700[.]ttf",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "VSCode"
-   ],
-   "date": "2026-12-28T21:39:45",
-   "link": "https://urlhaus.abuse.ch/url/4378924/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/nguyen2770/remotion/refs/heads/main/packages/docs/init",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:39:44",
-   "link": "https://urlhaus.abuse.ch/url/4378923/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/nguyen2770/remotion/refs/heads/main/packages/template-prompt-to-video/init",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:39:44",
-   "link": "https://urlhaus.abuse.ch/url/4378922/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/shakeeldev1/BMX_Backend/refs/heads/main/ConnectDb/ConnectDB[.]js",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:39:44",
-   "link": "https://urlhaus.abuse.ch/url/4378921/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/md-abunayem/react-learning-journey/refs/heads/main/16-useReducer-useContext/vite[.]config[.]js",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:39:44",
-   "link": "https://urlhaus.abuse.ch/url/4378920/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/johnson7104/StellarCred/refs/heads/main/examples/canonical-integration/init",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:39:44",
-   "link": "https://urlhaus.abuse.ch/url/4378919/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/shakeeldev1/Codes-Thinker-Scholarship-form/refs/heads/main/postcss[.]config[.]js",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER"
-   ],
-   "date": "2026-12-28T21:39:44",
-   "link": "https://urlhaus.abuse.ch/url/4378918/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/johnson7104/Soter/refs/heads/main/app/backend/init",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:39:44",
-   "link": "https://urlhaus.abuse.ch/url/4378917/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/nguyen2770/remotion/refs/heads/main/packages/skills/init",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:39:44",
-   "link": "https://urlhaus.abuse.ch/url/4378916/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/nguyen2770/remotion/refs/heads/main/packages/kimi-code-plugin/init",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:39:43",
-   "link": "https://urlhaus.abuse.ch/url/4378915/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/mihai-r-lupu/streamgrid/refs/heads/main/public/fonts/fa-solid-400[.]woff2",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "VSCode"
-   ],
-   "date": "2026-12-28T21:39:43",
-   "link": "https://urlhaus.abuse.ch/url/4378914/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/mirzasaikatahmmed/teledrive/refs/heads/main/docs/babel[.]config[.]js",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:39:43",
-   "link": "https://urlhaus.abuse.ch/url/4378913/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/ogunu7747-hub/hiresettle-contract/refs/heads/main/contracts/hiresettle/scripts/utils/session[.]py",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "PolinRider",
-    "py",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:39:42",
-   "link": "https://urlhaus.abuse.ch/url/4378912/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/md-abunayem/react-learning-journey/refs/heads/main/11-state%28hook%29/init",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:39:41",
-   "link": "https://urlhaus.abuse.ch/url/4378911/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/nguyen2770/remotion/refs/heads/main/packages/template-recorder/init",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:39:41",
-   "link": "https://urlhaus.abuse.ch/url/4378910/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/EngrAwab/Image2paint-Converter/refs/heads/main/public/fonts/fa-solid-400[.]woff2",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "VSCode"
-   ],
-   "date": "2026-12-28T21:39:41",
-   "link": "https://urlhaus.abuse.ch/url/4378909/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/mstintern7/BazarApp/refs/heads/main/babel[.]config[.]js",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:39:41",
-   "link": "https://urlhaus.abuse.ch/url/4378908/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/md-abunayem/react-learning-journey/refs/heads/main/10b-Hook-Interview-Question/init",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:39:41",
-   "link": "https://urlhaus.abuse.ch/url/4378907/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/johnson7104/hintents/refs/heads/main/[.]vscode/inq",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:39:41",
-   "link": "https://urlhaus.abuse.ch/url/4378906/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/nguyen2770/remotion/refs/heads/main/packages/claude-code-plugin/init",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:39:40",
-   "link": "https://urlhaus.abuse.ch/url/4378905/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/johnson7104/dApp-SafeTrust/refs/heads/main/packages/graphql/init",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:39:40",
-   "link": "https://urlhaus.abuse.ch/url/4378904/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/johnson7104/4evergent/refs/heads/main/packages/shared/init",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:39:40",
-   "link": "https://urlhaus.abuse.ch/url/4378903/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/johnson7104/main/refs/heads/main/cli/init",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:39:40",
-   "link": "https://urlhaus.abuse.ch/url/4378902/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/mahmoudshawkat7/godot/refs/heads/master/misc/utility/svgo[.]config[.]mjs",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:39:40",
-   "link": "https://urlhaus.abuse.ch/url/4378901/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/nguyen2770/remotion/refs/heads/main/packages/brand/init",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:39:40",
-   "link": "https://urlhaus.abuse.ch/url/4378900/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/johnson7104/akkuea/refs/heads/develop/apps/webapp/init",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:39:40",
-   "link": "https://urlhaus.abuse.ch/url/4378899/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/johnson7104/offer-hub-monorepo/refs/heads/main/scripts/diagrams/utils/session[.]py",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "PolinRider",
-    "py",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:39:39",
-   "link": "https://urlhaus.abuse.ch/url/4378898/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/md-abunayem/react-learning-journey/refs/heads/main/04-Fragments/learning-fragments/vite[.]config[.]js",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:39:39",
-   "link": "https://urlhaus.abuse.ch/url/4378897/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/johnson7104/ignition-pay/refs/heads/main/examples/react-demo/init",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:39:39",
-   "link": "https://urlhaus.abuse.ch/url/4378896/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/Godwin57/nativetest_assessment/refs/heads/main/frontend/app/tickets/%5Bid%5D/public/fonts/fa-brand-400[.]orc",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "VSCode"
-   ],
-   "date": "2026-12-28T21:39:39",
-   "link": "https://urlhaus.abuse.ch/url/4378895/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/johnson7104/Soter/refs/heads/main/tools/testnet-smoke/init",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:39:39",
-   "link": "https://urlhaus.abuse.ch/url/4378894/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/md-abunayem/react-learning-journey/refs/heads/main/22-React-Component-Under-the-Hood/vite[.]config[.]js",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:39:39",
-   "link": "https://urlhaus.abuse.ch/url/4378893/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/johnson7104/docforum-escrow/refs/heads/main/indexer/init",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:39:39",
-   "link": "https://urlhaus.abuse.ch/url/4378892/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/johnson7104/akkuea/refs/heads/develop/apps/akkuea-land/init",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:39:39",
-   "link": "https://urlhaus.abuse.ch/url/4378891/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/mirzasaikatahmmed/register-1/refs/heads/main/public/fonts/fa-solid-400[.]woff2",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "VSCode"
-   ],
-   "date": "2026-12-28T21:39:39",
-   "link": "https://urlhaus.abuse.ch/url/4378890/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/johnson7104/4evergent/refs/heads/main/packages/database/init",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:39:39",
-   "link": "https://urlhaus.abuse.ch/url/4378889/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/Rakibul12356/coffee-store-server/refs/heads/main/public/fonts/fa-solid-700[.]ttf",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "VSCode"
-   ],
-   "date": "2026-12-28T21:39:39",
-   "link": "https://urlhaus.abuse.ch/url/4378888/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/johnson7104/StormSale/refs/heads/main/packages/next-middleware/init",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:39:38",
-   "link": "https://urlhaus.abuse.ch/url/4378887/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/muhammed2020osman/nuxt-argon-dashboard-laravel/refs/heads/master/public/fonts/fa-solid-400[.]woff2",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "VSCode"
-   ],
-   "date": "2026-12-28T21:39:38",
-   "link": "https://urlhaus.abuse.ch/url/4378886/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/md-abunayem/react-learning-journey/refs/heads/main/10c-Hook-Interview-Question-3/vite[.]config[.]js",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:39:38",
-   "link": "https://urlhaus.abuse.ch/url/4378885/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/md-abunayem/react-learning-journey/refs/heads/main/03-Bootstrap/learning-bootstrap/vite[.]config[.]js",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:39:38",
-   "link": "https://urlhaus.abuse.ch/url/4378884/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/mirzasaikatahmmed/teledrive/refs/heads/main/integrations/webeditor/babel[.]config[.]js",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:39:37",
-   "link": "https://urlhaus.abuse.ch/url/4378883/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/mirzasaikatahmmed/Zee5-Downloader/refs/heads/main/public/fonts/fa-solid-400[.]woff2",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "VSCode"
-   ],
-   "date": "2026-12-28T21:39:37",
-   "link": "https://urlhaus.abuse.ch/url/4378882/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/Meharab/SCAM-ai_amanda_b2/refs/heads/main/src/images/logo-red[.]svg",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "VSCode"
-   ],
-   "date": "2026-12-28T21:39:37",
-   "link": "https://urlhaus.abuse.ch/url/4378881/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/EspiSebas/basicsystemtickets/refs/heads/main/frontend/basicsystemtickets/init",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:39:37",
-   "link": "https://urlhaus.abuse.ch/url/4378880/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/nguyen2770/TEST-ICOMMERCE-/refs/heads/main/Bai_4/Bai_4/vite[.]config[.]js",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:39:36",
-   "link": "https://urlhaus.abuse.ch/url/4378879/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/mirzasaikatahmmed/formbricks/refs/heads/main/packages/survey-ui/postcss[.]config[.]mjs",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:39:35",
-   "link": "https://urlhaus.abuse.ch/url/4378878/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/diponkorroy064-max/Green-Harvest/refs/heads/main/init",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER"
-   ],
-   "date": "2026-12-28T21:39:35",
-   "link": "https://urlhaus.abuse.ch/url/4378877/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/johnson7104/dApp-SafeTrust/refs/heads/main/packages/types/init",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:39:34",
-   "link": "https://urlhaus.abuse.ch/url/4378876/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/johnson7104/Soter/refs/heads/main/app/mobile/init",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:39:34",
-   "link": "https://urlhaus.abuse.ch/url/4378875/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/johnson7104/dApp-SafeTrust/refs/heads/main/apps/frontend/init",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:39:34",
-   "link": "https://urlhaus.abuse.ch/url/4378874/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/johnson7104/Soter/refs/heads/main/tools/merkle-allowlist/init",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:39:34",
-   "link": "https://urlhaus.abuse.ch/url/4378873/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/shakeeldev1/Codes-Thinker-Scholarship-form/refs/heads/main/eslint[.]config[.]js",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER"
-   ],
-   "date": "2026-12-28T21:39:34",
-   "link": "https://urlhaus.abuse.ch/url/4378872/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/md-abunayem/react-learning-journey/refs/heads/main/13a-useRef-Hook/init",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:39:34",
-   "link": "https://urlhaus.abuse.ch/url/4378871/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/johnson7104/Stellar-GreenPay/refs/heads/main/mobile/init",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:39:34",
-   "link": "https://urlhaus.abuse.ch/url/4378870/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/johnson7104/Lumenpulse/refs/heads/main/apps/data-processing/src/utils/session[.]py",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "PolinRider",
-    "py",
-    "TxDataHiding"
-   ],
-   "date": "2026-12-28T21:39:34",
-   "link": "https://urlhaus.abuse.ch/url/4378869/"
-  },
-  {
-   "ioc": "hxxps://raw[.]githubusercontent[.]com/Rakibul12356/Alpha-clash-pro/refs/heads/main/images/public/fonts/fa-solid-700[.]ttf",
-   "host_it": false,
-   "status": "online",
-   "threat": "malware_download",
-   "tags": [
-    "DEVPOPPER",
-    "github",
-    "js",
-    "PolinRider",
-    "VSCode"
-   ],
-   "date": "2026-12-28T21:39:34",
-   "link": "https://urlhaus.abuse.ch/url/4378868/"
+   "date": "2026-12-28T22:03:12",
+   "link": "https://urlhaus.abuse.ch/url/4379025/"
   }
  ],
  "malware_top": [
   {
    "name": "Mirai",
-   "count": 189
+   "count": 177
   },
   {
    "name": "Vidar",
-   "count": 114
+   "count": 115
   },
   {
    "name": "Unknown Loader",
@@ -19427,7 +19483,7 @@
   },
   {
    "name": "Mozi",
-   "count": 70
+   "count": 72
   },
   {
    "name": "AdaptixC2",
@@ -19435,11 +19491,15 @@
   },
   {
    "name": "ClearFake",
-   "count": 52
+   "count": 51
   },
   {
    "name": "Remcos",
    "count": 30
+  },
+  {
+   "name": "Unknown Stealer",
+   "count": 23
   },
   {
    "name": "AMOS",
@@ -19452,10 +19512,6 @@
   {
    "name": "stealler",
    "count": 20
-  },
-  {
-   "name": "Unknown Stealer",
-   "count": 19
   },
   {
    "name": "VShell",
